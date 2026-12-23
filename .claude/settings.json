@@ -1,5 +1,18 @@
 {
   "permissions": {
     "defaultMode": "plan"
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/backend-checks.sh",
+            "timeout": 300
+          }
+        ]
+      }
+    ]
   }
 }

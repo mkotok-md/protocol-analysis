@@ -19,7 +19,8 @@ Frontend (in `frontend/`):
 
 Backend (in `backend/`):
 - `uv sync`, `uv add <pkg>` (never pip install)
-- `uv run config/manage.py runserver | migrate | makemigrations | test | check`
+- `uv run config/manage.py runserver | migrate | makemigrations | check`
+- Checks: `uv run ruff check .`, `uv run ruff format .`, `uv run mypy .` (strict, django-stubs), `uv run pytest` (pytest-django). A Stop hook (`.claude/hooks/backend-checks.sh`) runs all of them whenever backend/ has changes, and sends failures back to fix.
 
 ## Configuration
 

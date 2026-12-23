@@ -61,6 +61,6 @@ Write tests with `ninja.testing.TestClient(router)` in `<app>/tests/test_api.py`
 ## Checklist before finishing
 
 1. Run migrations if models changed: `cd backend && uv run config/manage.py makemigrations && uv run config/manage.py migrate`
-2. Run the tests: `cd backend && uv run config/manage.py test`
+2. Run the tests and linters: `cd backend && uv run pytest && uv run ruff check . && uv run mypy .`
 3. Run `uv run config/manage.py check`
 4. Confirm the endpoint shows up correctly in the OpenAPI docs at http://localhost:8000/api/docs

@@ -21,7 +21,7 @@ Look for, in order of importance:
 
 ## Checks you may run
 
-- Backend: `cd backend && uv run config/manage.py check` and `uv run config/manage.py test`
+- Backend: `cd backend && uv run config/manage.py check`, `uv run ruff check .`, `uv run mypy .` and `uv run pytest`
 - Frontend: `cd frontend && npm run build` (includes `vue-tsc` type checking)
 
 ## Output
