@@ -1,15 +1,18 @@
 #!/usr/bin/env bash
 # Stop hook: when Claude finishes a turn, run Ruff, MyPy and Pytest on the backend.
 # On failure it exits 2, which keeps Claude working and shows it the errors.
-# It skips when nothing in backend/ changed, and blocks at most once in a row
-# (stop_hook_active) so an unfixable failure can't loop forever.
+# It skips when backend/ has no uncommitted changes and no commits beyond main,
+# and blocks at most once in a row (stop_hook_active) so an unfixable failure
+# can't loop forever. Per-file Ruff and MyPy run after each edit (py-file-checks.sh).
 
 input=$(cat)
 root="${CLAUDE_PROJECT_DIR:-$(cd "$(dirname "$0")/../.." && pwd)}"
 cd "$root/backend" || exit 0
 
-# Nothing changed in backend/ (tracked or untracked): nothing to check.
-if [ -z "$(git status --porcelain -- . 2>/dev/null)" ]; then
+# Changed = uncommitted (tracked or untracked) or committed on this branch but not on main.
+base=$(git merge-base HEAD origin/main 2>/dev/null || git merge-base HEAD main 2>/dev/null)
+if [ -z "$(git status --porcelain -- . 2>/dev/null)" ] &&
+   { [ -z "$base" ] || git diff --quiet "$base" HEAD -- . 2>/dev/null; }; then
   exit 0
 fi
 

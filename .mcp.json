@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_PAT:-}"
+      }
+    },
+    "atlassian": {
+      "type": "http",
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    },
+    "postgres": {
+      "type": "stdio",
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm", "-e", "DATABASE_URI",
+        "--add-host=host.docker.internal:host-gateway",
+        "crystaldba/postgres-mcp", "--access-mode=restricted"
+      ],
+      "env": {
+        "DATABASE_URI": "${MCP_DATABASE_URI:-}"
+      }
+    }
+  }
+}
