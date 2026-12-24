@@ -6,13 +6,16 @@ Monorepo with a Vue frontend and a Django API backend.
 
 - `frontend/`: Vue 3 + TypeScript + Vite 8 + Tailwind CSS v4 (via `@tailwindcss/vite`, no tailwind.config). Node 24.
 - `backend/`: Django 6 + django-ninja, Python 3.14, managed with uv. The Django project package is `backend/config/config/`; `manage.py` is in `backend/config/`.
-- `docker-compose.yml`: postgres (18), redis (8), backend, frontend.
+- Celery with a Redis broker; the app is `backend/config/config/celery.py`, tasks live in each app's `tasks.py`.
+- `docker-compose.yml`: postgres (18), redis (8), localstack (S3; needs `LOCALSTACK_AUTH_TOKEN`), backend, worker (Celery), frontend.
+- Django apps live in `backend/config/` next to `manage.py`. `core` holds system endpoints (`GET /api/health`) and the sample `ping` task.
 
 ## Commands
 
 Full stack (from repo root):
-- `docker compose up -d` / `docker compose down`
-- Frontend: http://localhost:5173, backend: http://localhost:8000, Postgres on host port 5433, Redis on 6379.
+- `cp .env.example .env` once, then `docker compose up -d --build` / `docker compose down`
+- `docker compose exec backend python config/manage.py ping_celery` checks Celery end to end
+- Frontend: http://localhost:5173 (proxies `/api` to the backend), backend: http://localhost:8000 (OpenAPI docs at `/api/docs`), Postgres on host port 5433, Redis on 6379, LocalStack on 4566.
 
 Frontend (in `frontend/`):
 - `npm run dev`, `npm run build` (type-checks with vue-tsc)
@@ -20,11 +23,12 @@ Frontend (in `frontend/`):
 Backend (in `backend/`):
 - `uv sync`, `uv add <pkg>` (never pip install)
 - `uv run config/manage.py runserver | migrate | makemigrations | check`
+- Celery worker: `cd config && uv run celery -A config worker --loglevel=info`
 - Checks: `uv run ruff check .`, `uv run ruff format .`, `uv run mypy .` (strict, django-stubs), `uv run pytest` (pytest-django). Hooks run them for you and send failures back to fix: after every edit of a backend `.py` file, Ruff and MyPy check that file (`.claude/hooks/py-file-checks.sh`); when you finish, Ruff, MyPy and Pytest run on all of backend/ if it has uncommitted changes or commits not on main (`.claude/hooks/backend-checks.sh`).
 
 ## Configuration
 
-Django reads env vars: `POSTGRES_HOST` (switches from SQLite to Postgres), `POSTGRES_PORT`, `POSTGRES_DB`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `REDIS_URL` (enables the Redis cache), `DJANGO_ALLOWED_HOSTS`. Without them it runs on SQLite, so a plain local run works.
+All settings come from env vars, listed in `.env.example` and the README. Django reads the repo-root `.env` for local runs; Compose passes them to containers. `DJANGO_SECRET_KEY` is required unless `DJANGO_DEBUG=1`. Without `POSTGRES_HOST` it uses SQLite; without `CELERY_BROKER_URL`, an in-memory broker. Tests and MyPy use `config.settings_test`, which needs no `.env` and runs Celery tasks inline. Never commit `.env` or real keys.
 
 ## MCP servers
 
