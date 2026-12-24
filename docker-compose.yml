@@ -1,3 +1,24 @@
+# Local development stack. Copy .env.example to .env first; Compose reads it for the
+# ${...} values below.
+
+x-backend-env: &backend-env
+  DJANGO_DEBUG: ${DJANGO_DEBUG:-1}
+  DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:-}
+  DJANGO_ALLOWED_HOSTS: localhost,127.0.0.1,backend
+  POSTGRES_HOST: postgres
+  POSTGRES_PORT: 5432
+  POSTGRES_DB: ${POSTGRES_DB:-protocol_analysis}
+  POSTGRES_USER: ${POSTGRES_USER:-postgres}
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+  REDIS_URL: redis://redis:6379/0
+  CELERY_BROKER_URL: redis://redis:6379/1
+  CELERY_RESULT_BACKEND: redis://redis:6379/2
+  # LocalStack (AWS emulator). Dummy credentials; LocalStack accepts any.
+  AWS_ENDPOINT_URL: http://localstack:4566
+  AWS_DEFAULT_REGION: eu-central-1
+  AWS_ACCESS_KEY_ID: test
+  AWS_SECRET_ACCESS_KEY: test
+
 services:
   postgres:
     image: postgres:18
@@ -27,16 +48,25 @@ services:
       timeout: 5s
       retries: 10
 
+  localstack:
+    image: localstack/localstack:2026.12
+    environment:
+      # Free Hobby plan token from https://app.localstack.cloud/workspace/auth-tokens
+      LOCALSTACK_AUTH_TOKEN: ${LOCALSTACK_AUTH_TOKEN:-}
+      SERVICES: s3
+    ports:
+      - "4566:4566"
+    volumes:
+      - localstack-data:/var/lib/localstack
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:4566/_localstack/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
   backend:
     build: ./backend
-    environment:
-      POSTGRES_HOST: postgres
-      POSTGRES_PORT: 5432
-      POSTGRES_DB: ${POSTGRES_DB:-protocol_analysis}
-      POSTGRES_USER: ${POSTGRES_USER:-postgres}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
-      REDIS_URL: redis://redis:6379/0
-      DJANGO_ALLOWED_HOSTS: localhost,127.0.0.1,backend
+    environment: *backend-env
     ports:
       - "8000:8000"
     volumes:
@@ -47,8 +77,23 @@ services:
       redis:
         condition: service_healthy
 
+  worker:
+    build: ./backend
+    command: celery -A config worker --loglevel=info
+    working_dir: /app/config
+    environment: *backend-env
+    volumes:
+      - ./backend:/app
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
   frontend:
     build: ./frontend
+    environment:
+      API_PROXY_TARGET: http://backend:8000
     ports:
       - "5173:5173"
     volumes:
@@ -60,3 +105,4 @@ services:
 volumes:
   postgres-data:
   redis-data:
+  localstack-data:
