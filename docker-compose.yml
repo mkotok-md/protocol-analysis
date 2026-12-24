@@ -18,6 +18,8 @@ x-backend-env: &backend-env
   AWS_DEFAULT_REGION: eu-central-1
   AWS_ACCESS_KEY_ID: test
   AWS_SECRET_ACCESS_KEY: test
+  PROTOCOLS_S3_BUCKET: ${PROTOCOLS_S3_BUCKET:-protocols}
+  PROTOCOL_MAX_UPLOAD_MB: ${PROTOCOL_MAX_UPLOAD_MB:-20}
 
 services:
   postgres:

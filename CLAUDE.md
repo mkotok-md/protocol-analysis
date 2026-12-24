@@ -8,13 +8,14 @@ Monorepo with a Vue frontend and a Django API backend.
 - `backend/`: Django 6 + django-ninja, Python 3.14, managed with uv. The Django project package is `backend/config/config/`; `manage.py` is in `backend/config/`.
 - Celery with a Redis broker; the app is `backend/config/config/celery.py`, tasks live in each app's `tasks.py`.
 - `docker-compose.yml`: postgres (18), redis (8), localstack (S3; needs `LOCALSTACK_AUTH_TOKEN`), backend, worker (Celery), frontend.
-- Django apps live in `backend/config/` next to `manage.py`. `core` holds system endpoints (`GET /api/health`) and the sample `ping` task.
+- Django apps live in `backend/config/` next to `manage.py`. `core` holds system endpoints (`GET /api/health`) and the sample `ping` task. `protocols` holds PDF upload (`/api/protocols`, public for now), S3 storage and text extraction by page (PyMuPDF, in Celery).
 
 ## Commands
 
 Full stack (from repo root):
 - `cp .env.example .env` once, then `docker compose up -d --build` / `docker compose down`
 - `docker compose exec backend python config/manage.py ping_celery` checks Celery end to end
+- `docker compose exec backend python config/manage.py seed_protocols` loads a made-up sample protocol (needs LocalStack)
 - Frontend: http://localhost:5173 (proxies `/api` to the backend), backend: http://localhost:8000 (OpenAPI docs at `/api/docs`), Postgres on host port 5433, Redis on 6379, LocalStack on 4566.
 
 Frontend (in `frontend/`):
@@ -28,7 +29,7 @@ Backend (in `backend/`):
 
 ## Configuration
 
-All settings come from env vars, listed in `.env.example` and the README. Django reads the repo-root `.env` for local runs; Compose passes them to containers. `DJANGO_SECRET_KEY` is required unless `DJANGO_DEBUG=1`. Without `POSTGRES_HOST` it uses SQLite; without `CELERY_BROKER_URL`, an in-memory broker. Tests and MyPy use `config.settings_test`, which needs no `.env` and runs Celery tasks inline. Never commit `.env` or real keys.
+All settings come from env vars, listed in `.env.example` and the README. Django reads the repo-root `.env` for local runs; Compose passes them to containers. `DJANGO_SECRET_KEY` is required unless `DJANGO_DEBUG=1`. Without `POSTGRES_HOST` it uses SQLite; without `CELERY_BROKER_URL`, an in-memory broker. Tests and MyPy use `config.settings_test`, which needs no `.env` and runs Celery tasks inline; S3 is mocked with moto. Never commit `.env` or real keys.
 
 ## MCP servers
 

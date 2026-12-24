@@ -51,6 +51,7 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "core",
+    "protocols",
 ]
 
 MIDDLEWARE = [
@@ -124,6 +125,12 @@ CELERY_RESULT_BACKEND = os.environ.get("CELERY_RESULT_BACKEND", "cache+memory://
 CELERY_TASK_ALWAYS_EAGER = env_bool("CELERY_TASK_ALWAYS_EAGER")
 CELERY_TASK_TRACK_STARTED = True
 CELERY_TASK_TIME_LIMIT = 15 * 60
+
+
+# Protocol PDFs (protocols/storage.py). boto3 itself reads the AWS_* variables.
+
+PROTOCOLS_S3_BUCKET = os.environ.get("PROTOCOLS_S3_BUCKET", "protocols")
+PROTOCOL_MAX_UPLOAD_MB = int(os.environ.get("PROTOCOL_MAX_UPLOAD_MB", "20"))
 
 
 # Password validation
