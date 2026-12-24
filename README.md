@@ -35,7 +35,7 @@ docker compose up -d --build
 | Redis | `localhost:6379` |
 | LocalStack | http://localhost:4566 |
 
-The web app's start page shows the health of the database and Redis.
+The web app uploads protocol PDFs, lists them with their status and shows their text by page. It also shows the health of the database and Redis.
 
 Check that Celery works end to end (web app → Redis → worker):
 
@@ -43,11 +43,29 @@ Check that Celery works end to end (web app → Redis → worker):
 docker compose exec backend python config/manage.py ping_celery
 ```
 
+Load a made-up sample protocol (needs LocalStack and the worker):
+
+```bash
+docker compose exec backend python config/manage.py seed_protocols
+```
+
 After changing `pyproject.toml` or `package.json`, rebuild with `docker compose up -d --build`. Code changes reload on their own in `backend` and `frontend`, since both app folders are mounted into the containers. The Celery worker does not reload: run `docker compose restart worker` after changing task code.
 
 ### LocalStack
 
-LocalStack needs an auth token, even on the free Hobby plan (non-commercial use only). Create one at https://app.localstack.cloud/workspace/auth-tokens and put it in `.env` as `LOCALSTACK_AUTH_TOKEN`. Without it the `localstack` container exits; everything else still runs.
+LocalStack needs an auth token, even on the free Hobby plan (non-commercial use only). Create one at https://app.localstack.cloud/workspace/auth-tokens and put it in `.env` as `LOCALSTACK_AUTH_TOKEN`. Without it the `localstack` container exits; everything else still runs, but uploading a protocol fails with "File storage is unavailable".
+
+## Protocol uploads
+
+| Endpoint | Purpose |
+| --- | --- |
+| `POST /api/protocols` | Multipart upload: `file`, `source_url` (the public page it came from), optional `title` |
+| `GET /api/protocols` | Paginated list with status |
+| `GET /api/protocols/{id}` | One protocol with its text by page |
+
+A file that is too large, not a PDF, damaged or password-protected is rejected at upload. Otherwise the PDF goes to S3 and a Celery task extracts its text: the status moves from `uploaded` to `extracting`, then `extracted` or `failed`. A PDF without text, such as a scan, ends as `failed` with the reason in `error`.
+
+These endpoints are public until the app has a login, so don't expose the app beyond your machine.
 
 ## Local development without Docker
 
@@ -63,6 +81,8 @@ uv run config/manage.py runserver
 # In a second terminal:
 cd backend/config && uv run celery -A config worker --loglevel=info
 ```
+
+That block also points S3 at LocalStack. Without `AWS_ENDPOINT_URL`, boto3 talks to real AWS with whatever credentials your machine has.
 
 Frontend (proxies `/api` to http://localhost:8000):
 
@@ -99,6 +119,9 @@ All settings come from environment variables. `.env.example` lists them, with th
 | `REDIS_URL` | Cache. Health reports Redis as down without it |
 | `CELERY_BROKER_URL`, `CELERY_RESULT_BACKEND` | Celery. Default to in-memory, which only works in one process |
 | `LOCALSTACK_AUTH_TOKEN` | LocalStack |
+| `AWS_ENDPOINT_URL`, `AWS_DEFAULT_REGION`, `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY` | S3 access, read by boto3. Compose points them at LocalStack |
+| `PROTOCOLS_S3_BUCKET` | Bucket for protocol PDFs, created on first upload. Default `protocols` |
+| `PROTOCOL_MAX_UPLOAD_MB` | Largest PDF accepted. Default 20 |
 | `OPENAI_API_KEY`, `ANTHROPIC_API_KEY` | LLM extraction (from PTCL-6) |
 
 ## Working with Claude Code
