@@ -9,6 +9,7 @@ Monorepo with a Vue frontend and a Django API backend.
 - Celery with a Redis broker; the app is `backend/config/config/celery.py`, tasks live in each app's `tasks.py`.
 - `docker-compose.yml`: postgres (18), redis (8), localstack (S3; needs `LOCALSTACK_AUTH_TOKEN`), backend, worker (Celery), frontend.
 - Django apps live in `backend/config/` next to `manage.py`. `core` holds system endpoints (`GET /api/health`) and the sample `ping` task. `protocols` holds PDF upload (`/api/protocols`, public for now), S3 storage and text extraction by page (PyMuPDF, in Celery).
+- `backend/config/configurations/` is plain Python, not a Django app: the configuration models (`schema.py`) and the rules that check them (`rules.py`). Keep Django, database and model calls out of it. Every rule needs a passing and a failing case in `tests/test_rules.py`.
 
 ## Commands
 

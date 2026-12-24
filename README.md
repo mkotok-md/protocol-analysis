@@ -67,6 +67,34 @@ A file that is too large, not a PDF, damaged or password-protected is rejected a
 
 These endpoints are public until the app has a login, so don't expose the app beyond your machine.
 
+## Configuration schema and rules
+
+`backend/config/configurations/` defines what a protocol becomes (`schema.py`, ELISA only) and the fixed rules that check it (`rules.py`). Each field keeps its source, and measurements keep the unit as written:
+
+```json
+"wavelength": { "value": 450, "unit": "nm", "source_page": 3, "source_quote": "absorbance at 450 nm" }
+```
+
+A field the protocol doesn't give is `null`, never guessed, but its key must be there. "Overnight" and "room temperature" have no number, so that duration or temperature is `null` and the step's action keeps the wording. See `configurations/tests/data/sample_elisa.json` for a full example.
+
+`check_configuration(config, pages)` returns a list of problems, each with a rule code, field, severity and message. Errors block approval; warnings don't.
+
+| Rule | Reports | Severity |
+| --- | --- | --- |
+| `required.format`, `required.well_count`, `required.steps`, `required.wavelength` | A required field is missing, or no step has an action | error |
+| `unit.missing`, `unit.not_allowed` | A measurement has no unit, or one that isn't on the list in `units.py` | error |
+| `range.wavelength`, `range.temperature` | Outside 300–800 nm or 0–100 °C | error |
+| `range.positive` | A quantity or count is zero or less, or wash cycles are negative | error |
+| `range.dilution_factor` | The standard curve's dilution factor is 1 or less | error |
+| `range.well_count`, `range.duration` | Not a standard plate size, or longer than 72 hours | warning |
+| `combination.sandwich_antibodies` | A sandwich assay without both a coating and a detection reagent | error |
+| `combination.step_order` | Two steps share a number | error |
+| `combination.reference_wavelength` | Same as the readout wavelength | warning |
+| `combination.standard_curve` | The standard curve is only partly filled in | warning |
+| `source.page`, `source.quote` | The cited page doesn't exist, or the quote isn't on it | error |
+
+The rules check that a quote is on its page, not that it supports the value: 450 with a quote that says 405 nm passes. That stays the reviewer's call.
+
 ## Local development without Docker
 
 Postgres and Redis can still run in Docker (`docker compose up -d postgres redis`), or skip them: without `POSTGRES_HOST` Django uses SQLite, and without `REDIS_URL` it uses an in-memory cache.

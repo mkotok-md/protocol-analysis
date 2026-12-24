@@ -1,0 +1,299 @@
+{
+  "assay": {
+    "name": {
+      "value": "Sample sandwich ELISA",
+      "source_page": 1,
+      "source_quote": "Sample sandwich ELISA"
+    },
+    "format": {
+      "value": "sandwich",
+      "source_page": 1,
+      "source_quote": "sandwich ELISA"
+    },
+    "target": {
+      "value": "Protein X",
+      "source_page": 1,
+      "source_quote": "Target: Protein X"
+    },
+    "sample_type": {
+      "value": "serum",
+      "source_page": 1,
+      "source_quote": "Sample type: serum"
+    }
+  },
+  "plate": {
+    "well_count": {
+      "value": 96,
+      "source_page": 1,
+      "source_quote": "Plate: 96 wells"
+    },
+    "volume_per_well": {
+      "value": 100,
+      "unit": "uL",
+      "source_page": 1,
+      "source_quote": "100 uL per well"
+    }
+  },
+  "reagents": [
+    {
+      "role": {
+        "value": "coating",
+        "source_page": 1,
+        "source_quote": "Coating antibody: anti-Protein X"
+      },
+      "name": {
+        "value": "anti-Protein X",
+        "source_page": 1,
+        "source_quote": "Coating antibody: anti-Protein X"
+      },
+      "concentration": {
+        "value": 2,
+        "unit": "ug/mL",
+        "source_page": 1,
+        "source_quote": "2 ug/mL"
+      },
+      "dilution": null
+    },
+    {
+      "role": {
+        "value": "blocking",
+        "source_page": 1,
+        "source_quote": "Blocking buffer: 1% BSA in PBS"
+      },
+      "name": {
+        "value": "BSA in PBS",
+        "source_page": 1,
+        "source_quote": "Blocking buffer: 1% BSA in PBS"
+      },
+      "concentration": {
+        "value": 1,
+        "unit": "%",
+        "source_page": 1,
+        "source_quote": "1% BSA"
+      },
+      "dilution": null
+    },
+    {
+      "role": {
+        "value": "detection",
+        "source_page": 1,
+        "source_quote": "Detection antibody: biotinylated anti-Protein X"
+      },
+      "name": {
+        "value": "biotinylated anti-Protein X",
+        "source_page": 1,
+        "source_quote": "Detection antibody: biotinylated anti-Protein X"
+      },
+      "concentration": {
+        "value": 0.5,
+        "unit": "ug/mL",
+        "source_page": 1,
+        "source_quote": "0.5 ug/mL"
+      },
+      "dilution": null
+    },
+    {
+      "role": {
+        "value": "substrate",
+        "source_page": 1,
+        "source_quote": "Substrate: TMB"
+      },
+      "name": {
+        "value": "TMB",
+        "source_page": 1,
+        "source_quote": "Substrate: TMB"
+      },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": {
+        "value": "stop",
+        "source_page": 1,
+        "source_quote": "Stop solution: 1 M sulfuric acid"
+      },
+      "name": {
+        "value": "sulfuric acid",
+        "source_page": 1,
+        "source_quote": "Stop solution: 1 M sulfuric acid"
+      },
+      "concentration": {
+        "value": 1,
+        "unit": "M",
+        "source_page": 1,
+        "source_quote": "1 M sulfuric acid"
+      },
+      "dilution": null
+    }
+  ],
+  "steps": [
+    {
+      "order": {
+        "value": 1,
+        "source_page": 2,
+        "source_quote": "1. Coat"
+      },
+      "action": {
+        "value": "Coat the plate overnight",
+        "source_page": 2,
+        "source_quote": "Coat the plate overnight"
+      },
+      "duration": null,
+      "temperature": {
+        "value": 4,
+        "unit": "C",
+        "source_page": 2,
+        "source_quote": "4 C"
+      },
+      "wash_cycles": {
+        "value": 3,
+        "source_page": 2,
+        "source_quote": "Wash 3 times"
+      }
+    },
+    {
+      "order": {
+        "value": 2,
+        "source_page": 2,
+        "source_quote": "2. Block"
+      },
+      "action": {
+        "value": "Block",
+        "source_page": 2,
+        "source_quote": "Block for 60 minutes"
+      },
+      "duration": {
+        "value": 60,
+        "unit": "minutes",
+        "source_page": 2,
+        "source_quote": "60 minutes"
+      },
+      "temperature": {
+        "value": 25,
+        "unit": "C",
+        "source_page": 2,
+        "source_quote": "25 C"
+      },
+      "wash_cycles": {
+        "value": 3,
+        "source_page": 2,
+        "source_quote": "Wash 3 times"
+      }
+    },
+    {
+      "order": {
+        "value": 3,
+        "source_page": 2,
+        "source_quote": "3. Add"
+      },
+      "action": {
+        "value": "Add samples and standards",
+        "source_page": 2,
+        "source_quote": "Add samples and standards"
+      },
+      "duration": {
+        "value": 120,
+        "unit": "minutes",
+        "source_page": 2,
+        "source_quote": "120 minutes"
+      },
+      "temperature": {
+        "value": 25,
+        "unit": "C",
+        "source_page": 2,
+        "source_quote": "25 C"
+      },
+      "wash_cycles": {
+        "value": 3,
+        "source_page": 2,
+        "source_quote": "Wash 3 times"
+      }
+    },
+    {
+      "order": {
+        "value": 4,
+        "source_page": 2,
+        "source_quote": "4. Add"
+      },
+      "action": {
+        "value": "Add detection antibody",
+        "source_page": 2,
+        "source_quote": "Add detection antibody"
+      },
+      "duration": {
+        "value": 60,
+        "unit": "minutes",
+        "source_page": 2,
+        "source_quote": "60 minutes"
+      },
+      "temperature": {
+        "value": 25,
+        "unit": "C",
+        "source_page": 2,
+        "source_quote": "25 C"
+      },
+      "wash_cycles": {
+        "value": 3,
+        "source_page": 2,
+        "source_quote": "Wash 3 times"
+      }
+    },
+    {
+      "order": {
+        "value": 5,
+        "source_page": 2,
+        "source_quote": "5. Add"
+      },
+      "action": {
+        "value": "Add substrate, then stop solution",
+        "source_page": 2,
+        "source_quote": "Add substrate for 15 minutes at 25 C, then add stop solution"
+      },
+      "duration": {
+        "value": 15,
+        "unit": "minutes",
+        "source_page": 2,
+        "source_quote": "15 minutes"
+      },
+      "temperature": {
+        "value": 25,
+        "unit": "C",
+        "source_page": 2,
+        "source_quote": "25 C"
+      },
+      "wash_cycles": null
+    }
+  ],
+  "readout": {
+    "wavelength": {
+      "value": 450,
+      "unit": "nm",
+      "source_page": 3,
+      "source_quote": "absorbance at 450 nm"
+    },
+    "reference_wavelength": {
+      "value": 620,
+      "unit": "nm",
+      "source_page": 3,
+      "source_quote": "620 nm as the reference wavelength"
+    }
+  },
+  "standard_curve": {
+    "top_concentration": {
+      "value": 1000,
+      "unit": "pg/mL",
+      "source_page": 3,
+      "source_quote": "Top concentration 1000 pg/mL"
+    },
+    "dilution_factor": {
+      "value": 2,
+      "source_page": 3,
+      "source_quote": "2-fold dilutions"
+    },
+    "number_of_points": {
+      "value": 8,
+      "source_page": 3,
+      "source_quote": "8 points"
+    }
+  }
+}
