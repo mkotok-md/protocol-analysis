@@ -9,7 +9,7 @@ The backend is Django 6 + django-ninja, managed with uv, in `backend/`. The Djan
 
 ## Layout
 
-- One `NinjaAPI` instance lives in `backend/config/config/api.py` and is mounted in `config/urls.py` as `path("api/", api.urls)`. Create both if they don't exist yet.
+- One `NinjaAPI` instance lives in `backend/config/config/api.py` (auth defaults to `django_auth`) and is mounted in `config/urls.py` as `path("api/", api.urls)`. `core` is the app for system endpoints such as `/api/health`; use it as the reference.
 - Each Django app owns its endpoints:
   - `<app>/api.py`: a `Router` with that app's endpoints
   - `<app>/schemas.py`: Ninja `Schema` / `ModelSchema` classes
@@ -19,7 +19,7 @@ The backend is Django 6 + django-ninja, managed with uv, in `backend/`. The Djan
 ## Conventions
 
 - **Schemas, not dicts.** Every endpoint declares a `response=` schema. Use separate `XxxIn` (create/update input), `XxxPatch` (all fields optional) and `XxxOut` schemas. Prefer `ModelSchema` with an explicit `fields` list; never `fields = "__all__"`.
-- **REST shape.** Plural nouns, trailing slashes: `GET /items/`, `POST /items/` (201), `GET /items/{id}/`, `PATCH /items/{id}/`, `DELETE /items/{id}/` (204). Set status codes with `response={201: ItemOut}`.
+- **REST shape.** Plural nouns, trailing slashes: `GET /items/`, `POST /items/` (201), `GET /items/{id}/`, `PATCH /items/{id}/`, `DELETE /items/{id}/` (204). Set status codes with `response={201: ItemOut}` and return `Status(201, obj)` (`from ninja import Status`); returning a `(status, body)` tuple is deprecated.
 - **Lookups.** Use `get_object_or_404` from `django.shortcuts`. Never let `DoesNotExist` reach the client.
 - **Errors.** Raise `ninja.errors.HttpError(status, "message")` for expected failures. Validation is left to Ninja/Pydantic (422).
 - **Lists.** Paginate list endpoints with `@paginate` from `ninja.pagination` and use `select_related` / `prefetch_related` to avoid N+1 queries.
@@ -32,7 +32,7 @@ The backend is Django 6 + django-ninja, managed with uv, in `backend/`. The Djan
 ```python
 # items/api.py
 from django.shortcuts import get_object_or_404
-from ninja import Router
+from ninja import Router, Status
 from ninja.pagination import paginate
 
 from .models import Item
@@ -47,7 +47,7 @@ def list_items(request):
 
 @router.post("/", response={201: ItemOut})
 def create_item(request, payload: ItemIn):
-    return 201, Item.objects.create(**payload.dict())
+    return Status(201, Item.objects.create(**payload.dict()))
 
 @router.get("/{item_id}/", response=ItemOut)
 def get_item(request, item_id: int):
