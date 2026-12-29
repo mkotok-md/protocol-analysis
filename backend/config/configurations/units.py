@@ -1,5 +1,6 @@
 """Units a configuration may use, and conversion to one base unit per kind."""
 
+import math
 import re
 from typing import Literal
 
@@ -28,7 +29,22 @@ _FACTORS: dict[Kind, dict[str, float]] = {
     },
 }
 
-_MASSES = ("fg", "pg", "ng", "ug", "mg", "g")
+_MASS_FACTORS = {"fg": 1e-15, "pg": 1e-12, "ng": 1e-9, "ug": 1e-6, "mg": 1e-3, "g": 1.0}
+_MASSES = tuple(_MASS_FACTORS)
+_MOLAR_FACTORS = {"pM": 1e-12, "nM": 1e-9, "uM": 1e-6, "mM": 1e-3, "M": 1.0}
+_AMOUNT_FACTORS = {
+    "pmol": (1e-12, "mol"),
+    "nmol": (1e-9, "mol"),
+    "umol": (1e-6, "mol"),
+    "mmol": (1e-3, "mol"),
+    "mol": (1.0, "mol"),
+    "U": (1.0, "U"),
+    "mU": (1e-3, "U"),
+    "IU": (1.0, "IU"),
+    "mIU": (1e-3, "IU"),
+    "uIU": (1e-6, "IU"),
+}
+_VOLUME_FACTORS = {"uL": 1e-6, "mL": 1e-3, "dL": 0.1, "L": 1.0}  # in litres
 # Case matters here: mM is not MM. No rule compares concentrations, so no conversion.
 _CONCENTRATIONS = frozenset(
     {f"{mass}/{per}" for mass in _MASSES for per in ("uL", "mL", "dL", "L", "well")}
@@ -70,6 +86,43 @@ def _spelling(unit: str, kind: Kind) -> str:
 def is_allowed(unit: str, kind: Kind) -> bool:
     allowed = _CONCENTRATIONS if kind == "concentration" else _FACTORS[kind]
     return _spelling(unit, kind) in allowed
+
+
+def _concentration(value: float, unit: str) -> tuple[float, str]:
+    """Mass, moles or activity per volume in a base unit. Other units only match themselves."""
+    spelling = _spelling(unit, "concentration")
+    if spelling.startswith("%"):
+        return value, "%"
+    if spelling in _MOLAR_FACTORS:
+        return value * _MOLAR_FACTORS[spelling], "mol/L"
+    mass, _, per = spelling.partition("/")
+    if mass in _AMOUNT_FACTORS:
+        factor, base = _AMOUNT_FACTORS[mass]
+        return value * factor, f"{base}/{per}"
+    if mass in _MASS_FACTORS and (per == "well" or per in _VOLUME_FACTORS):
+        if per == "well":
+            return value * _MASS_FACTORS[mass], "g/well"
+        return value * _MASS_FACTORS[mass] / _VOLUME_FACTORS[per], "g/L"
+    return value, "x" if spelling == "X" else spelling
+
+
+def same_quantity(
+    first: tuple[float, str | None], second: tuple[float, str | None], kind: Kind
+) -> bool:
+    """Whether two quantities are equal, whatever their units: 1 h and 60 min are."""
+    (value, unit), (other, other_unit) = first, second
+    if unit is None or other_unit is None:
+        return unit == other_unit and math.isclose(value, other)
+    if not (is_allowed(unit, kind) and is_allowed(other_unit, kind)):
+        same_spelling = _spelling(unit, kind) == _spelling(other_unit, kind)
+        return same_spelling and math.isclose(value, other)
+    if kind == "concentration":
+        (value, unit), (other, other_unit) = (
+            _concentration(value, unit),
+            _concentration(other, other_unit),
+        )
+        return unit == other_unit and math.isclose(value, other)
+    return to_base(value, unit, kind) == to_base(other, other_unit, kind)
 
 
 def to_base(value: float, unit: str | None, kind: Kind) -> float | None:
