@@ -52,6 +52,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     "core",
     "protocols",
+    "extraction",
     "ground_truth",
 ]
 
@@ -132,6 +133,13 @@ CELERY_TASK_TIME_LIMIT = 15 * 60
 
 PROTOCOLS_S3_BUCKET = os.environ.get("PROTOCOLS_S3_BUCKET", "protocols")
 PROTOCOL_MAX_UPLOAD_MB = int(os.environ.get("PROTOCOL_MAX_UPLOAD_MB", "20"))
+
+
+# Drafting configurations with an LLM (extraction/llm.py)
+
+OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "")
+EXTRACTION_MODEL = os.environ.get("EXTRACTION_MODEL") or "gpt-6-luna"
+EXTRACTION_REASONING_EFFORT = os.environ.get("EXTRACTION_REASONING_EFFORT") or "medium"
 
 
 # Password validation

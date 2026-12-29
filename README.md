@@ -95,9 +95,22 @@ A field the protocol doesn't give is `null`, never guessed, but its key must be 
 
 The rules check that a quote is on its page, not that it supports the value: 450 with a quote that says 405 nm passes. That stays the reviewer's call.
 
+## Drafting with AI
+
+| Endpoint | Purpose |
+| --- | --- |
+| `POST /api/protocols/{id}/drafts` | Start a draft. 409 if the text isn't ready or a draft is already being made |
+| `GET /api/protocols/{id}/drafts/latest` | `latest`: the newest draft with its status and rule problems. `last_successful`: the newest one that worked. Either can be `null` |
+
+A Celery task sends the protocol's text, with page numbers, to OpenAI in one prompt. Structured Outputs makes the answer fit the configuration schema, and `check_configuration` runs on every draft. Each run saves the model, prompt version, tokens and time. Timeouts, rate limits and outages are retried three times. After that, or if trying again can't help, the run ends as `failed` with a reason.
+
+It needs `OPENAI_API_KEY` in `.env` and credit on the OpenAI account. Upload public protocols only: their text is sent to OpenAI. In the app, open a protocol and click **Draft with AI**, then click a value to see its source. Drafts are read-only for now. `docs/demo.md` walks through it.
+
+Prompts are in `extraction/prompts.py`. Don't edit a version that has been used; add a new one. Tests replay recorded answers from `extraction/tests/cassettes/`, without the key or account details; `test_recorded.py` says how to record again.
+
 ## Ground truth
 
-`backend/config/ground_truth/` holds 20 public protocols and their expected configurations, written by hand, for measuring extraction. No value may come from a model. `GUIDE.md` there explains how to label.
+`backend/config/ground_truth/` holds 20 public protocols and their expected configurations, for measuring extraction. **The current values are drafts written by AI that no person has checked yet**, so every protocol is `done: false`. `GUIDE.md` there explains how to label.
 
 ```bash
 cd backend
@@ -106,6 +119,17 @@ uv run config/manage.py check_ground_truth tnf    # every problem in one protoco
 ```
 
 It checks each file against the schema, the rules and the text of its PDF. A protocol marked `done` in `manifest.json` must have no errors, or CI fails. The PDFs are from protocols.io under CC BY 4.0; `manifest.json` has their authors and sources.
+
+### Evaluation
+
+```bash
+cd backend
+uv run config/manage.py evaluate_extraction tnf                        # one protocol, on screen
+uv run config/manage.py evaluate_extraction                            # all 20, saves a report
+uv run config/manage.py evaluate_extraction --prompt v2 --compare v1   # before and after
+```
+
+Reports and raw answers go to `ground_truth/results/`. Saved answers are reused, so scoring again is free; `--rerun` asks the model again. Until every protocol is `done`, reports are marked provisional. `ground_truth/EVALUATION.md` explains the scoring and which fields need the model.
 
 ## Local development without Docker
 
@@ -141,6 +165,7 @@ uv run mypy .
 uv run pytest
 
 cd frontend
+npm test        # quote highlighting
 npm run build   # vue-tsc type check, then the production build
 ```
 
@@ -162,7 +187,9 @@ All settings come from environment variables. `.env.example` lists them, with th
 | `AWS_ENDPOINT_URL`, `AWS_DEFAULT_REGION`, `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY` | S3 access, read by boto3. Compose points them at LocalStack |
 | `PROTOCOLS_S3_BUCKET` | Bucket for protocol PDFs, created on first upload. Default `protocols` |
 | `PROTOCOL_MAX_UPLOAD_MB` | Largest PDF accepted. Default 20 |
-| `OPENAI_API_KEY`, `ANTHROPIC_API_KEY` | LLM extraction (from PTCL-6) |
+| `OPENAI_API_KEY` | Drafting configurations. Without it, drafts fail with a clear message |
+| `EXTRACTION_MODEL`, `EXTRACTION_REASONING_EFFORT` | OpenAI model and its effort. Default `gpt-6-luna` and `medium` |
+| `ANTHROPIC_API_KEY` | Not used yet |
 
 ## Working with Claude Code
 
