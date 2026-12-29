@@ -154,7 +154,66 @@ A filled-in measurement also has a unit:
 
 Measurements are `volume_per_well`, `concentration`, `duration`, `temperature`, both wavelengths and `top_concentration`. Write numbers without quotation marks. If there are no reagents to list, use `[]`.
 
-A complete made-up example is `../configurations/tests/data/sample_elisa.json`.
+For a whole file in this format, see `../configurations/tests/data/sample_elisa.json`. Use it for the JSON only: it is test data, and it puts washes and the stop solution inside other steps and has no reading step, so your labels should look different.
+
+## Worked example
+
+Part of a made-up protocol, all on page 1:
+
+> Mouse Protein X indirect ELISA
+> 1. Coat a 96-well plate with 100 µL/well of Protein X at 2 µg/mL overnight at 4 °C.
+> 2. Wash 3 times with PBS-T.
+> 3. Add 50 µL of diluted serum per well and incubate for 1-2 h at room temperature.
+> 4. Wash 3 times with PBS-T.
+> 5. Add HRP anti-mouse IgG diluted 1:5000 and incubate for 1 h at 37 °C.
+
+The plate:
+
+```json
+"plate": {
+  "well_count": { "value": 96, "source_page": 1, "source_quote": "96-well plate" },
+  "volume_per_well": { "value": 50, "unit": "µL", "source_page": 1, "source_quote": "Add 50 µL of diluted serum per well" }
+}
+```
+
+The reagent in step 5:
+
+```json
+{
+  "role": { "value": "detection", "source_page": 1, "source_quote": "Add HRP anti-mouse IgG diluted 1:5000" },
+  "name": { "value": "HRP anti-mouse IgG", "source_page": 1, "source_quote": "Add HRP anti-mouse IgG diluted 1:5000" },
+  "concentration": null,
+  "dilution": { "value": 5000, "source_page": 1, "source_quote": "diluted 1:5000" }
+}
+```
+
+Steps 2 and 3:
+
+```json
+{
+  "order": { "value": 2, "source_page": 1, "source_quote": "Wash 3 times with PBS-T" },
+  "action": { "value": "Wash with PBS-T", "source_page": 1, "source_quote": "Wash 3 times with PBS-T" },
+  "duration": null,
+  "temperature": null,
+  "wash_cycles": { "value": 3, "source_page": 1, "source_quote": "Wash 3 times with PBS-T" }
+},
+{
+  "order": { "value": 3, "source_page": 1, "source_quote": "Add 50 µL of diluted serum" },
+  "action": { "value": "Add diluted serum and incubate at room temperature", "source_page": 1, "source_quote": "Add 50 µL of diluted serum per well and incubate for 1-2 h at room temperature" },
+  "duration": { "value": 1, "unit": "h", "source_page": 1, "source_quote": "incubate for 1-2 h at room temperature" },
+  "temperature": null,
+  "wash_cycles": null
+}
+```
+
+| The protocol says | Label | Why |
+| --- | --- | --- |
+| 100 µL coating, 50 µL serum | `volume_per_well` is `50` | It means the sample volume |
+| "1-2 h" | `1` | The lower number, quoting the whole range |
+| "room temperature" | Temperature `null` | There is no number, so the words go in `action` |
+| "overnight" in step 1 | Duration `null` | The same; the temperature is still `4` |
+| "1:5000" | `5000` | The second number only |
+| "diluted serum" | Not in `reagents` | Samples aren't listed there |
 
 ## Before you mark one as done
 
