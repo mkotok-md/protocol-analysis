@@ -1,0 +1,12 @@
+{
+  "assay": { "name": null, "format": null, "target": null, "sample_type": null },
+  "plate": { "well_count": null, "volume_per_well": null },
+  "reagents": [
+    { "role": null, "name": null, "concentration": null, "dilution": null }
+  ],
+  "steps": [
+    { "order": null, "action": null, "duration": null, "temperature": null, "wash_cycles": null }
+  ],
+  "readout": { "wavelength": null, "reference_wavelength": null },
+  "standard_curve": { "top_concentration": null, "dilution_factor": null, "number_of_points": null }
+}

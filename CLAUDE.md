@@ -10,6 +10,7 @@ Monorepo with a Vue frontend and a Django API backend.
 - `docker-compose.yml`: postgres (18), redis (8), localstack (S3; needs `LOCALSTACK_AUTH_TOKEN`), backend, worker (Celery), frontend.
 - Django apps live in `backend/config/` next to `manage.py`. `core` holds system endpoints (`GET /api/health`) and the sample `ping` task. `protocols` holds PDF upload (`/api/protocols`, public for now), S3 storage and text extraction by page (PyMuPDF, in Celery).
 - `backend/config/configurations/` is plain Python, not a Django app: the configuration models (`schema.py`) and the rules that check them (`rules.py`). Keep Django, database and model calls out of it. Every rule needs a passing and a failing case in `tests/test_rules.py`.
+- `ground_truth` holds the hand-written expected configurations of 20 public protocols and the commands that check them. **Never write, suggest or correct values in `ground_truth/configurations/`**, since they measure the model; report problems and leave the fix to a person. `GUIDE.md` has the labelling rules.
 
 ## Commands
 
@@ -25,6 +26,7 @@ Frontend (in `frontend/`):
 Backend (in `backend/`):
 - `uv sync`, `uv add <pkg>` (never pip install)
 - `uv run config/manage.py runserver | migrate | makemigrations | check`
+- `uv run config/manage.py check_ground_truth [id]` checks the ground truth files
 - Celery worker: `cd config && uv run celery -A config worker --loglevel=info`
 - Checks: `uv run ruff check .`, `uv run ruff format .`, `uv run mypy .` (strict, django-stubs), `uv run pytest` (pytest-django). Hooks run them for you and send failures back to fix: after every edit of a backend `.py` file, Ruff and MyPy check that file (`.claude/hooks/py-file-checks.sh`); when you finish, Ruff, MyPy and Pytest run on all of backend/ if it has uncommitted changes or commits not on main (`.claude/hooks/backend-checks.sh`).
 

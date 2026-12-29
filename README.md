@@ -95,6 +95,18 @@ A field the protocol doesn't give is `null`, never guessed, but its key must be 
 
 The rules check that a quote is on its page, not that it supports the value: 450 with a quote that says 405 nm passes. That stays the reviewer's call.
 
+## Ground truth
+
+`backend/config/ground_truth/` holds 20 public protocols and their expected configurations, written by hand, for measuring extraction. No value may come from a model. `GUIDE.md` there explains how to label.
+
+```bash
+cd backend
+uv run config/manage.py check_ground_truth        # all files, with progress
+uv run config/manage.py check_ground_truth tnf    # every problem in one protocol
+```
+
+It checks each file against the schema, the rules and the text of its PDF. A protocol marked `done` in `manifest.json` must have no errors, or CI fails. The PDFs are from protocols.io under CC BY 4.0; `manifest.json` has their authors and sources.
+
 ## Local development without Docker
 
 Postgres and Redis can still run in Docker (`docker compose up -d postgres redis`), or skip them: without `POSTGRES_HOST` Django uses SQLite, and without `REDIS_URL` it uses an in-memory cache.
