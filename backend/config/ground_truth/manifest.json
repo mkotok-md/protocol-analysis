@@ -8,7 +8,13 @@
       "license": "CC BY 4.0",
       "sha256": "f57ef78aa12c99ec8ee4db49d26398eb70840e628334b813bf6c8792c5a4969a",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
     },
     {
       "id": "alpha-synuclein",
@@ -38,7 +44,13 @@
       "license": "CC BY 4.0",
       "sha256": "fb587d66ae103f4370e03d927135435527735ebcc5131113e0afb8a5ac0470be",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
     },
     {
       "id": "covid-antigen",
@@ -48,7 +60,13 @@
       "license": "CC BY 4.0",
       "sha256": "814d9b9ef51552726698e6d51e3ee0d91dc8ffe788f3e2c61b00612802cf7163",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "unit.not_allowed",
+          "field": "steps[0].temperature",
+          "reason": "The protocol writes 4° without C"
+        }
+      ]
     },
     {
       "id": "covid-dogs-cats",
@@ -58,7 +76,13 @@
       "license": "CC BY 4.0",
       "sha256": "f56073d95e658ad2bfa0ee8a6b0df60b9a3fa9e7066bcd5bd276b75012596182",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
     },
     {
       "id": "covid-rbd",
@@ -88,7 +112,13 @@
       "license": "CC BY 4.0",
       "sha256": "2d9997e0678051ee21e88e43263fded858c5ca2bae2f2299b4f59dcfca52d966",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
     },
     {
       "id": "hapten-coated",
@@ -98,7 +128,13 @@
       "license": "CC BY 4.0",
       "sha256": "62a91ea2af6b00cbef69264ecad2d7bcb4abd054617c01f8f28809bfc7ba722a",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "unit.not_allowed",
+          "field": "reagents[0].concentration",
+          "reason": "The protocol writes nmol/ml"
+        }
+      ]
     },
     {
       "id": "hiv-egg-yolk",
@@ -108,7 +144,13 @@
       "license": "CC BY 4.0",
       "sha256": "aa19806f6846cd36421af97771216a236470b428e00e08deb2136be0c1ce20d6",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "unit.not_allowed",
+          "field": "reagents[0].concentration",
+          "reason": "The protocol gives an amount in ng, not a concentration"
+        }
+      ]
     },
     {
       "id": "hiv-human-serum",
@@ -118,7 +160,13 @@
       "license": "CC BY 4.0",
       "sha256": "6163aa082593a830e3947e2d685513fbbb3242af226818406d93905be06df1c0",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "unit.not_allowed",
+          "field": "reagents[0].concentration",
+          "reason": "The protocol gives an amount in ng, not a concentration"
+        }
+      ]
     },
     {
       "id": "indirect-abcam",
@@ -128,7 +176,13 @@
       "license": "CC BY 4.0",
       "sha256": "0cbb0988e86d8a1d3d4b672229fcdfac352c85aab3280310117877fe019dc94a",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
     },
     {
       "id": "pk-biotherapeutic",
@@ -138,7 +192,18 @@
       "license": "CC BY 4.0",
       "sha256": "44ae29b45150584a5a8c947db3bb3e5f4478a572bd5446f266f120ce1864f12d",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        },
+        {
+          "rule": "combination.sandwich_antibodies",
+          "field": "reagents",
+          "reason": "Pre-coated kit; the protocol doesn't name the coating reagent"
+        }
+      ]
     },
     {
       "id": "precoated-sandwich",
@@ -178,7 +243,13 @@
       "license": "CC BY 4.0",
       "sha256": "3ccf5ce1a4eb5cf82b81793a89d49af89832acf3e9cf5e5c2c56c700a701b6e8",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
     },
     {
       "id": "spa-inhibition",
@@ -198,7 +269,13 @@
       "license": "CC BY 4.0",
       "sha256": "511c0dbbed50fff58bf2ddc5a5d16926d2ae33abfe3bed966d1d84522fa14098",
       "done": false,
-      "exceptions": []
+      "exceptions": [
+        {
+          "rule": "combination.sandwich_antibodies",
+          "field": "reagents",
+          "reason": "Pre-coated kit; the protocol doesn't name the coating reagent"
+        }
+      ]
     }
   ]
 }

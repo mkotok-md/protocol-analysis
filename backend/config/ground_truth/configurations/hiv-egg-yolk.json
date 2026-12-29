@@ -1,12 +1,132 @@
 {
-  "assay": { "name": null, "format": null, "target": null, "sample_type": null },
-  "plate": { "well_count": null, "volume_per_well": null },
+  "assay": {
+    "name": { "value": "ELISA for anti-HIV peptide antibodies in the egg yolks of brown Leghorn layer hens", "source_page": 1, "source_quote": "ELISA for anti-HIV peptide antibodies in the egg yolks of brown Leghorn layer hens" },
+    "format": { "value": "indirect", "source_page": 3, "source_quote": "horseradish peroxidase labeled anti-IgY conjugate" },
+    "target": { "value": "anti-HIV peptide antibodies", "source_page": 1, "source_quote": "ELISA for anti-HIV peptide antibodies" },
+    "sample_type": { "value": "egg yolks", "source_page": 1, "source_quote": "egg yolks of brown Leghorn layer hens" }
+  },
+  "plate": {
+    "well_count": { "value": 96, "source_page": 3, "source_quote": "96-well polystyrene microplates" },
+    "volume_per_well": { "value": 50, "unit": "µl", "source_page": 3, "source_quote": "Fifty µl of water soluble fraction (WSF)" }
+  },
   "reagents": [
-    { "role": null, "name": null, "concentration": null, "dilution": null }
+    {
+      "role": { "value": "coating", "source_page": 3, "source_quote": "coated with 100 ng of 579-601 of the HIV gp41" },
+      "name": { "value": "579-601 of the HIV gp41", "source_page": 3, "source_quote": "coated with 100 ng of 579-601 of the HIV gp41" },
+      "concentration": { "value": 100, "unit": "ng", "source_page": 3, "source_quote": "coated with 100 ng" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "blocking", "source_page": 3, "source_quote": "blocking solution (3% non-fat milk in PBS)" },
+      "name": { "value": "non-fat milk", "source_page": 3, "source_quote": "blocking solution (3% non-fat milk in PBS)" },
+      "concentration": { "value": 3, "unit": "%", "source_page": 3, "source_quote": "3% non-fat milk in PBS" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 3, "source_quote": "horseradish peroxidase labeled anti-IgY conjugate" },
+      "name": { "value": "horseradish peroxidase labeled anti-IgY conjugate", "source_page": 3, "source_quote": "horseradish peroxidase labeled anti-IgY conjugate" },
+      "concentration": null,
+      "dilution": { "value": 30000, "source_page": 3, "source_quote": "diluted 1:30,000" }
+    },
+    {
+      "role": { "value": "substrate", "source_page": 3, "source_quote": "50 µl of tetramethylbenzidine (TMB" },
+      "name": { "value": "tetramethylbenzidine (TMB)", "source_page": 3, "source_quote": "50 µl of tetramethylbenzidine (TMB" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 3, "source_quote": "the reaction is stopped with a solution of 3M HCl" },
+      "name": { "value": "HCl", "source_page": 3, "source_quote": "the reaction is stopped with a solution of 3M HCl" },
+      "concentration": { "value": 3, "unit": "M", "source_page": 3, "source_quote": "3M HCl" },
+      "dilution": null
+    }
   ],
   "steps": [
-    { "order": null, "action": null, "duration": null, "temperature": null, "wash_cycles": null }
+    {
+      "order": { "value": 1, "source_page": 3, "source_quote": "The 96-well polystyrene microplates" },
+      "action": { "value": "Coat with HIV peptide in coating buffer", "source_page": 3, "source_quote": "is coated with 100 ng of 579-601 of the HIV gp41" },
+      "duration": { "value": 4.1, "unit": "h", "source_page": 3, "source_quote": "for 4.1 h at 37°C" },
+      "temperature": { "value": 37, "unit": "°C", "source_page": 3, "source_quote": "for 4.1 h at 37°C" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 3, "source_quote": "each microplate is washed four times" },
+      "action": { "value": "Wash with 10% PBS-Tween 20", "source_page": 3, "source_quote": "each microplate is washed four times" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "washed four times with 10% PBS-Tween 20" }
+    },
+    {
+      "order": { "value": 3, "source_page": 3, "source_quote": "the blocking solution (3% non-fat milk in PBS) added" },
+      "action": { "value": "Add blocking solution and incubate at RT", "source_page": 3, "source_quote": "the blocking solution (3% non-fat milk in PBS) added" },
+      "duration": { "value": 1.3, "unit": "h", "source_page": 3, "source_quote": "incubated at 1.30 h at RT" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 3, "source_quote": "the microplate is washed as previously" },
+      "action": { "value": "Wash as previously", "source_page": 3, "source_quote": "the microplate is washed as previously" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "washed four times with 10% PBS-Tween 20" }
+    },
+    {
+      "order": { "value": 5, "source_page": 3, "source_quote": "Fifty µl of water soluble fraction (WSF)" },
+      "action": { "value": "Add diluted water soluble fraction (WSF) and incubate at RT", "source_page": 3, "source_quote": "Fifty µl of water soluble fraction (WSF)" },
+      "duration": { "value": 1, "unit": "h", "source_page": 3, "source_quote": "incubated for 1h at RT" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 3, "source_quote": "washed four times as previously" },
+      "action": { "value": "Wash as previously", "source_page": 3, "source_quote": "washed four times as previously" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "washed four times as previously" }
+    },
+    {
+      "order": { "value": 7, "source_page": 3, "source_quote": "50 µl of horseradish peroxidase labeled anti-IgY conjugate" },
+      "action": { "value": "Add horseradish peroxidase labeled anti-IgY conjugate and incubate at RT", "source_page": 3, "source_quote": "50 µl of horseradish peroxidase labeled anti-IgY conjugate" },
+      "duration": { "value": 1, "unit": "h", "source_page": 3, "source_quote": "incubated again for 1h at RT" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 3, "source_quote": "then, washed four times" },
+      "action": { "value": "Wash", "source_page": 3, "source_quote": "then, washed four times" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "then, washed four times" }
+    },
+    {
+      "order": { "value": 9, "source_page": 3, "source_quote": "50 µl of tetramethylbenzidine" },
+      "action": { "value": "Add TMB and incubate in the dark", "source_page": 3, "source_quote": "50 µl of tetramethylbenzidine" },
+      "duration": { "value": 16, "unit": "min", "source_page": 3, "source_quote": "further incubation of 16 min in the dark" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 10, "source_page": 3, "source_quote": "the reaction is stopped" },
+      "action": { "value": "Stop the reaction with HCl", "source_page": 3, "source_quote": "the reaction is stopped" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 11, "source_page": 4, "source_quote": "each microplate is read" },
+      "action": { "value": "Read each microplate", "source_page": 4, "source_quote": "each microplate is read" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
   ],
-  "readout": { "wavelength": null, "reference_wavelength": null },
-  "standard_curve": { "top_concentration": null, "dilution_factor": null, "number_of_points": null }
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 4, "source_quote": "microplate reader at 450 nm" },
+    "reference_wavelength": null
+  },
+  "standard_curve": {
+    "top_concentration": null,
+    "dilution_factor": null,
+    "number_of_points": null
+  }
 }

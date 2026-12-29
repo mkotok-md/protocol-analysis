@@ -1,12 +1,125 @@
 {
-  "assay": { "name": null, "format": null, "target": null, "sample_type": null },
-  "plate": { "well_count": null, "volume_per_well": null },
+  "assay": {
+    "name": { "value": "Indirect Enzyme Linked Immunosorbent Assay (ELISA) for Detection of Anti-HIV Antibodies in Human Serum", "source_page": 1, "source_quote": "Indirect Enzyme Linked Immunosorbent Assay (ELISA) for Detection of Anti- HIV Antibodies in Human Serum" },
+    "format": { "value": "indirect", "source_page": 1, "source_quote": "Indirect Enzyme Linked Immunosorbent Assay" },
+    "target": { "value": "Anti-HIV Antibodies", "source_page": 1, "source_quote": "Detection of Anti-HIV Antibodies in Human Serum" },
+    "sample_type": { "value": "Human Serum", "source_page": 1, "source_quote": "Antibodies in Human Serum" }
+  },
+  "plate": {
+    "well_count": { "value": 96, "source_page": 3, "source_quote": "96 well polystyrene microplate" },
+    "volume_per_well": { "value": 25, "unit": "µl", "source_page": 3, "source_quote": "25 µl of 1:16 diluted human sera" }
+  },
   "reagents": [
-    { "role": null, "name": null, "concentration": null, "dilution": null }
+    {
+      "role": { "value": "coating", "source_page": 3, "source_quote": "50 ng of a mixture of synthetic peptides" },
+      "name": { "value": "mixture of synthetic peptides", "source_page": 3, "source_quote": "50 ng of a mixture of synthetic peptides" },
+      "concentration": { "value": 50, "unit": "ng", "source_page": 3, "source_quote": "coated with 50 ng" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "blocking", "source_page": 3, "source_quote": "blocked with 3% non-fat milk in PBS" },
+      "name": { "value": "non-fat milk", "source_page": 3, "source_quote": "blocked with 3% non-fat milk in PBS" },
+      "concentration": { "value": 3, "unit": "%", "source_page": 3, "source_quote": "3% non-fat milk in PBS" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 3, "source_quote": "recombinant protein LA-HRP conjugate" },
+      "name": { "value": "recombinant protein LA-HRP conjugate", "source_page": 3, "source_quote": "recombinant protein LA-HRP conjugate" },
+      "concentration": null,
+      "dilution": { "value": 5000, "source_page": 3, "source_quote": "diluted 1:5000" }
+    },
+    {
+      "role": { "value": "substrate", "source_page": 3, "source_quote": "25 µl TMB is added" },
+      "name": { "value": "TMB", "source_page": 3, "source_quote": "25 µl TMB is added" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 3, "source_quote": "The reaction is stopped with 3M H2SO4" },
+      "name": { "value": "H2SO4", "source_page": 3, "source_quote": "The reaction is stopped with 3M H2SO4" },
+      "concentration": { "value": 3, "unit": "M", "source_page": 3, "source_quote": "3M H2SO4" },
+      "dilution": null
+    }
   ],
   "steps": [
-    { "order": null, "action": null, "duration": null, "temperature": null, "wash_cycles": null }
+    {
+      "order": { "value": 1, "source_page": 3, "source_quote": "The 96 well polystyrene microplate" },
+      "action": { "value": "Coat with a mixture of synthetic peptides", "source_page": 3, "source_quote": "is coated with 50 ng of a mixture of synthetic peptides" },
+      "duration": { "value": 4, "unit": "h", "source_page": 3, "source_quote": "for 4 h at 37ºC" },
+      "temperature": { "value": 37, "unit": "ºC", "source_page": 3, "source_quote": "for 4 h at 37ºC" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 3, "source_quote": "The microplate is blocked" },
+      "action": { "value": "Block with 3% non-fat milk in PBS at room temperature (RT)", "source_page": 3, "source_quote": "The microplate is blocked" },
+      "duration": { "value": 1, "unit": "h", "source_page": 3, "source_quote": "1h at room temperature" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 3, "source_page": 3, "source_quote": "The microplate is washed 4X" },
+      "action": { "value": "Wash with PBS-Tween-20", "source_page": 3, "source_quote": "The microplate is washed 4X" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "The microplate is washed 4X with PBS-Tween-20" }
+    },
+    {
+      "order": { "value": 4, "source_page": 3, "source_quote": "Duplicates of 25 µl" },
+      "action": { "value": "Add diluted human sera and incubate at RT", "source_page": 3, "source_quote": "Duplicates of 25 µl" },
+      "duration": { "value": 90, "unit": "min", "source_page": 3, "source_quote": "After incubation for 90 min at RT the microplate is washed" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 5, "source_page": 3, "source_quote": "the microplate is washed 4X with PBS-Tween 20" },
+      "action": { "value": "Wash with PBS-Tween 20", "source_page": 3, "source_quote": "the microplate is washed 4X with PBS-Tween 20" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "the microplate is washed 4X with PBS-Tween 20" }
+    },
+    {
+      "order": { "value": 6, "source_page": 3, "source_quote": "25 µl of a chimeric commercially-prepared recombinant protein" },
+      "action": { "value": "Add recombinant protein LA-HRP conjugate and incubate at RT", "source_page": 3, "source_quote": "25 µl of a chimeric commercially-prepared recombinant protein" },
+      "duration": { "value": 90, "unit": "min", "source_page": 3, "source_quote": "After incubation for 90 min at RT and rewashing steps" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 3, "source_quote": "rewashing steps" },
+      "action": { "value": "Rewash", "source_page": 3, "source_quote": "rewashing steps" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 3, "source_quote": "25 µl TMB is added" },
+      "action": { "value": "Add TMB and incubate in the dark", "source_page": 3, "source_quote": "25 µl TMB is added" },
+      "duration": { "value": 15, "unit": "min", "source_page": 3, "source_quote": "for 15 min in the dark" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 9, "source_page": 3, "source_quote": "The reaction is stopped" },
+      "action": { "value": "Stop the reaction with H2SO4", "source_page": 3, "source_quote": "The reaction is stopped" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 10, "source_page": 3, "source_quote": "The microplate is read" },
+      "action": { "value": "Read the microplate", "source_page": 3, "source_quote": "The microplate is read" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
   ],
-  "readout": { "wavelength": null, "reference_wavelength": null },
-  "standard_curve": { "top_concentration": null, "dilution_factor": null, "number_of_points": null }
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 3, "source_quote": "microplate reader at 450 nm" },
+    "reference_wavelength": null
+  },
+  "standard_curve": {
+    "top_concentration": null,
+    "dilution_factor": null,
+    "number_of_points": null
+  }
 }

@@ -226,6 +226,34 @@ Steps 2 and 3:
 
 ## Notes
 
-| id | Field | What was unclear | What I chose |
+The current values are **drafts written by Claude and not yet reviewed**. Check each one against its PDF before setting `done`.
+
+| id | Field | What was unclear | What the draft has |
 | --- | --- | --- | --- |
-| | | | |
+| rbm3 | format, conjugate role | Never says competitive. The only binder added is labelled RBM3 | `competitive`, role `null` |
+| covid-dogs-cats | format | Called indirect, but uses antigen on the plate and labelled antigen | `sandwich` |
+| covid-dogs-cats | second wash | Steps 12–13 add wash solution once, with no count | `null` |
+| tnf | format | Never says sandwich. The standard concentrations are only in an image | `sandwich`; top concentration and factor `null` |
+| spa-inhibition | target, conjugate role | Ab-2 is the sample, and labelled SpA competes with it | Target Ab-2, role `null` |
+| spa-inhibition | coating concentration | 100 μg/ml is before mixing with 2.8 ml of buffer | `null` |
+| spa-inhibition | stop solution | Listed in the materials, never used in a step | Left out |
+| hapten-coated | whole file | Two procedures: antibody binding (1–25) and competitive (26–36) | Competitive, with coating from steps 1–16 |
+| hapten-coated | volume | Says 100 ml per well, clearly meant as µl | `100` `ml`, as written |
+| hapten-coated | reagents | Acid and APTES treat the plate before coating | Steps only, not reagents |
+| covid-antigen | target, antibodies | Spike and NP are measured together | The first one, Spike |
+| covid-antigen | detection step | Adding the antibodies has no step of its own; 60 min appears only under optimization | A step with duration `null` |
+| covid-rbd | plate, volumes | Gives both 384 and 96 wells | 384 wells throughout |
+| covid-rbd | target | Never says it measures antibodies against RBD | `null` |
+| egfr | sample, volume | No sample: a dilution series of the antibody is tested | `null` for both; the antibody is `detection` |
+| egfr | antibody concentration | A dilution series, not a range | The lowest, 7.629 pg/ml |
+| protein-lg | sample, volume | Immunoglobulins or serum are coated directly | Purified immunoglobulins as the coating; sample `null` |
+| indirect-abcam | coating reagent | The sample itself is coated | No coating reagent |
+| indirect-abcam | antibody dilutions | Only examples to optimize from | `null` |
+| hiv-egg-yolk, protein-lg | duration | "1.30 h" may mean 1 h 30 min | `1.3`, as written |
+| hiv-human-serum | last wash | "rewashing steps", with no count | `null` |
+| alpha-synuclein | last step | Development and reading are one step, "up to 60 min" | One step, 60 min |
+| albuwell-m | standard points | Tubes 1–6, but only five concentrations are listed | `6` |
+| precoated-sandwich | standard points | "8-point" seems to include the blank | `7` (S1–S7) |
+| precoated-sandwich | top concentration | 1000 pg/mL is only an example | `1000` |
+| avian-prolactin, biolegend-sandwich | duration | Times are written as `24:00:00` | The hours or minutes they stand for |
+| indirect-abcam, hapten-coated | temperature unit | The PDF text has `oC` for °C | `°C` |

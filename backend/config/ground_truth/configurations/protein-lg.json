@@ -1,12 +1,111 @@
 {
-  "assay": { "name": null, "format": null, "target": null, "sample_type": null },
-  "plate": { "well_count": null, "volume_per_well": null },
+  "assay": {
+    "name": { "value": "Direct ELISA for investigating the binding of recombinant or chemically-made Protein-LG to immunoglobulins", "source_page": 1, "source_quote": "Direct ELISA for investigating the binding of recombinant or chemically-made Protein-LG to immunoglobulins" },
+    "format": { "value": "direct", "source_page": 1, "source_quote": "Direct ELISA" },
+    "target": { "value": "immunoglobulins", "source_page": 1, "source_quote": "Protein-LG to immunoglobulins" },
+    "sample_type": null
+  },
+  "plate": {
+    "well_count": { "value": 96, "source_page": 3, "source_quote": "96 well microtitre plate" },
+    "volume_per_well": null
+  },
   "reagents": [
-    { "role": null, "name": null, "concentration": null, "dilution": null }
+    {
+      "role": { "value": "coating", "source_page": 3, "source_quote": "1 µg/µl per well of purified immunoglobulins" },
+      "name": { "value": "purified immunoglobulins", "source_page": 3, "source_quote": "1 µg/µl per well of purified immunoglobulins" },
+      "concentration": { "value": 1, "unit": "µg/µl", "source_page": 3, "source_quote": "coated overnight at 4°C with 1 µg/µl per well" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "blocking", "source_page": 3, "source_quote": "treated with bovine serum albumin solution" },
+      "name": { "value": "bovine serum albumin", "source_page": 3, "source_quote": "treated with bovine serum albumin solution" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 3, "source_quote": "peroxidase-labeled-protein-LG conjugate" },
+      "name": { "value": "peroxidase-labeled-protein-LG conjugate", "source_page": 3, "source_quote": "peroxidase-labeled-protein-LG conjugate" },
+      "concentration": null,
+      "dilution": { "value": 3000, "source_page": 3, "source_quote": "diluted 1:3000" }
+    },
+    {
+      "role": { "value": "substrate", "source_page": 3, "source_quote": "3,3',5,5' - tetramethylbenzidine (TMB" },
+      "name": { "value": "3,3',5,5'-tetramethylbenzidine (TMB)", "source_page": 3, "source_quote": "3,3',5,5' - tetramethylbenzidine (TMB" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 3, "source_quote": "stopped with 50 µl of 3M H2SO4" },
+      "name": { "value": "H2SO4", "source_page": 3, "source_quote": "stopped with 50 µl of 3M H2SO4" },
+      "concentration": { "value": 3, "unit": "M", "source_page": 3, "source_quote": "3M H2SO4" },
+      "dilution": null
+    }
   ],
   "steps": [
-    { "order": null, "action": null, "duration": null, "temperature": null, "wash_cycles": null }
+    {
+      "order": { "value": 1, "source_page": 3, "source_quote": "The 96 well microtitre plate is coated" },
+      "action": { "value": "Coat overnight with purified immunoglobulins", "source_page": 3, "source_quote": "coated overnight at 4°C" },
+      "duration": null,
+      "temperature": { "value": 4, "unit": "°C", "source_page": 3, "source_quote": "coated overnight at 4°C" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 3, "source_quote": "plate is treated with bovine serum albumin" },
+      "action": { "value": "Treat plate with bovine serum albumin solution", "source_page": 3, "source_quote": "plate is treated with bovine serum albumin" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 3, "source_page": 3, "source_quote": "washed 4X with PBS-Tween" },
+      "action": { "value": "Wash with PBS-Tween", "source_page": 3, "source_quote": "washed 4X with PBS-Tween" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "washed 4X with PBS-Tween" }
+    },
+    {
+      "order": { "value": 4, "source_page": 3, "source_quote": "50 µl of peroxidase-labeled-protein-LG conjugate" },
+      "action": { "value": "Add peroxidase-labeled-protein-LG conjugate and incubate at RT", "source_page": 3, "source_quote": "50 µl of peroxidase-labeled-protein-LG conjugate" },
+      "duration": { "value": 1.3, "unit": "h", "source_page": 3, "source_quote": "incubated for 1.30h at RT" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 5, "source_page": 3, "source_quote": "After that the plate is washed 4X" },
+      "action": { "value": "Wash with PBS-Tween", "source_page": 3, "source_quote": "After that the plate is washed 4X" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "the plate is washed 4X with PBS-Tween" }
+    },
+    {
+      "order": { "value": 6, "source_page": 3, "source_quote": "Pipette 50 μl of 3,3',5,5' - tetramethylbenzidine" },
+      "action": { "value": "Pipette TMB to each well", "source_page": 3, "source_quote": "Pipette 50 μl of 3,3',5,5' - tetramethylbenzidine" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 3, "source_quote": "The reaction is stopped" },
+      "action": { "value": "Stop the reaction with H2SO4 solution", "source_page": 3, "source_quote": "The reaction is stopped" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 3, "source_quote": "The plate is visually assessed" },
+      "action": { "value": "Read in a microplate reader", "source_page": 3, "source_quote": "read in a microplate reader" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
   ],
-  "readout": { "wavelength": null, "reference_wavelength": null },
-  "standard_curve": { "top_concentration": null, "dilution_factor": null, "number_of_points": null }
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 3, "source_quote": "microplate reader at 450 nm" },
+    "reference_wavelength": null
+  },
+  "standard_curve": {
+    "top_concentration": null,
+    "dilution_factor": null,
+    "number_of_points": null
+  }
 }

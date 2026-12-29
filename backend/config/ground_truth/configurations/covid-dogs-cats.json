@@ -1,12 +1,98 @@
 {
-  "assay": { "name": null, "format": null, "target": null, "sample_type": null },
-  "plate": { "well_count": null, "volume_per_well": null },
+  "assay": {
+    "name": { "value": "Immunoassay of SARS-CoV-2 in dogs and cats V.1", "source_page": 1, "source_quote": "Immunoassay of SARS-CoV-2 in dogs and cats V.1" },
+    "format": { "value": "sandwich", "source_page": 3, "source_quote": "Conjugate of purified recombinant protein N antigen labeled to horseradish peroxidase" },
+    "target": { "value": "IgG antibodies against the nucleocapsid (N) protein of SARS-CoV-2", "source_page": 2, "source_quote": "IgG antibodies against the nucleocapsid (N) protein of SARS-CoV-2" },
+    "sample_type": { "value": "serum, plasma or whole blood", "source_page": 2, "source_quote": "serum, plasma or whole blood samples" }
+  },
+  "plate": {
+    "well_count": null,
+    "volume_per_well": { "value": 25, "unit": "µL", "source_page": 4, "source_quote": "Add 25 µL of the serum samples" }
+  },
   "reagents": [
-    { "role": null, "name": null, "concentration": null, "dilution": null }
+    {
+      "role": { "value": "coating", "source_page": 3, "source_quote": "Coated antigen:Purified recombinant N antigen" },
+      "name": { "value": "Purified recombinant N antigen", "source_page": 3, "source_quote": "Coated antigen:Purified recombinant N antigen" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 3, "source_quote": "Conjugate:SARS-CoV-2 N-HRP antigen conjugate" },
+      "name": { "value": "SARS-CoV-2 N-HRP antigen conjugate", "source_page": 3, "source_quote": "Conjugate:SARS-CoV-2 N-HRP antigen conjugate" },
+      "concentration": { "value": 1, "unit": "X", "source_page": 5, "source_quote": "Add 100 µL of the 1X conjugate" },
+      "dilution": { "value": 10, "source_page": 5, "source_quote": "diluting the 10X conjugate 1:10" }
+    },
+    {
+      "role": { "value": "substrate", "source_page": 3, "source_quote": "Developing solution:Tetramethylbenzidine (TMB)" },
+      "name": { "value": "Tetramethylbenzidine (TMB)", "source_page": 3, "source_quote": "Developing solution:Tetramethylbenzidine (TMB)" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 3, "source_quote": "Stop Solution:sulfuric acid 4N" },
+      "name": { "value": "sulfuric acid", "source_page": 3, "source_quote": "Stop Solution:sulfuric acid 4N" },
+      "concentration": { "value": 4, "unit": "N", "source_page": 3, "source_quote": "sulfuric acid 4N" },
+      "dilution": null
+    }
   ],
   "steps": [
-    { "order": null, "action": null, "duration": null, "temperature": null, "wash_cycles": null }
+    {
+      "order": { "value": 1, "source_page": 4, "source_quote": "Add 25 µL of Negative control" },
+      "action": { "value": "Add controls, Diluent 13 and serum samples, cover and incubate", "source_page": 4, "source_quote": "Add 25 µL of the serum samples" },
+      "duration": { "value": 45, "unit": "minutes", "source_page": 5, "source_quote": "incubate for 45 minutes ± 5 minutes at 37 °C" },
+      "temperature": { "value": 37, "unit": "°C", "source_page": 5, "source_quote": "incubate for 45 minutes ± 5 minutes at 37 °C" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 5, "source_quote": "Empty the wells and wash each well" },
+      "action": { "value": "Wash with wash solution", "source_page": 5, "source_quote": "Empty the wells and wash each well" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 5, "source_page": 5, "source_quote": "wash each well 5 times" }
+    },
+    {
+      "order": { "value": 3, "source_page": 5, "source_quote": "Add 100 µL of the 1X conjugate" },
+      "action": { "value": "Add 1X conjugate, cover and incubate", "source_page": 5, "source_quote": "Add 100 µL of the 1X conjugate" },
+      "duration": { "value": 30, "unit": "minutes", "source_page": 5, "source_quote": "incubate for 30 minutes at 21°C" },
+      "temperature": { "value": 21, "unit": "°C", "source_page": 5, "source_quote": "incubate for 30 minutes at 21°C" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 5, "source_quote": "Add at least 300 µL of wash solution" },
+      "action": { "value": "Empty the wells and add wash solution", "source_page": 5, "source_quote": "Add at least 300 µL of wash solution" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 5, "source_page": 6, "source_quote": "Add 100 µL of the developing solution" },
+      "action": { "value": "Add developing solution, cover and incubate in the dark", "source_page": 6, "source_quote": "Add 100 µL of the developing solution" },
+      "duration": { "value": 20, "unit": "min", "source_page": 6, "source_quote": "incubate 20 min ± 2 min at 21°C" },
+      "temperature": { "value": 21, "unit": "°C", "source_page": 6, "source_quote": "incubate 20 min ± 2 min at 21°C" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 6, "source_quote": "Add 100 µL of stop solution" },
+      "action": { "value": "Add stop solution", "source_page": 6, "source_quote": "Add 100 µL of stop solution" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 6, "source_quote": "the optical density (OD) is read" },
+      "action": { "value": "Read the optical density (OD)", "source_page": 6, "source_quote": "the optical density (OD) is read" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
   ],
-  "readout": { "wavelength": null, "reference_wavelength": null },
-  "standard_curve": { "top_concentration": null, "dilution_factor": null, "number_of_points": null }
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 6, "source_quote": "using a wavelength of 450 nm" },
+    "reference_wavelength": null
+  },
+  "standard_curve": {
+    "top_concentration": null,
+    "dilution_factor": null,
+    "number_of_points": null
+  }
 }

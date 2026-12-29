@@ -1,12 +1,99 @@
 {
-  "assay": { "name": null, "format": null, "target": null, "sample_type": null },
-  "plate": { "well_count": null, "volume_per_well": null },
+  "assay": {
+    "name": { "value": "Competitive ELISA to study the inhibition of the SpA-binding to Ab-3 by Ab-2", "source_page": 1, "source_quote": "Competitive ELISA to study the inhibition of the SpA- binding to Ab-3 by Ab-2" },
+    "format": { "value": "competitive", "source_page": 2, "source_quote": "both Ab-2 and the antigen SpA compete for binding to Ab-3" },
+    "target": { "value": "Ab-2", "source_page": 2, "source_quote": "tested the ability of anti-anti-SpA (Ab-2) to inhibit" },
+    "sample_type": null
+  },
+  "plate": {
+    "well_count": { "value": 96, "source_page": 2, "source_quote": "96-Well Microtiter" },
+    "volume_per_well": { "value": 53, "unit": "μl", "source_page": 3, "source_quote": "Pipette 53 μl of serial dilutions of pooled Ab-2" }
+  },
   "reagents": [
-    { "role": null, "name": null, "concentration": null, "dilution": null }
+    {
+      "role": { "value": "coating", "source_page": 3, "source_quote": "purified Ab-3 (100 μg/ml) mixed with 2.8 ml of coating buffer" },
+      "name": { "value": "purified Ab-3", "source_page": 3, "source_quote": "purified Ab-3 (100 μg/ml) mixed with 2.8 ml of coating buffer" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": null,
+      "name": { "value": "peroxidase-labeled SpA conjugate", "source_page": 3, "source_quote": "peroxidase-labeled SpA conjugate" },
+      "concentration": null,
+      "dilution": { "value": 5000, "source_page": 3, "source_quote": "diluted 1:5000" }
+    },
+    {
+      "role": { "value": "substrate", "source_page": 3, "source_quote": "Pipette 53 μl of TMB" },
+      "name": { "value": "TMB", "source_page": 3, "source_quote": "Pipette 53 μl of TMB" },
+      "concentration": null,
+      "dilution": null
+    }
   ],
   "steps": [
-    { "order": null, "action": null, "duration": null, "temperature": null, "wash_cycles": null }
+    {
+      "order": { "value": 1, "source_page": 3, "source_quote": "Pipette 53 μl of purified Ab-3" },
+      "action": { "value": "Pipette purified Ab-3 in coating buffer into each well and incubate", "source_page": 3, "source_quote": "Pipette 53 μl of purified Ab-3" },
+      "duration": { "value": 4, "unit": "hrs", "source_page": 3, "source_quote": "Incubate the microplate at 37°C for 4 hrs" },
+      "temperature": { "value": 37, "unit": "°C", "source_page": 3, "source_quote": "Incubate the microplate at 37°C for 4 hrs" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 3, "source_quote": "Aspirate the contents of the wells" },
+      "action": { "value": "Aspirate and wash the microplate", "source_page": 3, "source_quote": "Wash the microplate 3 times" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 3, "source_page": 3, "source_quote": "Wash the microplate 3 times" }
+    },
+    {
+      "order": { "value": 3, "source_page": 3, "source_quote": "Pipette 53 μl of serial dilutions" },
+      "action": { "value": "Pipette serial dilutions of pooled Ab-2 and incubate at RT", "source_page": 3, "source_quote": "Pipette 53 μl of serial dilutions of pooled Ab-2" },
+      "duration": { "value": 1, "unit": "hr", "source_page": 3, "source_quote": "at RT for 1 hr" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 3, "source_quote": "Rewash the microplate" },
+      "action": { "value": "Rewash the microplate with washing buffer", "source_page": 3, "source_quote": "Rewash the microplate" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 5, "source_page": 3, "source_quote": "Pipette 53 μl of commercially available" },
+      "action": { "value": "Pipette peroxidase-labeled SpA conjugate and reincubate at RT", "source_page": 3, "source_quote": "peroxidase-labeled SpA conjugate" },
+      "duration": { "value": 1, "unit": "hr", "source_page": 3, "source_quote": "Reincubate the microplate at RT for 1 hr" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 3, "source_quote": "Repeat step 5" },
+      "action": { "value": "Repeat step 5", "source_page": 3, "source_quote": "Repeat step 5" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 3, "source_quote": "Pipette 53 μl of TMB" },
+      "action": { "value": "Pipette TMB and incubate in the dark at RT", "source_page": 3, "source_quote": "Pipette 53 μl of TMB" },
+      "duration": { "value": 14, "unit": "min", "source_page": 4, "source_quote": "Incubate in the dark at RT for 14 min" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 4, "source_quote": "Measure absorbance" },
+      "action": { "value": "Measure absorbance", "source_page": 4, "source_quote": "Measure absorbance" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
   ],
-  "readout": { "wavelength": null, "reference_wavelength": null },
-  "standard_curve": { "top_concentration": null, "dilution_factor": null, "number_of_points": null }
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 4, "source_quote": "Measure absorbance at 450 nm" },
+    "reference_wavelength": null
+  },
+  "standard_curve": {
+    "top_concentration": null,
+    "dilution_factor": null,
+    "number_of_points": null
+  }
 }

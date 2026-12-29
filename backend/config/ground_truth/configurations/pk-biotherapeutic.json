@@ -1,12 +1,92 @@
 {
-  "assay": { "name": null, "format": null, "target": null, "sample_type": null },
-  "plate": { "well_count": null, "volume_per_well": null },
+  "assay": {
+    "name": { "value": "Pharmacokinetic (PK) ELISA Protocol for Biotherapeutic Drug Level Quantification in Serum", "source_page": 1, "source_quote": "Pharmacokinetic (PK) ELISA Protocol for Biotherapeutic Drug Level Quantification in Serum" },
+    "format": { "value": "sandwich", "source_page": 2, "source_quote": "validated sandwich ELISA workflow" },
+    "target": { "value": "biotherapeutic drug", "source_page": 1, "source_quote": "Biotherapeutic Drug Level Quantification" },
+    "sample_type": { "value": "serum, plasma, or tissue homogenates", "source_page": 2, "source_quote": "serum, plasma, or tissue homogenates" }
+  },
+  "plate": {
+    "well_count": null,
+    "volume_per_well": { "value": 100, "unit": "µL", "source_page": 6, "source_quote": "Add 100 µL of calibrators, controls, and diluted samples" }
+  },
   "reagents": [
-    { "role": null, "name": null, "concentration": null, "dilution": null }
+    {
+      "role": { "value": "detection", "source_page": 6, "source_quote": "HRP-conjugated detection antibody" },
+      "name": { "value": "HRP-conjugated detection antibody", "source_page": 6, "source_quote": "HRP-conjugated detection antibody" },
+      "concentration": { "value": 1, "unit": "×", "source_page": 6, "source_quote": "100 µL of 1× HRP-conjugated detection antibody" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "substrate", "source_page": 6, "source_quote": "Add 100 µL of TMB substrate" },
+      "name": { "value": "TMB substrate", "source_page": 6, "source_quote": "Add 100 µL of TMB substrate" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 6, "source_quote": "stop solution (2N H2SO4)" },
+      "name": { "value": "H2SO4", "source_page": 6, "source_quote": "stop solution (2N H2SO4)" },
+      "concentration": { "value": 2, "unit": "N", "source_page": 6, "source_quote": "2N H2SO4" },
+      "dilution": null
+    }
   ],
   "steps": [
-    { "order": null, "action": null, "duration": null, "temperature": null, "wash_cycles": null }
+    {
+      "order": { "value": 1, "source_page": 6, "source_quote": "Add 100 µL of calibrators" },
+      "action": { "value": "Add calibrators, controls and diluted samples and incubate at room temperature on an orbital shaker", "source_page": 6, "source_quote": "Add 100 µL of calibrators" },
+      "duration": { "value": 2, "unit": "hours", "source_page": 6, "source_quote": "Incubate for 2 hours at room temperature" },
+      "temperature": { "value": 20, "unit": "°C", "source_page": 6, "source_quote": "room temperature (20– 25 °C)" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 6, "source_quote": "Aspirate well contents and wash 3 times" },
+      "action": { "value": "Wash with 1× wash buffer", "source_page": 6, "source_quote": "Aspirate well contents and wash 3 times" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 3, "source_page": 6, "source_quote": "wash 3 times" }
+    },
+    {
+      "order": { "value": 3, "source_page": 6, "source_quote": "Add 100 µL of 1× HRP-conjugated detection antibody" },
+      "action": { "value": "Add HRP-conjugated detection antibody and incubate at room temperature on an orbital shaker", "source_page": 6, "source_quote": "Add 100 µL of 1× HRP-conjugated detection antibody" },
+      "duration": { "value": 1, "unit": "hour", "source_page": 6, "source_quote": "incubate for 1 hour at room temperature" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 6, "source_quote": "Wash 3 times with 300 µL/well" },
+      "action": { "value": "Wash with 1× wash buffer", "source_page": 6, "source_quote": "Wash 3 times with 300 µL/well" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 3, "source_page": 6, "source_quote": "Wash 3 times" }
+    },
+    {
+      "order": { "value": 5, "source_page": 6, "source_quote": "Add 100 µL of TMB substrate" },
+      "action": { "value": "Add TMB substrate and incubate at room temperature in the dark", "source_page": 6, "source_quote": "Add 100 µL of TMB substrate" },
+      "duration": { "value": 15, "unit": "minutes", "source_page": 6, "source_quote": "Incubate for 15–20 minutes at room temperature" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 6, "source_quote": "Add 50 µL of stop solution" },
+      "action": { "value": "Add stop solution", "source_page": 6, "source_quote": "Add 50 µL of stop solution" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 6, "source_quote": "Read absorbance" },
+      "action": { "value": "Read absorbance", "source_page": 6, "source_quote": "Read absorbance" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
   ],
-  "readout": { "wavelength": null, "reference_wavelength": null },
-  "standard_curve": { "top_concentration": null, "dilution_factor": null, "number_of_points": null }
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 6, "source_quote": "Read absorbance at 450 nm" },
+    "reference_wavelength": { "value": 620, "unit": "nm", "source_page": 6, "source_quote": "Use 620–630 nm as reference wavelength" }
+  },
+  "standard_curve": {
+    "top_concentration": null,
+    "dilution_factor": { "value": 3, "source_page": 5, "source_quote": "3-fold dilutions" },
+    "number_of_points": { "value": 7, "source_page": 5, "source_quote": "7-point calibration curve" }
+  }
 }

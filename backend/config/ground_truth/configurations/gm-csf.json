@@ -1,12 +1,138 @@
 {
-  "assay": { "name": null, "format": null, "target": null, "sample_type": null },
-  "plate": { "well_count": null, "volume_per_well": null },
+  "assay": {
+    "name": { "value": "ELISA for quantification of granulocyte macrophage-colony stimulating factor (GM-CSF) in human serum or plasma", "source_page": 1, "source_quote": "ELISA for quantification of granulocyte macrophage-colony stimulating factor (GM-CSF) in human serum or plasma" },
+    "format": { "value": "sandwich", "source_page": 3, "source_quote": "GM-CSF present in the serum sample binds to antibodies adsorbed into the microwells" },
+    "target": { "value": "granulocyte macrophage-colony stimulating factor (GM-CSF)", "source_page": 1, "source_quote": "granulocyte macrophage-colony stimulating factor (GM-CSF)" },
+    "sample_type": { "value": "human serum or plasma", "source_page": 3, "source_quote": "human serum or plasma" }
+  },
+  "plate": {
+    "well_count": null,
+    "volume_per_well": { "value": 50, "unit": "µl", "source_page": 3, "source_quote": "Add 50 µl of human serum or plasma" }
+  },
   "reagents": [
-    { "role": null, "name": null, "concentration": null, "dilution": null }
+    {
+      "role": { "value": "coating", "source_page": 3, "source_quote": "An anti-human granulocyte macrophage-colony stimulating factor (GM-CSF) coating antibody" },
+      "name": { "value": "anti-human granulocyte macrophage-colony stimulating factor (GM-CSF) coating antibody", "source_page": 3, "source_quote": "An anti-human granulocyte macrophage-colony stimulating factor (GM-CSF) coating antibody" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "blocking", "source_page": 3, "source_quote": "blocked with 3% non-fat milk-PBS buffer" },
+      "name": { "value": "non-fat milk", "source_page": 3, "source_quote": "blocked with 3% non-fat milk-PBS buffer" },
+      "concentration": { "value": 3, "unit": "%", "source_page": 3, "source_quote": "3% non-fat milk-PBS buffer" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 3, "source_quote": "biotin-conjugated anti-GM-CSF antibody is added" },
+      "name": { "value": "biotin-conjugated anti-GM-CSF antibody", "source_page": 3, "source_quote": "biotin-conjugated anti-GM-CSF antibody is added" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 3, "source_quote": "streptavidin-HRP conjugate is added" },
+      "name": { "value": "streptavidin-HRP conjugate", "source_page": 3, "source_quote": "streptavidin-HRP conjugate is added" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "substrate", "source_page": 3, "source_quote": "3,3',5,5'- tetramethylbenzidine (TMB" },
+      "name": { "value": "3,3',5,5'-tetramethylbenzidine (TMB)", "source_page": 3, "source_quote": "3,3',5,5'- tetramethylbenzidine (TMB" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 3, "source_quote": "terminated by addition of 100 µl 3M H2SO4" },
+      "name": { "value": "H2SO4", "source_page": 3, "source_quote": "terminated by addition of 100 µl 3M H2SO4" },
+      "concentration": { "value": 3, "unit": "M", "source_page": 3, "source_quote": "3M H2SO4" },
+      "dilution": null
+    }
   ],
   "steps": [
-    { "order": null, "action": null, "duration": null, "temperature": null, "wash_cycles": null }
+    {
+      "order": { "value": 1, "source_page": 3, "source_quote": "An anti-human granulocyte macrophage-colony stimulating factor (GM-CSF) coating antibody" },
+      "action": { "value": "Adsorb coating antibody onto the microwells overnight", "source_page": 3, "source_quote": "incubation overnight at 4°C" },
+      "duration": null,
+      "temperature": { "value": 4, "unit": "°C", "source_page": 3, "source_quote": "incubation overnight at 4°C" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 3, "source_quote": "Add 50 µl of human serum or plasma" },
+      "action": { "value": "Add human serum or plasma into the wells", "source_page": 3, "source_quote": "Add 50 µl of human serum or plasma" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 3, "source_page": 3, "source_quote": "The microplate is blocked" },
+      "action": { "value": "Block with 3% non-fat milk-PBS buffer", "source_page": 3, "source_quote": "blocked with 3% non-fat milk-PBS buffer" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 3, "source_quote": "later wash to remove unbound proteins" },
+      "action": { "value": "Wash to remove unbound proteins", "source_page": 3, "source_quote": "later wash to remove unbound proteins" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 5, "source_page": 3, "source_quote": "Fifty (50) µl of biotin-conjugated anti-GM-CSF antibody" },
+      "action": { "value": "Add biotin-conjugated anti-GM-CSF antibody", "source_page": 3, "source_quote": "Fifty (50) µl of biotin-conjugated anti-GM-CSF antibody" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 3, "source_quote": "The microplate is rewashed" },
+      "action": { "value": "Rewash with PBS-Tween 20 buffer", "source_page": 3, "source_quote": "rewashed with PBS-Tween 20 buffer" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 3, "source_quote": "One hundred µl of streptavidin-HRP conjugate" },
+      "action": { "value": "Add streptavidin-HRP conjugate", "source_page": 3, "source_quote": "One hundred µl of streptavidin-HRP conjugate" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 3, "source_quote": "The plate is washed" },
+      "action": { "value": "Wash the plate to remove unbound Streptavidin-HRP conjugate", "source_page": 3, "source_quote": "The plate is washed" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 9, "source_page": 3, "source_quote": "Add 100 µl of 3,3',5,5'- tetramethylbenzidine" },
+      "action": { "value": "Add TMB and incubate in the dark", "source_page": 3, "source_quote": "Add 100 µl of 3,3',5,5'- tetramethylbenzidine" },
+      "duration": { "value": 15, "unit": "min", "source_page": 3, "source_quote": "in the dark for 15 min" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 10, "source_page": 3, "source_quote": "The reaction is terminated" },
+      "action": { "value": "Terminate the reaction with H2SO4", "source_page": 3, "source_quote": "The reaction is terminated" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 11, "source_page": 3, "source_quote": "the absorbance is measured" },
+      "action": { "value": "Measure the absorbance", "source_page": 3, "source_quote": "the absorbance is measured" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
   ],
-  "readout": { "wavelength": null, "reference_wavelength": null },
-  "standard_curve": { "top_concentration": null, "dilution_factor": null, "number_of_points": null }
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 3, "source_quote": "absorbance is measured at 450 nm" },
+    "reference_wavelength": null
+  },
+  "standard_curve": {
+    "top_concentration": null,
+    "dilution_factor": null,
+    "number_of_points": { "value": 7, "source_page": 3, "source_quote": "7 human GM-CSF standard dilutions" }
+  }
 }
