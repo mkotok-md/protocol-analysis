@@ -3,7 +3,7 @@
     "name": { "value": "Pharmacokinetic (PK) ELISA Protocol for Biotherapeutic Drug Level Quantification in Serum", "source_page": 1, "source_quote": "Pharmacokinetic (PK) ELISA Protocol for Biotherapeutic Drug Level Quantification in Serum" },
     "format": { "value": "sandwich", "source_page": 2, "source_quote": "validated sandwich ELISA workflow" },
     "target": { "value": "biotherapeutic drug", "source_page": 1, "source_quote": "Biotherapeutic Drug Level Quantification" },
-    "sample_type": { "value": "serum, plasma, or tissue homogenates", "source_page": 2, "source_quote": "serum, plasma, or tissue homogenates" }
+    "sample_type": { "value": "serum or plasma", "source_page": 5, "source_quote": "human serum or plasma samples" }
   },
   "plate": {
     "well_count": null,
@@ -48,7 +48,7 @@
       "order": { "value": 3, "source_page": 6, "source_quote": "Add 100 µL of 1× HRP-conjugated detection antibody" },
       "action": { "value": "Add HRP-conjugated detection antibody and incubate at room temperature on an orbital shaker", "source_page": 6, "source_quote": "Add 100 µL of 1× HRP-conjugated detection antibody" },
       "duration": { "value": 1, "unit": "hour", "source_page": 6, "source_quote": "incubate for 1 hour at room temperature" },
-      "temperature": null,
+      "temperature": { "value": 20, "unit": "°C", "source_page": 2, "source_quote": "room temperature (20–25 °C) unless otherwise specified" },
       "wash_cycles": null
     },
     {
@@ -62,7 +62,7 @@
       "order": { "value": 5, "source_page": 6, "source_quote": "Add 100 µL of TMB substrate" },
       "action": { "value": "Add TMB substrate and incubate at room temperature in the dark", "source_page": 6, "source_quote": "Add 100 µL of TMB substrate" },
       "duration": { "value": 15, "unit": "minutes", "source_page": 6, "source_quote": "Incubate for 15–20 minutes at room temperature" },
-      "temperature": null,
+      "temperature": { "value": 20, "unit": "°C", "source_page": 2, "source_quote": "room temperature (20–25 °C) unless otherwise specified" },
       "wash_cycles": null
     },
     {

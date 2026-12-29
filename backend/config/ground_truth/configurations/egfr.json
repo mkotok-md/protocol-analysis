@@ -25,7 +25,7 @@
     {
       "role": { "value": "detection", "source_page": 11, "source_quote": "Anti-EGFR Recombinant Antibody" },
       "name": { "value": "Anti-EGFR Recombinant Antibody", "source_page": 11, "source_quote": "Anti-EGFR Recombinant Antibody" },
-      "concentration": { "value": 7.629, "unit": "pg/ml", "source_page": 11, "source_quote": "7.629-1000000pg/ml" },
+      "concentration": null,
       "dilution": null
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "role": { "value": "substrate", "source_page": 11, "source_quote": "Add 100μl TMB solution" },
-      "name": { "value": "TMB", "source_page": 11, "source_quote": "Add 100μl TMB solution" },
+      "name": { "value": "TMB solution", "source_page": 11, "source_quote": "Add 100μl TMB solution" },
       "concentration": null,
       "dilution": null
     },
@@ -56,77 +56,84 @@
       "wash_cycles": null
     },
     {
-      "order": { "value": 2, "source_page": 11, "source_quote": "wash the wells with 400 μl/well PBS (pH 7.4) once" },
+      "order": { "value": 2, "source_page": 11, "source_quote": "Set the enzyme labelling board" },
+      "action": { "value": "Set the enzyme labelling board at room temperature", "source_page": 11, "source_quote": "Set the enzyme labelling board" },
+      "duration": { "value": 10, "unit": "min", "source_page": 11, "source_quote": "at room temperature for 10 min" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 3, "source_page": 11, "source_quote": "wash the wells with 400 μl/well PBS (pH 7.4) once" },
       "action": { "value": "Wash with PBS", "source_page": 11, "source_quote": "wash the wells with 400 μl/well PBS (pH 7.4) once" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 1, "source_page": 11, "source_quote": "wash the wells with 400 μl/well PBS (pH 7.4) once" }
     },
     {
-      "order": { "value": 3, "source_page": 11, "source_quote": "Block the wells" },
+      "order": { "value": 4, "source_page": 11, "source_quote": "Block the wells" },
       "action": { "value": "Block with blocking buffer", "source_page": 11, "source_quote": "Block the wells with 400 μl/well blocking buffer" },
       "duration": { "value": 2, "unit": "h", "source_page": 11, "source_quote": "at 37℃ for 2h" },
       "temperature": { "value": 37, "unit": "℃", "source_page": 11, "source_quote": "at 37℃ for 2h" },
       "wash_cycles": null
     },
     {
-      "order": { "value": 4, "source_page": 11, "source_quote": "Add 100μl/well 7.629-1000000pg/ml" },
+      "order": { "value": 5, "source_page": 11, "source_quote": "Add 100μl/well 7.629-1000000pg/ml" },
       "action": { "value": "Add Anti-EGFR Recombinant Antibody and incubate", "source_page": 11, "source_quote": "Add 100μl/well 7.629-1000000pg/ml" },
       "duration": { "value": 1, "unit": "h", "source_page": 11, "source_quote": "at 37℃ and incubate for 1h" },
       "temperature": { "value": 37, "unit": "℃", "source_page": 11, "source_quote": "at 37℃ and incubate for 1h" },
       "wash_cycles": null
     },
     {
-      "order": { "value": 5, "source_page": 11, "source_quote": "First, wash the wells with 400 μl/well PBST (0.1% Tween-20 in PBST, pH 7.4) three times" },
+      "order": { "value": 6, "source_page": 11, "source_quote": "First, wash the wells with 400 μl/well PBST (0.1% Tween-20 in PBST, pH 7.4) three times" },
       "action": { "value": "Wash with PBST", "source_page": 11, "source_quote": "First, wash the wells with 400 μl/well PBST (0.1% Tween-20 in PBST, pH 7.4) three times" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 11, "source_quote": "wash the wells with 400 μl/well PBST (0.1% Tween-20 in PBST, pH 7.4) three times" }
     },
     {
-      "order": { "value": 6, "source_page": 11, "source_quote": "then wash the wells with 400 μl/well PBS three times" },
+      "order": { "value": 7, "source_page": 11, "source_quote": "then wash the wells with 400 μl/well PBS three times" },
       "action": { "value": "Wash with PBS", "source_page": 11, "source_quote": "then wash the wells with 400 μl/well PBS three times" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 11, "source_quote": "wash the wells with 400 μl/well PBS three times" }
     },
     {
-      "order": { "value": 7, "source_page": 11, "source_quote": "Dilute the Goat anti-Mouse IgG antibody, HRP conjugated" },
+      "order": { "value": 8, "source_page": 11, "source_quote": "Dilute the Goat anti-Mouse IgG antibody, HRP conjugated" },
       "action": { "value": "Add HRP conjugated Goat anti-Mouse IgG antibody and incubate", "source_page": 11, "source_quote": "Dilute the Goat anti-Mouse IgG antibody, HRP conjugated" },
       "duration": { "value": 1, "unit": "h", "source_page": 11, "source_quote": "incubate at 37℃ for 1h" },
       "temperature": { "value": 37, "unit": "℃", "source_page": 11, "source_quote": "incubate at 37℃ for 1h" },
       "wash_cycles": null
     },
     {
-      "order": { "value": 8, "source_page": 11, "source_quote": "Repeat step 5" },
+      "order": { "value": 9, "source_page": 11, "source_quote": "Repeat step 5" },
       "action": { "value": "Repeat step 5: wash with PBST", "source_page": 11, "source_quote": "Repeat step 5" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 11, "source_quote": "wash the wells with 400 μl/well PBST (0.1% Tween-20 in PBST, pH 7.4) three times" }
     },
     {
-      "order": { "value": 9, "source_page": 11, "source_quote": "Repeat step 5" },
+      "order": { "value": 10, "source_page": 11, "source_quote": "Repeat step 5" },
       "action": { "value": "Repeat step 5: wash with PBS", "source_page": 11, "source_quote": "Repeat step 5" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 11, "source_quote": "wash the wells with 400 μl/well PBS three times" }
     },
     {
-      "order": { "value": 10, "source_page": 11, "source_quote": "Add 100μl TMB solution" },
+      "order": { "value": 11, "source_page": 11, "source_quote": "Add 100μl TMB solution" },
       "action": { "value": "Add TMB solution and incubate", "source_page": 11, "source_quote": "Add 100μl TMB solution" },
       "duration": { "value": 10, "unit": "min", "source_page": 11, "source_quote": "incubate at 37℃ for 10-20min" },
       "temperature": { "value": 37, "unit": "℃", "source_page": 11, "source_quote": "incubate at 37℃ for 10-20min" },
       "wash_cycles": null
     },
     {
-      "order": { "value": 11, "source_page": 11, "source_quote": "Add 50 μl/well 2M H2SO4 solution" },
+      "order": { "value": 12, "source_page": 11, "source_quote": "Add 50 μl/well 2M H2SO4 solution" },
       "action": { "value": "Add H2SO4 to terminate the reaction", "source_page": 11, "source_quote": "Add 50 μl/well 2M H2SO4 solution" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 12, "source_page": 12, "source_quote": "Immediately put in the enzyme label and read" },
+      "order": { "value": 13, "source_page": 12, "source_quote": "Immediately put in the enzyme label and read" },
       "action": { "value": "Read", "source_page": 12, "source_quote": "Immediately put in the enzyme label and read" },
       "duration": null,
       "temperature": null,

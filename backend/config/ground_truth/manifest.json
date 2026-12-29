@@ -273,7 +273,7 @@
         {
           "rule": "combination.sandwich_antibodies",
           "field": "reagents",
-          "reason": "Pre-coated kit; the protocol doesn't name the coating reagent"
+          "reason": "The protocol doesn't name a coating reagent"
         }
       ]
     }

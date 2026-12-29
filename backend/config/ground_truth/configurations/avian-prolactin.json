@@ -42,7 +42,7 @@
     },
     {
       "role": { "value": "substrate", "source_page": 4, "source_quote": "TMB substrate" },
-      "name": { "value": "TMB", "source_page": 4, "source_quote": "TMB substrate" },
+      "name": { "value": "TMB substrate", "source_page": 4, "source_quote": "TMB substrate" },
       "concentration": null,
       "dilution": null
     },

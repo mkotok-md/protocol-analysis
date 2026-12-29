@@ -45,7 +45,7 @@
     {
       "order": { "value": 1, "source_page": 9, "source_quote": "Add 50 uL of sample or standards" },
       "action": { "value": "Add sample or standards and incubate overnight", "source_page": 9, "source_quote": "incubate overnight at 4oC" },
-      "duration": null,
+      "duration": { "value": 12, "unit": "hours", "source_page": 5, "source_quote": "Plate preparation (coating with antigen) takes 12 – 24 hours" },
       "temperature": { "value": 4, "unit": "°C", "source_page": 9, "source_quote": "incubate overnight at 4oC" },
       "wash_cycles": null
     },

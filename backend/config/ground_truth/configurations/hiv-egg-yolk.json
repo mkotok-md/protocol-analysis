@@ -12,7 +12,7 @@
   "reagents": [
     {
       "role": { "value": "coating", "source_page": 3, "source_quote": "coated with 100 ng of 579-601 of the HIV gp41" },
-      "name": { "value": "579-601 of the HIV gp41", "source_page": 3, "source_quote": "coated with 100 ng of 579-601 of the HIV gp41" },
+      "name": { "value": "Peptide 579-601 of HIV-gp41", "source_page": 2, "source_quote": "Peptide 579-601 of HIV-gp41" },
       "concentration": { "value": 100, "unit": "ng", "source_page": 3, "source_quote": "coated with 100 ng" },
       "dilution": null
     },

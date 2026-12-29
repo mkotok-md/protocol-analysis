@@ -36,7 +36,7 @@
     },
     {
       "role": { "value": "stop", "source_page": 3, "source_quote": "Color Stopper contains dilute (2.0 N) sulfuric acid" },
-      "name": { "value": "Color Stopper", "source_page": 3, "source_quote": "Color Stopper contains dilute (2.0 N) sulfuric acid" },
+      "name": { "value": "sulfuric acid", "source_page": 3, "source_quote": "Color Stopper contains dilute (2.0 N) sulfuric acid" },
       "concentration": { "value": 2.0, "unit": "N", "source_page": 3, "source_quote": "Color Stopper contains dilute (2.0 N) sulfuric acid" },
       "dilution": null
     }

@@ -245,7 +245,7 @@ The current values are **drafts written by Claude and not yet reviewed**. Check 
 | covid-rbd | plate, volumes | Gives both 384 and 96 wells | 384 wells throughout |
 | covid-rbd | target | Never says it measures antibodies against RBD | `null` |
 | egfr | sample, volume | No sample: a dilution series of the antibody is tested | `null` for both; the antibody is `detection` |
-| egfr | antibody concentration | A dilution series, not a range | The lowest, 7.629 pg/ml |
+| egfr | antibody concentration | A dilution series has no single working concentration | `null` |
 | protein-lg | sample, volume | Immunoglobulins or serum are coated directly | Purified immunoglobulins as the coating; sample `null` |
 | indirect-abcam | coating reagent | The sample itself is coated | No coating reagent |
 | indirect-abcam | antibody dilutions | Only examples to optimize from | `null` |
@@ -256,4 +256,15 @@ The current values are **drafts written by Claude and not yet reviewed**. Check 
 | precoated-sandwich | standard points | "8-point" seems to include the blank | `7` (S1–S7) |
 | precoated-sandwich | top concentration | 1000 pg/mL is only an example | `1000` |
 | avian-prolactin, biolegend-sandwich | duration | Times are written as `24:00:00` | The hours or minutes they stand for |
+| s1c-peptide | "freeze" | One word after the first wash, with no details | No step |
+| s1c-peptide | conjugate | 0.5 ug/ml may be before or after the 1:2000 dilution | Both, as written |
+| indirect-abcam | coating duration | The step says "overnight"; another page says 12–24 hours | `12` `hours` |
+| covid-antigen | BT solution role | An enhancer, neither an antibody nor a conjugate | `null` |
+| covid-rbd | secondary, standard | IgG, IgA and IgM have different dilutions and standards | IgG, the first |
+| avian-prolactin | wash after the tracer | Step 11 stops after "0.3 mL" | Wash count `null` |
+| avian-prolactin | wavelength | The materials say 470 nm, the step 450 nm | `450` |
+| hapten-coated | formaldehyde | The materials say 0.02 M, the step 0.2 M | `0.2` |
+| hapten-coated | top concentration | The range of free hapten, not called a standard curve | `5` µg/ml |
+| spa-inhibition | "Repeat step 5" | Step 5 gives no wash count; step 6 washes 3 times | `null` for the repeat |
+| several | `sample_type` | Whether to include the species | As written: some have it, some don't |
 | indirect-abcam, hapten-coated | temperature unit | The PDF text has `oC` for °C | `°C` |

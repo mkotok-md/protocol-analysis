@@ -24,12 +24,12 @@
     },
     {
       "role": { "value": "detection", "source_page": 6, "source_quote": "DH1046 (anti-S) is used at 0.25ug/ml" },
-      "name": { "value": "DH1046 (anti-S)", "source_page": 6, "source_quote": "DH1046 (anti-S) is used at 0.25ug/ml" },
+      "name": { "value": "HRP-DH1046", "source_page": 3, "source_quote": "HRP- DH1046" },
       "concentration": { "value": 0.25, "unit": "ug/ml", "source_page": 6, "source_quote": "DH1046 (anti-S) is used at 0.25ug/ml" },
       "dilution": null
     },
     {
-      "role": { "value": "detection", "source_page": 7, "source_quote": "10µL/well of BT solution" },
+      "role": null,
       "name": { "value": "BT solution", "source_page": 7, "source_quote": "10µL/well of BT solution" },
       "concentration": null,
       "dilution": null
@@ -84,7 +84,7 @@
     },
     {
       "order": { "value": 5, "source_page": 6, "source_quote": "add 10ul/well undiluted sample" },
-      "action": { "value": "Add sample and standard curve, cover and incubate", "source_page": 6, "source_quote": "add 10ul/well undiluted sample" },
+      "action": { "value": "Add sample and standard curve, cover and incubate at room temperature", "source_page": 6, "source_quote": "add 10ul/well undiluted sample" },
       "duration": { "value": 60, "unit": "minutes", "source_page": 6, "source_quote": "Cover and incubate for 60 minutes" },
       "temperature": null,
       "wash_cycles": null
@@ -105,7 +105,7 @@
     },
     {
       "order": { "value": 8, "source_page": 7, "source_quote": "To all wells add 10µL/well of BT solution" },
-      "action": { "value": "Add BT solution and incubate", "source_page": 7, "source_quote": "To all wells add 10µL/well of BT solution" },
+      "action": { "value": "Add BT solution and incubate at room temperature", "source_page": 7, "source_quote": "To all wells add 10µL/well of BT solution" },
       "duration": { "value": 20, "unit": "minutes", "source_page": 7, "source_quote": "BT solution. Incubate plate for 20 minutes" },
       "temperature": null,
       "wash_cycles": null
@@ -119,7 +119,7 @@
     },
     {
       "order": { "value": 10, "source_page": 7, "source_quote": "Add 10µL of HRP solution" },
-      "action": { "value": "Add HRP solution and incubate", "source_page": 7, "source_quote": "Add 10µL of HRP solution" },
+      "action": { "value": "Add HRP solution and incubate at room temperature", "source_page": 7, "source_quote": "Add 10µL of HRP solution" },
       "duration": { "value": 20, "unit": "minutes", "source_page": 7, "source_quote": "HRP solution. Incubate plate for 20 minutes" },
       "temperature": null,
       "wash_cycles": null
@@ -133,7 +133,7 @@
     },
     {
       "order": { "value": 12, "source_page": 7, "source_quote": "Add 20ul/well of TMB substrate" },
-      "action": { "value": "Add TMB substrate and incubate", "source_page": 7, "source_quote": "Add 20ul/well of TMB substrate" },
+      "action": { "value": "Add TMB substrate and incubate at room temperature", "source_page": 7, "source_quote": "Add 20ul/well of TMB substrate" },
       "duration": { "value": 12, "unit": "minutes", "source_page": 7, "source_quote": "Incubate 12 minutes" },
       "temperature": null,
       "wash_cycles": null
