@@ -50,14 +50,14 @@
   "steps": [
     {
       "order": { "value": 1, "source_page": 11, "source_quote": "Coat the plate" },
-      "action": { "value": "Coat the plate with EGFR protein overnight", "source_page": 11, "source_quote": "EGFR protein at 4℃ overnight" },
+      "action": { "value": "Coat the plate with EGFR protein overnight", "source_page": 11, "source_quote": "Coat the plate with 0.1 μg/well (1 μg/ml, 100 μl/well) EGFR protein at 4℃ overnight" },
       "duration": null,
       "temperature": { "value": 4, "unit": "℃", "source_page": 11, "source_quote": "at 4℃ overnight" },
       "wash_cycles": null
     },
     {
       "order": { "value": 2, "source_page": 11, "source_quote": "Set the enzyme labelling board" },
-      "action": { "value": "Set the enzyme labelling board at room temperature", "source_page": 11, "source_quote": "Set the enzyme labelling board" },
+      "action": { "value": "Set the enzyme labelling board at room temperature", "source_page": 11, "source_quote": "Set the enzyme labelling board at room temperature for 10 min" },
       "duration": { "value": 10, "unit": "min", "source_page": 11, "source_quote": "at room temperature for 10 min" },
       "temperature": null,
       "wash_cycles": null
@@ -78,7 +78,7 @@
     },
     {
       "order": { "value": 5, "source_page": 11, "source_quote": "Add 100μl/well 7.629-1000000pg/ml" },
-      "action": { "value": "Add Anti-EGFR Recombinant Antibody and incubate", "source_page": 11, "source_quote": "Add 100μl/well 7.629-1000000pg/ml" },
+      "action": { "value": "Add Anti-EGFR Recombinant Antibody and incubate", "source_page": 11, "source_quote": "Add 100μl/well 7.629-1000000pg/ml (gradient dilution, 2x to 18x) Anti-EGFR Recombinant Antibody to each well" },
       "duration": { "value": 1, "unit": "h", "source_page": 11, "source_quote": "at 37℃ and incubate for 1h" },
       "temperature": { "value": 37, "unit": "℃", "source_page": 11, "source_quote": "at 37℃ and incubate for 1h" },
       "wash_cycles": null
@@ -99,7 +99,7 @@
     },
     {
       "order": { "value": 8, "source_page": 11, "source_quote": "Dilute the Goat anti-Mouse IgG antibody, HRP conjugated" },
-      "action": { "value": "Add HRP conjugated Goat anti-Mouse IgG antibody and incubate", "source_page": 11, "source_quote": "Dilute the Goat anti-Mouse IgG antibody, HRP conjugated" },
+      "action": { "value": "Add HRP conjugated Goat anti-Mouse IgG antibody and incubate", "source_page": 11, "source_quote": "Dilute the Goat anti-Mouse IgG antibody, HRP conjugated by 4% non-fat milk powder in PBS at 1:10000. Add 100 μl/well on the plate and incubate at 37℃ for 1h" },
       "duration": { "value": 1, "unit": "h", "source_page": 11, "source_quote": "incubate at 37℃ for 1h" },
       "temperature": { "value": 37, "unit": "℃", "source_page": 11, "source_quote": "incubate at 37℃ for 1h" },
       "wash_cycles": null
@@ -120,21 +120,21 @@
     },
     {
       "order": { "value": 11, "source_page": 11, "source_quote": "Add 100μl TMB solution" },
-      "action": { "value": "Add TMB solution and incubate", "source_page": 11, "source_quote": "Add 100μl TMB solution" },
+      "action": { "value": "Add TMB solution and incubate", "source_page": 11, "source_quote": "Add 100μl TMB solution to each well and incubate at 37℃ for 10-20min" },
       "duration": { "value": 10, "unit": "min", "source_page": 11, "source_quote": "incubate at 37℃ for 10-20min" },
       "temperature": { "value": 37, "unit": "℃", "source_page": 11, "source_quote": "incubate at 37℃ for 10-20min" },
       "wash_cycles": null
     },
     {
       "order": { "value": 12, "source_page": 11, "source_quote": "Add 50 μl/well 2M H2SO4 solution" },
-      "action": { "value": "Add H2SO4 to terminate the reaction", "source_page": 11, "source_quote": "Add 50 μl/well 2M H2SO4 solution" },
+      "action": { "value": "Add H2SO4 to terminate the reaction", "source_page": 11, "source_quote": "Add 50 μl/well 2M H2SO4 solution to the plate to terminate the reaction" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
     },
     {
       "order": { "value": 13, "source_page": 12, "source_quote": "Immediately put in the enzyme label and read" },
-      "action": { "value": "Read", "source_page": 12, "source_quote": "Immediately put in the enzyme label and read" },
+      "action": { "value": "Read immediately", "source_page": 12, "source_quote": "Immediately put in the enzyme label and read at 450 nm" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null

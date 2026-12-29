@@ -1,13 +1,13 @@
 {
   "assay": {
     "name": { "value": "SARS-CoV-2 RBD ELISA", "source_page": 1, "source_quote": "SARS-CoV-2 RBD ELISA" },
-    "format": { "value": "indirect", "source_page": 5, "source_quote": "assay plate that was coated with RBD" },
+    "format": { "value": "indirect", "source_page": 5, "source_quote": "Add secondary at the following dilutions in 5% Milk-1X TBST (96 well plate: 100 ul/well; 384 well plate: 25 ul/well) a.IgG 1:10,000" },
     "target": null,
     "sample_type": null
   },
   "plate": {
     "well_count": { "value": 384, "source_page": 5, "source_quote": "antigen to a 384 well plate" },
-    "volume_per_well": { "value": 25, "unit": "ul", "source_page": 5, "source_quote": "384 well plate: 25 ul/well" }
+    "volume_per_well": { "value": 25, "unit": "ul", "source_page": 5, "source_quote": "transfer samples and standards (96 well plate: 100 ul/well; 384 well plate: 25 ul/well) to the assay plate" }
   },
   "reagents": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "order": { "value": 2, "source_page": 5, "source_quote": "Wash 3x" },
-      "action": { "value": "Wash in high salt TBST", "source_page": 5, "source_quote": "Wash 3x" },
+      "action": { "value": "Wash in high salt TBST", "source_page": 5, "source_quote": "Wash 3x (300 µl/well for 96 well plate, 100µl/well for 384 well plate) in high salt TBST" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 5, "source_quote": "Wash 3x" }
@@ -72,8 +72,8 @@
     },
     {
       "order": { "value": 5, "source_page": 5, "source_quote": "transfer samples and standards" },
-      "action": { "value": "Transfer samples and standards to the assay plate and incubate on a plate shaker", "source_page": 5, "source_quote": "transfer samples and standards" },
-      "duration": { "value": 1, "unit": "hour", "source_page": 5, "source_quote": "Incubate for 1 hour at 37°C" },
+      "action": { "value": "Transfer samples and standards to the assay plate and incubate on a plate shaker", "source_page": 5, "source_quote": "transfer samples and standards (96 well plate: 100 ul/well; 384 well plate: 25 ul/well) to the assay plate" },
+      "duration": { "value": 1, "unit": "hour", "source_page": 5, "source_quote": "Incubate for 1 hour at 37°C on a plate shaker set to 100 rpm" },
       "temperature": { "value": 37, "unit": "°C", "source_page": 5, "source_quote": "Incubate for 1 hour at 37°C" },
       "wash_cycles": null
     },
@@ -87,7 +87,7 @@
     {
       "order": { "value": 7, "source_page": 5, "source_quote": "Add secondary" },
       "action": { "value": "Add secondary and incubate at room temp on a plate shaker", "source_page": 5, "source_quote": "Add secondary" },
-      "duration": { "value": 30, "unit": "minutes", "source_page": 6, "source_quote": "Incubate for 30 minutes at room temp" },
+      "duration": { "value": 30, "unit": "minutes", "source_page": 6, "source_quote": "Incubate for 30 minutes at room temp on a plate shaker set to 100 rpm" },
       "temperature": null,
       "wash_cycles": null
     },

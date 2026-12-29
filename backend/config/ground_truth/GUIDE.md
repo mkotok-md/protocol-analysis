@@ -1,6 +1,6 @@
 # Ground truth labelling guide
 
-The ground truth is the expected configuration of 20 public ELISA protocols, written by hand, so that extraction can be measured against it. No value may come from a model.
+The ground truth is the expected configuration of 20 public ELISA protocols, written by hand, so that extraction can be measured against it. No accepted value may come from a model. Files with `done: false` are drafts. For an independent review, label the PDF first, then compare your work with the draft. Resolve differences from the PDF before marking it done.
 
 | File | Holds |
 | --- | --- |
@@ -29,10 +29,10 @@ To remove one, delete its entry, PDF and configuration.
 
 ## The main rules
 
-1. **Copy what the protocol says.** Keep numbers and units as written. Don't convert or calculate.
+1. **Copy what the protocol says.** Keep numbers and units as written, subject to the timer and typography conventions below. Don't convert between units or calculate missing values.
 2. **If it isn't stated, use `null`.** Don't fill in what is "usual", even if you're sure.
 3. **Copy apparent mistakes too.** If the protocol says 100 mL per well, write 100 mL and add it to your notes.
-4. **Every value needs a page and a quote.**
+4. **Every value needs a page and a quote.** Check that the quote supports the value in context.
 5. **Don't look at any AI output for a protocol before you finish it.**
 
 A few fields are yours to work out:
@@ -57,6 +57,17 @@ A few fields are yours to work out:
 - Upper or lower case, line breaks and extra spaces don't matter. The words do.
 - Prefer the numbered steps, then the materials list, then the abstract. Avoid the "Keywords" line.
 - If the value is only in an image, use `null` and note it. Extraction can't read images.
+- Include enough context to identify the right sample, reagent, plate or procedure. A volume quoted only for standards cannot establish the sample volume. If the same phrase occurs twice on a page, extend it to distinguish the uses when they differ.
+- For a combined action, quote the main operation and its object. When the timing or condition appears separately, use the duration or temperature quote to support it. If a separate instruction applies to many steps, record its scope and page in Notes.
+- Keep qualifiers such as “typically”, “up to” and “at least” in the evidence. Never shorten a quote to turn an example into a requirement.
+
+## Which values belong in the draft?
+
+1. Identify the procedure and options being labelled. Follow the numbered procedure through to its readout. Use materials and general instructions to fill gaps only when they apply to that procedure.
+2. Use specific working instructions, including an explicitly selected recommendation. Leave a field `null` when the only number is an example, a typical setting, a troubleshooting suggestion or a starting point for optimization. “Follow the kit instructions, typically …” leaves the value kit-dependent. Apply range and first-option rules only after this check.
+3. Keep each quantity attached to its stated purpose. Exclude collection and preparation plates from the assay well count. For directly coated samples, use the sample volume only when it belongs to the selected sample. Keep a named coating reagent separate from a sample.
+4. Use `standard_curve` for a series of standards or calibrators used to measure an unknown. A dilution series used only to measure binding activity or estimate EC50 does not qualify. Leave all three fields `null` in that case.
+5. For a partial curve, keep each supported field. Count named nonzero standards once, excluding replicates, controls and blanks. Prefer explicit standard identifiers over an inconsistent list of concentrations and document the conflict. Never infer a factor from consecutive concentrations. An incomplete-curve warning can be correct.
 
 ## Fields
 
@@ -96,14 +107,16 @@ A few fields are yours to work out:
 - If the plate comes pre-coated, still add the coating reagent if it is named.
 
 **Splitting steps**
-- Start with the first thing done to the plate and end with reading it. Leave out buffer and sample preparation.
-- Adding a reagent and its incubation are **one** step.
-- Each wash is its own step, and so is stopping the reaction.
-- "Repeat step 5" is a new step. Quote those words for the action, and quote the original step for its wash count.
+- Start with the first operation on the assay plate and end with the readout. Leave out unpacking, buffer preparation, sample preparation and subsequent analysis.
+- Keep independently numbered plate operations, including standalone blotting, equilibration and aspiration. Keep incidental handling with its parent action. Group the substeps of a single loading instruction that lists wells or replicates, unless they have distinct timings or a later instruction refers to one of them.
+- Combine an addition and its immediate incubation, even across a numbering boundary. If a separate timed action intervenes, preserve the sequence. Give each independently timed action its own step. Never sum durations.
+- Record one step per wash series. Consecutive cycles explicitly labelled `1/3`, `2/3`, `3/3` form one series with a count of three. Keep distinct instructions or changes of buffer separate. A single fill and aspiration without a stated count has `wash_cycles: null`.
+- For a repeat, follow the **PDF's numbering**. Quote the repeat for its action and the referenced wash for its count. If the reference covers multiple distinct washes, repeat each in order. If it points to an unrelated step, preserve the literal reference, leave the count `null` and note the conflict. Never silently substitute a different step.
+- Keep stopping and reading separate. Preserve “immediately”, deadlines, read windows and intervals in `action`. A deadline or interval alone gives no elapsed `duration`. If a read window appears in the previous instruction, quote it for the action and quote the read instruction for the order.
 
 ## Unclear cases
 
-These are proposals. Change them during your first 3 protocols if they don't work.
+Use these conventions consistently. Record any unresolved choice in Notes.
 
 | The protocol says | Write |
 | --- | --- |
@@ -112,6 +125,10 @@ These are proposals. Change them during your first 3 protocols if they don't wor
 | "overnight (16–18 h)" or "room temperature (18–25 °C)" | The lower number, as for any range |
 | A range, such as 1–2 h | The lower number; quote the whole range |
 | "at least 2 h" | `2` |
+| A timed operation lasting “up to 60 min” | Keep “up to” in the action and use the stated upper bound. Distinguish this from a deadline for starting another action |
+| “45 minutes ± 5 minutes” | Use the stated nominal value and quote the tolerance. Do not calculate limits |
+| A timer such as `02:00:00` or `00:15:00` | For a single nonzero component, use its number and unit (hours, minutes or seconds). Quote the timer. For mixed components, retain the timer in the action and leave duration null |
+| An apparent `oC` in place of `°C` | Use `°C` for this typographic variant and keep `oC` in the quote. A bare degree sign stays bare |
 | Options, such as "1 h at 37 °C or overnight at 4 °C" | The first option |
 | Two plate sizes or readouts | The first complete one, used for all fields |
 | Several procedures in one PDF | The one the title describes. Note your choice |
@@ -220,20 +237,30 @@ Steps 2 and 3:
 - [ ] Every value has a page and a quote, and the quote contains the value (or shows it, for the fields you work out)
 - [ ] Nothing else was converted, calculated or guessed
 - [ ] Each `null` was searched for in the whole PDF
+- [ ] Every repeat resolves to the cited PDF step or has a note explaining the broken reference
+- [ ] Examples and suggested settings have been distinguished from actual working instructions
+- [ ] Separate timed operations, intervals and read windows have been accounted for
 - [ ] Steps are numbered 1, 2, 3… with no repeats
 - [ ] `check_ground_truth <id>` shows no errors
 - [ ] Hard choices are in the notes below
 
 ## Notes
 
-The current values are **drafts written by Claude and not yet reviewed**. Check each one against its PDF before setting `done`.
+These are **AI-assisted drafts pending independent human review**. Claude produced the first drafts and Codex revised the labels and citations. The notes document choices for a reviewer to verify. A passing check alone does not qualify a file for `done`.
 
 | id | Field | What was unclear | What the draft has |
 | --- | --- | --- | --- |
 | rbm3 | format, conjugate role | Never says competitive. The only binder added is labelled RBM3 | `competitive`, role `null` |
+| rbm3 | timing | Page 3 gives two successive durations in one sentence | Separate the two timed actions. The standard list gives no explicit dilution factor |
+| biolegend-sandwich | plate handling and washes | Pages 5–7 number each cycle separately | Keep the two standalone handling steps on p. 5. Group the explicitly numbered cycles of each series |
+| biolegend-sandwich | conjugate dilution | Page 7 describes a usual range for an independently determined optimum | `null` |
+| pk-biotherapeutic | curve | Page 5 describes a typical factor and a seven-point curve with a separately mentioned blank | Keep the stated seven points. Factor and top concentration are `null` |
+| pk-biotherapeutic | temperature | Page 2 defines room temperature for all assay steps unless otherwise specified | Use that range for steps that refer to room temperature on p. 6 |
 | covid-dogs-cats | format | Called indirect, but uses antigen on the plate and labelled antigen | `sandwich` |
 | covid-dogs-cats | second wash | Steps 12–13 add wash solution once, with no count | `null` |
 | tnf | format | Never says sandwich. The standard concentrations are only in an image | `sandwich`; top concentration and factor `null` |
+| tnf | broken repeats | Steps 24 and 26 on p. 7 point to Step 10 on p. 4, which has no wash count | Preserve “Step 10” and leave both counts `null`. Step 21 is a different instruction |
+| gm-csf | curve | Page 3 gives seven standard dilutions without concentrations or a factor | Keep seven points. Both missing fields stay `null` |
 | spa-inhibition | target, conjugate role | Ab-2 is the sample, and labelled SpA competes with it | Target Ab-2, role `null` |
 | spa-inhibition | coating concentration | 100 μg/ml is before mixing with 2.8 ml of buffer | `null` |
 | spa-inhibition | stop solution | Listed in the materials, never used in a step | Left out |
@@ -241,22 +268,26 @@ The current values are **drafts written by Claude and not yet reviewed**. Check 
 | hapten-coated | volume | Says 100 ml per well, clearly meant as µl | `100` `ml`, as written |
 | hapten-coated | reagents | Acid and APTES treat the plate before coating | Steps only, not reagents |
 | covid-antigen | target, antibodies | Spike and NP are measured together | The first one, Spike |
+| covid-antigen | scope | Page 6, Step 10 sets room temperature for all subsequent steps | Keep the wording for the subsequent incubations, with no numeric temperature |
 | covid-antigen | detection step | Adding the antibodies has no step of its own; 60 min appears only under optimization | A step with duration `null` |
 | covid-rbd | plate, volumes | Gives both 384 and 96 wells | 384 wells throughout |
 | covid-rbd | target | Never says it measures antibodies against RBD | `null` |
 | egfr | sample, volume | No sample: a dilution series of the antibody is tested | `null` for both; the antibody is `detection` |
 | egfr | antibody concentration | A dilution series has no single working concentration | `null` |
+| egfr | standard curve | Page 12 describes a dose-response curve for EC50 | All three calibration fields are `null` |
 | protein-lg | sample, volume | Immunoglobulins or serum are coated directly | Purified immunoglobulins as the coating; sample `null` |
 | indirect-abcam | coating reagent | The sample itself is coated | No coating reagent |
 | indirect-abcam | antibody dilutions | Only examples to optimize from | `null` |
 | hiv-egg-yolk, protein-lg | duration | "1.30 h" may mean 1 h 30 min | `1.3`, as written |
 | hiv-human-serum | last wash | "rewashing steps", with no count | `null` |
 | alpha-synuclein | last step | Development and reading are one step, "up to 60 min" | One step, 60 min |
-| albuwell-m | standard points | Tubes 1–6, but only five concentrations are listed | `6` |
+| albuwell-m | standard points | Pages 4–5 identify tubes 1–6 but list five concentrations and give no explicit factor | Keep six points. Leave the factor `null` |
+| albuwell-m | plate | The well count on p. 4 describes collection equipment | Assay well count stays `null` |
 | precoated-sandwich | standard points | "8-point" seems to include the blank | `7` (S1–S7) |
-| precoated-sandwich | top concentration | 1000 pg/mL is only an example | `1000` |
+| precoated-sandwich | top concentration and dilutions | Page 5 gives an example range. Page 6 defers to kit instructions and gives typical dilutions | All three values are `null` |
 | avian-prolactin, biolegend-sandwich | duration | Times are written as `24:00:00` | The hours or minutes they stand for |
 | s1c-peptide | "freeze" | One word after the first wash, with no details | No step |
+| s1c-peptide | intervals | Pages 4–5 give intervals between cycles | Keep the intervals in the actions. Total duration is `null` |
 | s1c-peptide | conjugate | 0.5 ug/ml may be before or after the 1:2000 dilution | Both, as written |
 | indirect-abcam | coating duration | The step says "overnight"; another page says 12–24 hours | `12` `hours` |
 | covid-antigen | BT solution role | An enhancer, neither an antibody nor a conjugate | `null` |
@@ -264,7 +295,7 @@ The current values are **drafts written by Claude and not yet reviewed**. Check 
 | avian-prolactin | wash after the tracer | Step 11 stops after "0.3 mL" | Wash count `null` |
 | avian-prolactin | wavelength | The materials say 470 nm, the step 450 nm | `450` |
 | hapten-coated | formaldehyde | The materials say 0.02 M, the step 0.2 M | `0.2` |
-| hapten-coated | top concentration | The range of free hapten, not called a standard curve | `5` µg/ml |
-| spa-inhibition | "Repeat step 5" | Step 5 gives no wash count; step 6 washes 3 times | `null` for the repeat |
+| hapten-coated | top concentration | Page 8 gives the free hapten range, p. 9 refers to standard concentration and p. 11 identifies the dilution curve | Retain the upper endpoint as the highest standard. No factor or count is stated |
+| spa-inhibition | "Repeat step 5" | PDF steps 4, 5 and 6 on p. 3 are distinct. Only step 6 states a count | Keep them separate. Step 5 and its repeat both have a `null` count |
 | several | `sample_type` | Whether to include the species | As written: some have it, some don't |
 | indirect-abcam, hapten-coated | temperature unit | The PDF text has `oC` for °C | `°C` |

@@ -86,14 +86,14 @@
     },
     {
       "order": { "value": 7, "source_page": 6, "source_quote": "Add 100 ul of Color Stopper" },
-      "action": { "value": "Add Color Stopper", "source_page": 6, "source_quote": "Add 100 ul of Color Stopper" },
+      "action": { "value": "Add Color Stopper", "source_page": 6, "source_quote": "Add 100 ul of Color Stopper to each well" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
     },
     {
       "order": { "value": 8, "source_page": 6, "source_quote": "Determine the Absorbance" },
-      "action": { "value": "Determine the Absorbance", "source_page": 6, "source_quote": "Determine the Absorbance" },
+      "action": { "value": "Determine the absorbance blanked against well A1", "source_page": 6, "source_quote": "Determine the Absorbance of experimental wells at 450 nm blanked against well A1" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
@@ -106,6 +106,6 @@
   "standard_curve": {
     "top_concentration": { "value": 10.0, "unit": "ug/ml", "source_page": 5, "source_quote": "10.0, 5.0, 2.5, 0.625, and 0.313 ug/ml" },
     "dilution_factor": null,
-    "number_of_points": { "value": 6, "source_page": 5, "source_quote": "Tubes 1-6 now contain dilutions" }
+    "number_of_points": { "value": 6, "source_page": 5, "source_quote": "Tubes 1-6 now contain dilutions of 10.0, 5.0, 2.5, 0.625, and 0.313 ug/ml respectively" }
   }
 }

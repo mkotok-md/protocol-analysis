@@ -39,62 +39,69 @@
     {
       "order": { "value": 1, "source_page": 5, "source_quote": "Add 100 μL of each standard and sample" },
       "action": { "value": "Add standard and sample, cover and incubate on a rocker at room temperature", "source_page": 5, "source_quote": "Add 100 μL of each standard and sample" },
-      "duration": { "value": 2.5, "unit": "hours", "source_page": 6, "source_quote": "incubate for 2.5 hours" },
+      "duration": { "value": 2.5, "unit": "hours", "source_page": 6, "source_quote": "incubate for 2.5 hours on a rocker at room temperature" },
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 2, "source_page": 7, "source_quote": "Wash each well 4x" },
+      "order": { "value": 2, "source_page": 7, "source_quote": "After 2.5 hours, discard the solution from each well" },
+      "action": { "value": "Discard the solution from each well", "source_page": 7, "source_quote": "After 2.5 hours, discard the solution from each well" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 3, "source_page": 7, "source_quote": "Wash each well 4x" },
       "action": { "value": "Wash with 1X wash solution", "source_page": 7, "source_quote": "Wash each well 4x with 1X wash solution" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 4, "source_page": 7, "source_quote": "Wash each well 4x" }
     },
     {
-      "order": { "value": 3, "source_page": 7, "source_quote": "Add 100 μL of the prepared detection antibody" },
-      "action": { "value": "Add detection antibody, cover and incubate on a rocker at room temperature", "source_page": 7, "source_quote": "Add 100 μL of the prepared detection antibody" },
+      "order": { "value": 4, "source_page": 7, "source_quote": "Add 100 μL of the prepared detection antibody" },
+      "action": { "value": "Add detection antibody, cover and incubate on a rocker at room temperature", "source_page": 7, "source_quote": "Add 100 μL of the prepared detection antibody to each well, cover the plate, and incubate for 1 hour on a rocker at room temperature" },
       "duration": { "value": 1, "unit": "hour", "source_page": 7, "source_quote": "incubate for 1 hour on a rocker" },
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 4, "source_page": 7, "source_quote": "After 1 hour, discard the solution" },
-      "action": { "value": "Discard the solution and repeat washes", "source_page": 7, "source_quote": "repeat washes following Step 10" },
+      "order": { "value": 5, "source_page": 7, "source_quote": "After 1 hour, discard the solution" },
+      "action": { "value": "Discard the solution and repeat washes following Step 10", "source_page": 7, "source_quote": "After 1 hour, discard the solution from each well and repeat washes following Step 10" },
       "duration": null,
       "temperature": null,
-      "wash_cycles": { "value": 4, "source_page": 7, "source_quote": "Wash each well 4x" }
+      "wash_cycles": null
     },
     {
-      "order": { "value": 5, "source_page": 7, "source_quote": "Add 100 μL of the prepared HRP-Streptavidin" },
-      "action": { "value": "Add HRP-Streptavidin solution, cover and incubate on a rocker at room temperature", "source_page": 7, "source_quote": "Add 100 μL of the prepared HRP-Streptavidin" },
+      "order": { "value": 6, "source_page": 7, "source_quote": "Add 100 μL of the prepared HRP-Streptavidin" },
+      "action": { "value": "Add HRP-Streptavidin solution, cover and incubate on a rocker at room temperature", "source_page": 7, "source_quote": "Add 100 μL of the prepared HRP-Streptavidin solution to each well, cover the plate, and incubate for 45 minutes on a rocker at room temperature" },
       "duration": { "value": 45, "unit": "minutes", "source_page": 7, "source_quote": "incubate for 45 minutes on a rocker" },
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 6, "source_page": 7, "source_quote": "After 45 minutes, discard the solution" },
-      "action": { "value": "Discard the solution and repeat washes", "source_page": 7, "source_quote": "repeat washes following Step 10" },
+      "order": { "value": 7, "source_page": 7, "source_quote": "After 45 minutes, discard the solution" },
+      "action": { "value": "Discard the solution and repeat washes following Step 10", "source_page": 7, "source_quote": "After 45 minutes, discard the solution from each well and repeat washes following Step 10" },
       "duration": null,
       "temperature": null,
-      "wash_cycles": { "value": 4, "source_page": 7, "source_quote": "Wash each well 4x" }
+      "wash_cycles": null
     },
     {
-      "order": { "value": 7, "source_page": 7, "source_quote": "Add 100 μL TMB One-Step Substrate Reagent" },
-      "action": { "value": "Add TMB One-Step Substrate Reagent and incubate on a rocker at room temperature in the dark", "source_page": 7, "source_quote": "Add 100 μL TMB One-Step Substrate Reagent" },
+      "order": { "value": 8, "source_page": 7, "source_quote": "Add 100 μL TMB One-Step Substrate Reagent" },
+      "action": { "value": "Add TMB One-Step Substrate Reagent and incubate on a rocker at room temperature in the dark", "source_page": 7, "source_quote": "Add 100 μL TMB One-Step Substrate Reagent (Item H) to each well, cover the plate completely in aluminum foil, and incubate for 30 minutes on a rocker at room temperature in the dark" },
       "duration": { "value": 30, "unit": "minutes", "source_page": 7, "source_quote": "incubate for 30 minutes on a rocker" },
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 8, "source_page": 7, "source_quote": "After 30 minutes, add 50 μL Stop Solution" },
+      "order": { "value": 9, "source_page": 7, "source_quote": "After 30 minutes, add 50 μL Stop Solution" },
       "action": { "value": "Add Stop Solution", "source_page": 7, "source_quote": "After 30 minutes, add 50 μL Stop Solution" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 9, "source_page": 7, "source_quote": "Immediately read the plate" },
-      "action": { "value": "Read the plate", "source_page": 7, "source_quote": "Immediately read the plate" },
+      "order": { "value": 10, "source_page": 7, "source_quote": "Immediately read the plate" },
+      "action": { "value": "Immediately read the plate", "source_page": 7, "source_quote": "Immediately read the plate" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
@@ -107,6 +114,6 @@
   "standard_curve": {
     "top_concentration": null,
     "dilution_factor": null,
-    "number_of_points": { "value": 7, "source_page": 6, "source_quote": "STD7 STD7" }
+    "number_of_points": { "value": 7, "source_page": 6, "source_quote": "STD7 STD7 Sample 7 Sample 7 Sample 7 8 ZERO STD ZERO STD" }
   }
 }

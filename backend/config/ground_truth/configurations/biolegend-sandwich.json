@@ -7,7 +7,7 @@
   },
   "plate": {
     "well_count": null,
-    "volume_per_well": { "value": 100, "unit": "µl", "source_page": 6, "source_quote": "add 100 µl per well to the ELISA plate" }
+    "volume_per_well": { "value": 100, "unit": "µl", "source_page": 6, "source_quote": "Dilute standards and samples to desired concentrations in Blocking Solution (perform dilutions in polypropylene tubes or plate) and add 100 µl per well to the ELISA plate" }
   },
   "reagents": [
     {
@@ -32,7 +32,7 @@
       "role": { "value": "detection", "source_page": 7, "source_quote": "Dilute the Av-HRP conjugate" },
       "name": { "value": "Av-HRP conjugate", "source_page": 7, "source_quote": "Dilute the Av-HRP conjugate" },
       "concentration": null,
-      "dilution": { "value": 500, "source_page": 7, "source_quote": "usually between 1/500 – 1/2000" }
+      "dilution": null
     },
     {
       "role": { "value": "substrate", "source_page": 8, "source_quote": "Thaw ABTS Substrate Solution" },
@@ -50,50 +50,50 @@
   "steps": [
     {
       "order": { "value": 1, "source_page": 5, "source_quote": "Dilute unlabeled capture antibody" },
-      "action": { "value": "Transfer capture antibody to each well and incubate overnight", "source_page": 5, "source_quote": "transfer 100 µl to each well" },
+      "action": { "value": "Transfer capture antibody to each well and incubate overnight", "source_page": 5, "source_quote": "Dilute unlabeled capture antibody to a final concentration of 0.5 – 8 µg/ml in Coating Buffer (BioLegend, Cat. No. 421701) and transfer 100 µl to each well" },
       "duration": { "value": 16, "unit": "h", "source_page": 5, "source_quote": "Incubate at 4°C overnight. 16:00:00" },
       "temperature": { "value": 4, "unit": "°C", "source_page": 5, "source_quote": "Incubate at 4°C overnight" },
       "wash_cycles": null
     },
     {
-      "order": { "value": 2, "source_page": 5, "source_quote": "Wash with PBS/Tween (1/3)" },
+      "order": { "value": 2, "source_page": 5, "source_quote": "Bring the plate to room temperature, flick off the capture antibody solution" },
+      "action": { "value": "Bring the plate to room temperature and flick off the capture antibody solution", "source_page": 5, "source_quote": "Bring the plate to room temperature, flick off the capture antibody solution" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 3, "source_page": 5, "source_quote": "Wash with PBS/Tween (1/3)" },
       "action": { "value": "Wash with PBS/Tween", "source_page": 5, "source_quote": "Wash with PBS/Tween (1/3)" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 5, "source_quote": "Wash with PBS/Tween (3/3)" }
     },
     {
-      "order": { "value": 3, "source_page": 5, "source_quote": "Block non-specific binding sites" },
+      "order": { "value": 4, "source_page": 5, "source_quote": "Block non-specific binding sites" },
       "action": { "value": "Block with Blocking Solution at room temperature", "source_page": 5, "source_quote": "Block non-specific binding sites by adding 200 µl of Blocking Solution" },
       "duration": { "value": 1, "unit": "hour", "source_page": 5, "source_quote": "at room temperature for ≥ 1 hour" },
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 4, "source_page": 5, "source_quote": "Wash with PBS/Tween (1/3)" },
+      "order": { "value": 5, "source_page": 5, "source_quote": "Wash with PBS/Tween (1/3)" },
       "action": { "value": "Wash with PBS/Tween", "source_page": 5, "source_quote": "Wash with PBS/Tween (1/3)" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 5, "source_quote": "Wash with PBS/Tween (3/3)" }
     },
     {
-      "order": { "value": 5, "source_page": 6, "source_quote": "Dilute standards and samples" },
-      "action": { "value": "Add standards and samples and incubate at room temperature", "source_page": 6, "source_quote": "Dilute standards and samples" },
-      "duration": { "value": 2, "unit": "hours", "source_page": 6, "source_quote": "at room temperature for 2-4 hours" },
+      "order": { "value": 6, "source_page": 5, "source_quote": "Firmly blot plate against clean paper towels" },
+      "action": { "value": "Firmly blot plate against clean paper towels", "source_page": 5, "source_quote": "Firmly blot plate against clean paper towels" },
+      "duration": null,
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 6, "source_page": 6, "source_quote": "Wash with PBS/Tween (1/3)" },
-      "action": { "value": "Wash with PBS/Tween", "source_page": 6, "source_quote": "Wash with PBS/Tween (1/3)" },
-      "duration": null,
-      "temperature": null,
-      "wash_cycles": { "value": 3, "source_page": 6, "source_quote": "Wash with PBS/Tween (3/3)" }
-    },
-    {
-      "order": { "value": 7, "source_page": 6, "source_quote": "Dilute the biotin-labeled detection antibody" },
-      "action": { "value": "Add biotin-labeled detection antibody and incubate at room temperature", "source_page": 6, "source_quote": "Dilute the biotin-labeled detection antibody" },
-      "duration": { "value": 1, "unit": "hour", "source_page": 6, "source_quote": "at room temperature for 1 hour" },
+      "order": { "value": 7, "source_page": 6, "source_quote": "Dilute standards and samples" },
+      "action": { "value": "Add standards and samples and incubate at room temperature", "source_page": 6, "source_quote": "Dilute standards and samples to desired concentrations in Blocking Solution (perform dilutions in polypropylene tubes or plate) and add 100 µl per well to the ELISA plate" },
+      "duration": { "value": 2, "unit": "hours", "source_page": 6, "source_quote": "at room temperature for 2-4 hours" },
       "temperature": null,
       "wash_cycles": null
     },
@@ -102,39 +102,53 @@
       "action": { "value": "Wash with PBS/Tween", "source_page": 6, "source_quote": "Wash with PBS/Tween (1/3)" },
       "duration": null,
       "temperature": null,
+      "wash_cycles": { "value": 3, "source_page": 6, "source_quote": "Wash with PBS/Tween (3/3)" }
+    },
+    {
+      "order": { "value": 9, "source_page": 6, "source_quote": "Dilute the biotin-labeled detection antibody" },
+      "action": { "value": "Add biotin-labeled detection antibody and incubate at room temperature", "source_page": 6, "source_quote": "Dilute the biotin-labeled detection antibody to 0.25 – 2 µg/ml in Blocking Solution. Add 100 µl of diluted antibody to each well" },
+      "duration": { "value": 1, "unit": "hour", "source_page": 6, "source_quote": "at room temperature for 1 hour" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 10, "source_page": 6, "source_quote": "Wash with PBS/Tween (1/3)" },
+      "action": { "value": "Wash with PBS/Tween", "source_page": 6, "source_quote": "Wash with PBS/Tween (1/3)" },
+      "duration": null,
+      "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 7, "source_quote": "Wash with PBS/Tween (3/3)" }
     },
     {
-      "order": { "value": 9, "source_page": 7, "source_quote": "Dilute the Av-HRP conjugate" },
-      "action": { "value": "Add Av-HRP conjugate and incubate at room temperature", "source_page": 7, "source_quote": "Dilute the Av-HRP conjugate" },
+      "order": { "value": 11, "source_page": 7, "source_quote": "Dilute the Av-HRP conjugate" },
+      "action": { "value": "Add Av-HRP conjugate and incubate at room temperature", "source_page": 7, "source_quote": "Dilute the Av-HRP conjugate (Cat. No. 405103) or other enzyme conjugate to its pre- determined optimal concentration in Blocking Buffer (usually between 1/500 – 1/2000). Add 100 µl per well" },
       "duration": { "value": 30, "unit": "minutes", "source_page": 7, "source_quote": "at room temperature for 30 minutes" },
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 10, "source_page": 7, "source_quote": "Wash with PBS/Tween (1/5)" },
+      "order": { "value": 12, "source_page": 7, "source_quote": "Wash with PBS/Tween (1/5)" },
       "action": { "value": "Wash with PBS/Tween", "source_page": 7, "source_quote": "Wash with PBS/Tween (1/5)" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 5, "source_page": 7, "source_quote": "Wash with PBS/Tween (5/5)" }
     },
     {
-      "order": { "value": 11, "source_page": 8, "source_quote": "Immediately dispense 100 µl into each well" },
-      "action": { "value": "Dispense ABTS Substrate Solution and incubate at room temperature", "source_page": 8, "source_quote": "Immediately dispense 100 µl into each well" },
+      "order": { "value": 13, "source_page": 8, "source_quote": "Immediately dispense 100 µl into each well" },
+      "action": { "value": "Dispense substrate and incubate at room temperature for color development", "source_page": 8, "source_quote": "Immediately dispense 100 µl into each well and incubate at room temperature (4- 60minutes) for color development" },
       "duration": { "value": 4, "unit": "minutes", "source_page": 8, "source_quote": "at room temperature (4- 60minutes)" },
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 12, "source_page": 8, "source_quote": "To stop the color reaction, add 50 µl" },
+      "order": { "value": 14, "source_page": 8, "source_quote": "To stop the color reaction, add 50 µl" },
       "action": { "value": "Add ABTS Stop Solution", "source_page": 8, "source_quote": "add 50 µl of ABTS Stop Solution" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 13, "source_page": 8, "source_quote": "Read the optical density (OD)" },
-      "action": { "value": "Read the optical density (OD)", "source_page": 8, "source_quote": "Read the optical density (OD)" },
+      "order": { "value": 15, "source_page": 8, "source_quote": "Read the optical density (OD)" },
+      "action": { "value": "Read the optical density (OD)", "source_page": 8, "source_quote": "Read the optical density (OD) for each well with a microplate reader set to 405 nm" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null

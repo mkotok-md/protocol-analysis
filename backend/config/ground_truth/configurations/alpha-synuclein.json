@@ -44,14 +44,14 @@
   "steps": [
     {
       "order": { "value": 1, "source_page": 3, "source_quote": "Coat 384-well MaxiSorp plates" },
-      "action": { "value": "Coat with capturing antibody overnight", "source_page": 3, "source_quote": "overnight at 4 °C" },
+      "action": { "value": "Coat with capturing antibody overnight", "source_page": 3, "source_quote": "Coat 384-well MaxiSorp plates (Nunc, Inc) with capturing antibody (α-Syn, BD Biosciences, 610787) diluted 1:500 in coating buffer (NaHCO3 with 0.2% NaN3, pH9.6) overnight at 4 °C" },
       "duration": null,
       "temperature": { "value": 4, "unit": "°C", "source_page": 3, "source_quote": "overnight at 4 °C" },
       "wash_cycles": null
     },
     {
       "order": { "value": 2, "source_page": 3, "source_quote": "Wash 3 times with PBS" },
-      "action": { "value": "Wash with PBS-T", "source_page": 3, "source_quote": "Wash 3 times with PBS" },
+      "action": { "value": "Wash with PBS-T", "source_page": 3, "source_quote": "Wash 3 times with PBS.0.05% Tween-20 (PBS-T)" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 3, "source_quote": "Wash 3 times" }
@@ -86,14 +86,14 @@
     },
     {
       "order": { "value": 7, "source_page": 3, "source_quote": "Add ExtrAvidin phosphatase" },
-      "action": { "value": "Add ExtrAvidin phosphatase and incubate", "source_page": 3, "source_quote": "Add ExtrAvidin phosphatase" },
+      "action": { "value": "Add ExtrAvidin phosphatase and incubate", "source_page": 3, "source_quote": "Add ExtrAvidin phosphatase (Sigma, E2636) diluted in blocking buffer to wells. Incubate for 30 min at 37 °C" },
       "duration": { "value": 30, "unit": "min", "source_page": 3, "source_quote": "for 30 min at 37 °C" },
       "temperature": { "value": 37, "unit": "°C", "source_page": 3, "source_quote": "for 30 min at 37 °C" },
       "wash_cycles": null
     },
     {
       "order": { "value": 8, "source_page": 3, "source_quote": "Carry out colour development" },
-      "action": { "value": "Carry out colour development and read every 2.5 min", "source_page": 3, "source_quote": "Carry out colour development with fast-p-nitrophenyl phosphate (Sigma, N1891) at 405 nm every 2.5 min" },
+      "action": { "value": "Carry out colour development and read every 2.5 min for up to 60 min", "source_page": 3, "source_quote": "Carry out colour development with fast-p-nitrophenyl phosphate (Sigma, N1891) at 405 nm every 2.5 min for up to 60 min" },
       "duration": { "value": 60, "unit": "min", "source_page": 3, "source_quote": "for up to 60 min" },
       "temperature": null,
       "wash_cycles": null

@@ -51,7 +51,7 @@
     },
     {
       "order": { "value": 2, "source_page": 4, "source_quote": "3x at 5 min interval" },
-      "action": { "value": "Wash with 0.05% Tween 20 in 1X PBS", "source_page": 4, "source_quote": "0.05% Tween 20 in 1X PBS" },
+      "action": { "value": "Wash with 0.05% Tween 20 in 1X PBS at 5 min intervals", "source_page": 4, "source_quote": "3x at 5 min interval 0.05% Tween 20 in 1X PBS" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 4, "source_quote": "3x at 5 min interval" }
@@ -65,49 +65,49 @@
     },
     {
       "order": { "value": 4, "source_page": 4, "source_quote": "incubation at 37°C for 1hr" },
-      "action": { "value": "Block with 5% skimmed milk in PBST", "source_page": 4, "source_quote": "200µL/well, 5% skimmed milk in PBST" },
+      "action": { "value": "Block with 5% skimmed milk in PBST", "source_page": 4, "source_quote": "incubation at 37°C for 1hr 200µL/well, 5% skimmed milk in PBST" },
       "duration": { "value": 1, "unit": "hr", "source_page": 4, "source_quote": "incubation at 37°C for 1hr" },
       "temperature": { "value": 37, "unit": "°C", "source_page": 4, "source_quote": "incubation at 37°C for 1hr" },
       "wash_cycles": null
     },
     {
       "order": { "value": 5, "source_page": 4, "source_quote": "3x at 5 min interval" },
-      "action": { "value": "Wash with 0.05% Tween 20 in 1X PBS", "source_page": 4, "source_quote": "0.05% Tween 20 in 1X PBS" },
+      "action": { "value": "Wash with 0.05% Tween 20 in 1X PBS at 5 min intervals", "source_page": 4, "source_quote": "3x at 5 min interval 0.05% Tween 20 in 1X PBS" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 4, "source_quote": "3x at 5 min interval" }
     },
     {
       "order": { "value": 6, "source_page": 4, "source_quote": "incubation at RT for 1hr" },
-      "action": { "value": "Add sera in dilution buffer and incubate at RT", "source_page": 4, "source_quote": "100µL/well, 1:100 sera in dilution buffer" },
+      "action": { "value": "Add sera in dilution buffer and incubate at RT", "source_page": 4, "source_quote": "incubation at RT for 1hr 100µL/well, 1:100 sera in dilution buffer" },
       "duration": { "value": 1, "unit": "hr", "source_page": 4, "source_quote": "incubation at RT for 1hr" },
       "temperature": null,
       "wash_cycles": null
     },
     {
       "order": { "value": 7, "source_page": 4, "source_quote": "3x at 5 min interval" },
-      "action": { "value": "Wash with 0.05% Tween 20 in 1X PBS", "source_page": 4, "source_quote": "0.05% Tween 20 in 1X PBS" },
+      "action": { "value": "Wash with 0.05% Tween 20 in 1X PBS at 5 min intervals", "source_page": 4, "source_quote": "3x at 5 min interval 0.05% Tween 20 in 1X PBS" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 4, "source_quote": "3x at 5 min interval" }
     },
     {
       "order": { "value": 8, "source_page": 4, "source_quote": "incubation at RT for 1hr" },
-      "action": { "value": "Add Protein A-peroxidase and incubate at RT", "source_page": 4, "source_quote": "1:2000 Protein A-peroxidase" },
+      "action": { "value": "Add Protein A-peroxidase and incubate at RT", "source_page": 4, "source_quote": "incubation at RT for 1hr 50µL/well, 1:2000 Protein A-peroxidase" },
       "duration": { "value": 1, "unit": "hr", "source_page": 4, "source_quote": "incubation at RT for 1hr" },
       "temperature": null,
       "wash_cycles": null
     },
     {
       "order": { "value": 9, "source_page": 5, "source_quote": "3x at 5 min interval" },
-      "action": { "value": "Wash with 0.05% Tween 20 in 1X PBS", "source_page": 5, "source_quote": "0.05% Tween 20 in 1X PBS" },
+      "action": { "value": "Wash with 0.05% Tween 20 in 1X PBS at 5 min intervals", "source_page": 5, "source_quote": "3x at 5 min interval 0.05% Tween 20 in 1X PBS" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 5, "source_quote": "3x at 5 min interval" }
     },
     {
       "order": { "value": 10, "source_page": 5, "source_quote": "incubation at RT for 1hr" },
-      "action": { "value": "Add TMB and incubate at RT", "source_page": 5, "source_quote": "50µL/well, 0.1mg/mL TMB" },
+      "action": { "value": "Add TMB and incubate at RT", "source_page": 5, "source_quote": "incubation at RT for 1hr 50µL/well, 0.1mg/mL TMB" },
       "duration": { "value": 1, "unit": "hr", "source_page": 5, "source_quote": "incubation at RT for 1hr" },
       "temperature": null,
       "wash_cycles": null

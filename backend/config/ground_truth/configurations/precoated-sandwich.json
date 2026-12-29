@@ -7,7 +7,7 @@
   },
   "plate": {
     "well_count": { "value": 96, "source_page": 2, "source_quote": "Pre-coated 96-well ELISA microplate" },
-    "volume_per_well": { "value": 100, "unit": "μL", "source_page": 5, "source_quote": "Add 100 μL of each standard" }
+    "volume_per_well": { "value": 100, "unit": "μL", "source_page": 5, "source_quote": "Add 100 μL of each standard (in duplicate) and each sample (in duplicate or triplicate) to assigned wells" }
   },
   "reagents": [
     {
@@ -20,13 +20,13 @@
       "role": { "value": "detection", "source_page": 6, "source_quote": "Add biotinylated detection antibody" },
       "name": { "value": "biotinylated detection antibody", "source_page": 6, "source_quote": "Add biotinylated detection antibody" },
       "concentration": null,
-      "dilution": { "value": 100, "source_page": 6, "source_quote": "typically 1:100 in assay buffer" }
+      "dilution": null
     },
     {
       "role": { "value": "detection", "source_page": 6, "source_quote": "Add Streptavidin-HRP" },
       "name": { "value": "Streptavidin-HRP", "source_page": 6, "source_quote": "Add Streptavidin-HRP" },
       "concentration": null,
-      "dilution": { "value": 200, "source_page": 6, "source_quote": "typically 1:200" }
+      "dilution": null
     },
     {
       "role": { "value": "substrate", "source_page": 6, "source_quote": "Add 100 μL TMB substrate" },
@@ -68,7 +68,7 @@
       "action": { "value": "Repeat Step 7", "source_page": 6, "source_quote": "Repeat Step 7" },
       "duration": null,
       "temperature": null,
-      "wash_cycles": { "value": 4, "source_page": 6, "source_quote": "Repeat Step 7 (4 × 300 μL wash buffer)" }
+      "wash_cycles": { "value": 4, "source_page": 5, "source_quote": "Repeat for a total of 4 washes" }
     },
     {
       "order": { "value": 5, "source_page": 6, "source_quote": "Add Streptavidin-HRP" },
@@ -82,11 +82,11 @@
       "action": { "value": "Repeat Step 7", "source_page": 6, "source_quote": "Repeat Step 7" },
       "duration": null,
       "temperature": null,
-      "wash_cycles": { "value": 4, "source_page": 6, "source_quote": "Repeat Step 7 (4 × 300 μL wash buffer)" }
+      "wash_cycles": { "value": 4, "source_page": 5, "source_quote": "Repeat for a total of 4 washes" }
     },
     {
       "order": { "value": 7, "source_page": 6, "source_quote": "Add TMB substrate" },
-      "action": { "value": "Add TMB substrate and incubate at RT in the dark", "source_page": 6, "source_quote": "Add TMB substrate" },
+      "action": { "value": "Add TMB substrate and incubate at RT in the dark", "source_page": 6, "source_quote": "Add 100 μL TMB substrate to each well. Incubate at RT (18-25°C) in the dark for 10-20 min" },
       "duration": { "value": 10, "unit": "min", "source_page": 6, "source_quote": "in the dark for 10-20 min" },
       "temperature": { "value": 18, "unit": "°C", "source_page": 6, "source_quote": "Incubate at RT (18-25°C)" },
       "wash_cycles": null
@@ -100,7 +100,7 @@
     },
     {
       "order": { "value": 9, "source_page": 6, "source_quote": "Read plate" },
-      "action": { "value": "Read plate", "source_page": 6, "source_quote": "Read plate" },
+      "action": { "value": "Read plate within 5 min of stopping", "source_page": 6, "source_quote": "Read within 5 min of stopping" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
@@ -111,7 +111,7 @@
     "reference_wavelength": { "value": 570, "unit": "nm", "source_page": 6, "source_quote": "570 nm or 630 nm reference wavelength" }
   },
   "standard_curve": {
-    "top_concentration": { "value": 1000, "unit": "pg/mL", "source_page": 5, "source_quote": "15.6 - 1000 pg/mL" },
+    "top_concentration": null,
     "dilution_factor": { "value": 2, "source_page": 5, "source_quote": "2-fold serial dilutions" },
     "number_of_points": { "value": 7, "source_page": 5, "source_quote": "Label 7 tubes (S1-S7)" }
   }

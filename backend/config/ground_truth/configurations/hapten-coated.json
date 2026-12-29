@@ -50,7 +50,7 @@
   "steps": [
     {
       "order": { "value": 1, "source_page": 6, "source_quote": "Load 250 ml of acid" },
-      "action": { "value": "Load acid and incubate at room temperature under mild shaking", "source_page": 6, "source_quote": "Load 250 ml of acid" },
+      "action": { "value": "Load acid and incubate at room temperature under mild shaking", "source_page": 6, "source_quote": "Load 250 ml of acid in each well of microtiter plate and incubate for 30 min at room temperature under mild shaking" },
       "duration": { "value": 30, "unit": "min", "source_page": 6, "source_quote": "incubate for 30 min at room temperature" },
       "temperature": null,
       "wash_cycles": null
@@ -64,7 +64,7 @@
     },
     {
       "order": { "value": 3, "source_page": 6, "source_quote": "Load 250 ml of APTES solution" },
-      "action": { "value": "Load APTES solution and incubate at room temperature", "source_page": 6, "source_quote": "Load 250 ml of APTES solution" },
+      "action": { "value": "Load APTES solution and incubate at room temperature", "source_page": 6, "source_quote": "Load 250 ml of APTES solution in each well of microtiter plate and incubate for 2 h at room temperature" },
       "duration": { "value": 2, "unit": "h", "source_page": 6, "source_quote": "incubate for 2 h at room temperature" },
       "temperature": null,
       "wash_cycles": null
@@ -106,7 +106,7 @@
     },
     {
       "order": { "value": 9, "source_page": 7, "source_quote": "Wash the plate four times" },
-      "action": { "value": "Wash thoroughly with PBS", "source_page": 7, "source_quote": "Wash the plate four times" },
+      "action": { "value": "Wash thoroughly with PBS", "source_page": 7, "source_quote": "Wash the plate four times thoroughly with PBS" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 4, "source_page": 7, "source_quote": "Wash the plate four times" }
@@ -148,7 +148,7 @@
     },
     {
       "order": { "value": 15, "source_page": 8, "source_quote": "Stop the reaction" },
-      "action": { "value": "Stop the reaction by adding H2SO4", "source_page": 8, "source_quote": "Stop the reaction" },
+      "action": { "value": "Stop the reaction by adding H2SO4", "source_page": 8, "source_quote": "Stop the reaction after 30 minutes by adding 50 ml per well 1N H2SO4" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
@@ -166,7 +166,7 @@
     "reference_wavelength": null
   },
   "standard_curve": {
-    "top_concentration": { "value": 5, "unit": "µg/ml", "source_page": 8, "source_quote": "0.5 pg/ml to 5 µg/ml" },
+    "top_concentration": { "value": 5, "unit": "µg/ml", "source_page": 8, "source_quote": "different concentrations of free hapten (0.5 pg/ml to 5 µg/ml)" },
     "dilution_factor": null,
     "number_of_points": null
   }

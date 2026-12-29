@@ -50,7 +50,7 @@
   "steps": [
     {
       "order": { "value": 1, "source_page": 3, "source_quote": "An anti-human granulocyte macrophage-colony stimulating factor (GM-CSF) coating antibody" },
-      "action": { "value": "Adsorb coating antibody onto the microwells overnight", "source_page": 3, "source_quote": "incubation overnight at 4°C" },
+      "action": { "value": "Adsorb coating antibody onto the microwells overnight", "source_page": 3, "source_quote": "coating antibody is adsorbed onto the microwells by incubation overnight at 4°C" },
       "duration": null,
       "temperature": { "value": 4, "unit": "°C", "source_page": 3, "source_quote": "incubation overnight at 4°C" },
       "wash_cycles": null
@@ -99,7 +99,7 @@
     },
     {
       "order": { "value": 8, "source_page": 3, "source_quote": "The plate is washed" },
-      "action": { "value": "Wash the plate to remove unbound Streptavidin-HRP conjugate", "source_page": 3, "source_quote": "The plate is washed" },
+      "action": { "value": "Wash the plate to remove unbound Streptavidin-HRP conjugate", "source_page": 3, "source_quote": "The plate is washed following incubation to remove the unbound Streptavidin-HRP conjugate" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
@@ -113,7 +113,7 @@
     },
     {
       "order": { "value": 10, "source_page": 3, "source_quote": "The reaction is terminated" },
-      "action": { "value": "Terminate the reaction with H2SO4", "source_page": 3, "source_quote": "The reaction is terminated" },
+      "action": { "value": "Terminate the reaction with H2SO4", "source_page": 3, "source_quote": "The reaction is terminated by addition of 100 µl 3M H2SO4" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null

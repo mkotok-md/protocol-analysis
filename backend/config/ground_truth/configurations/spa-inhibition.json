@@ -32,55 +32,69 @@
   "steps": [
     {
       "order": { "value": 1, "source_page": 3, "source_quote": "Pipette 53 μl of purified Ab-3" },
-      "action": { "value": "Pipette purified Ab-3 in coating buffer into each well and incubate", "source_page": 3, "source_quote": "Pipette 53 μl of purified Ab-3" },
+      "action": { "value": "Pipette purified Ab-3 in coating buffer into each well and incubate", "source_page": 3, "source_quote": "Pipette 53 μl of purified Ab-3 (100 μg/ml) mixed with 2.8 ml of coating buffer into each well" },
       "duration": { "value": 4, "unit": "hrs", "source_page": 3, "source_quote": "Incubate the microplate at 37°C for 4 hrs" },
       "temperature": { "value": 37, "unit": "°C", "source_page": 3, "source_quote": "Incubate the microplate at 37°C for 4 hrs" },
       "wash_cycles": null
     },
     {
       "order": { "value": 2, "source_page": 3, "source_quote": "Aspirate the contents of the wells" },
-      "action": { "value": "Aspirate and wash the microplate", "source_page": 3, "source_quote": "Wash the microplate 3 times" },
+      "action": { "value": "Aspirate the contents of the wells", "source_page": 3, "source_quote": "Aspirate the contents of the wells" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 3, "source_page": 3, "source_quote": "Fill each well with an appropriately diluted washing solution and aspirate" },
+      "action": { "value": "Fill each well with washing solution and aspirate", "source_page": 3, "source_quote": "Fill each well with an appropriately diluted washing solution and aspirate" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 3, "source_quote": "Wash the microplate 3 times" },
+      "action": { "value": "Wash the microplate", "source_page": 3, "source_quote": "Wash the microplate 3 times" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 3, "source_page": 3, "source_quote": "Wash the microplate 3 times" }
     },
     {
-      "order": { "value": 3, "source_page": 3, "source_quote": "Pipette 53 μl of serial dilutions" },
+      "order": { "value": 5, "source_page": 3, "source_quote": "Pipette 53 μl of serial dilutions" },
       "action": { "value": "Pipette serial dilutions of pooled Ab-2 and incubate at RT", "source_page": 3, "source_quote": "Pipette 53 μl of serial dilutions of pooled Ab-2" },
       "duration": { "value": 1, "unit": "hr", "source_page": 3, "source_quote": "at RT for 1 hr" },
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 4, "source_page": 3, "source_quote": "Rewash the microplate" },
-      "action": { "value": "Rewash the microplate with washing buffer", "source_page": 3, "source_quote": "Rewash the microplate" },
+      "order": { "value": 6, "source_page": 3, "source_quote": "Rewash the microplate" },
+      "action": { "value": "Rewash the microplate with washing buffer", "source_page": 3, "source_quote": "Rewash the microplate filling each well with 100 μl of washing buffer" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 5, "source_page": 3, "source_quote": "Pipette 53 μl of commercially available" },
+      "order": { "value": 7, "source_page": 3, "source_quote": "Pipette 53 μl of commercially available" },
       "action": { "value": "Pipette peroxidase-labeled SpA conjugate and reincubate at RT", "source_page": 3, "source_quote": "peroxidase-labeled SpA conjugate" },
       "duration": { "value": 1, "unit": "hr", "source_page": 3, "source_quote": "Reincubate the microplate at RT for 1 hr" },
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 6, "source_page": 3, "source_quote": "Repeat step 5" },
+      "order": { "value": 8, "source_page": 3, "source_quote": "Repeat step 5" },
       "action": { "value": "Repeat step 5", "source_page": 3, "source_quote": "Repeat step 5" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 7, "source_page": 3, "source_quote": "Pipette 53 μl of TMB" },
+      "order": { "value": 9, "source_page": 3, "source_quote": "Pipette 53 μl of TMB" },
       "action": { "value": "Pipette TMB and incubate in the dark at RT", "source_page": 3, "source_quote": "Pipette 53 μl of TMB" },
       "duration": { "value": 14, "unit": "min", "source_page": 4, "source_quote": "Incubate in the dark at RT for 14 min" },
       "temperature": null,
       "wash_cycles": null
     },
     {
-      "order": { "value": 8, "source_page": 4, "source_quote": "Measure absorbance" },
+      "order": { "value": 10, "source_page": 4, "source_quote": "Measure absorbance" },
       "action": { "value": "Measure absorbance", "source_page": 4, "source_quote": "Measure absorbance" },
       "duration": null,
       "temperature": null,

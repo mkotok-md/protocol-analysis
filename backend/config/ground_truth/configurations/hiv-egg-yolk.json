@@ -44,14 +44,14 @@
   "steps": [
     {
       "order": { "value": 1, "source_page": 3, "source_quote": "The 96-well polystyrene microplates" },
-      "action": { "value": "Coat with HIV peptide in coating buffer", "source_page": 3, "source_quote": "is coated with 100 ng of 579-601 of the HIV gp41" },
+      "action": { "value": "Coat with HIV peptide in coating buffer", "source_page": 3, "source_quote": "is coated with 100 ng of 579-601 of the HIV gp41, fragments 308-331 or 421-438 from HIV gp120 in coating buffer" },
       "duration": { "value": 4.1, "unit": "h", "source_page": 3, "source_quote": "for 4.1 h at 37°C" },
       "temperature": { "value": 37, "unit": "°C", "source_page": 3, "source_quote": "for 4.1 h at 37°C" },
       "wash_cycles": null
     },
     {
       "order": { "value": 2, "source_page": 3, "source_quote": "each microplate is washed four times" },
-      "action": { "value": "Wash with 10% PBS-Tween 20", "source_page": 3, "source_quote": "each microplate is washed four times" },
+      "action": { "value": "Wash with 10% PBS-Tween 20", "source_page": 3, "source_quote": "each microplate is washed four times with 10% PBS-Tween 20" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "washed four times with 10% PBS-Tween 20" }
@@ -72,7 +72,7 @@
     },
     {
       "order": { "value": 5, "source_page": 3, "source_quote": "Fifty µl of water soluble fraction (WSF)" },
-      "action": { "value": "Add diluted water soluble fraction (WSF) and incubate at RT", "source_page": 3, "source_quote": "Fifty µl of water soluble fraction (WSF)" },
+      "action": { "value": "Add diluted water soluble fraction (WSF) and incubate at RT", "source_page": 3, "source_quote": "Fifty µl of water soluble fraction (WSF) diluted 1:50 with the sample diluent is added to the wells" },
       "duration": { "value": 1, "unit": "h", "source_page": 3, "source_quote": "incubated for 1h at RT" },
       "temperature": null,
       "wash_cycles": null
@@ -100,14 +100,14 @@
     },
     {
       "order": { "value": 9, "source_page": 3, "source_quote": "50 µl of tetramethylbenzidine" },
-      "action": { "value": "Add TMB and incubate in the dark", "source_page": 3, "source_quote": "50 µl of tetramethylbenzidine" },
+      "action": { "value": "Add TMB and incubate in the dark", "source_page": 3, "source_quote": "tetramethylbenzidine (TMB, Sigma-Aldrich) is added; and after a further incubation of 16 min in the dark" },
       "duration": { "value": 16, "unit": "min", "source_page": 3, "source_quote": "further incubation of 16 min in the dark" },
       "temperature": null,
       "wash_cycles": null
     },
     {
       "order": { "value": 10, "source_page": 3, "source_quote": "the reaction is stopped" },
-      "action": { "value": "Stop the reaction with HCl", "source_page": 3, "source_quote": "the reaction is stopped" },
+      "action": { "value": "Stop the reaction with HCl", "source_page": 3, "source_quote": "the reaction is stopped with a solution of 3M HCl" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null

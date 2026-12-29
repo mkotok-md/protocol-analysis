@@ -44,7 +44,7 @@
   "steps": [
     {
       "order": { "value": 1, "source_page": 3, "source_quote": "The 96 well microtitre plate is coated" },
-      "action": { "value": "Coat overnight with purified immunoglobulins", "source_page": 3, "source_quote": "coated overnight at 4°C" },
+      "action": { "value": "Coat overnight with purified immunoglobulins", "source_page": 3, "source_quote": "coated overnight at 4°C with 1 µg/µl per well of purified immunoglobulins" },
       "duration": null,
       "temperature": { "value": 4, "unit": "°C", "source_page": 3, "source_quote": "coated overnight at 4°C" },
       "wash_cycles": null
@@ -65,14 +65,14 @@
     },
     {
       "order": { "value": 4, "source_page": 3, "source_quote": "50 µl of peroxidase-labeled-protein-LG conjugate" },
-      "action": { "value": "Add peroxidase-labeled-protein-LG conjugate and incubate at RT", "source_page": 3, "source_quote": "50 µl of peroxidase-labeled-protein-LG conjugate" },
+      "action": { "value": "Add peroxidase-labeled-protein-LG conjugate and incubate at RT", "source_page": 3, "source_quote": "50 µl of peroxidase-labeled-protein-LG conjugate diluted 1:3000 in PBS-non-fat milk is added to each well and incubated for 1.30h at RT" },
       "duration": { "value": 1.3, "unit": "h", "source_page": 3, "source_quote": "incubated for 1.30h at RT" },
       "temperature": null,
       "wash_cycles": null
     },
     {
       "order": { "value": 5, "source_page": 3, "source_quote": "After that the plate is washed 4X" },
-      "action": { "value": "Wash with PBS-Tween", "source_page": 3, "source_quote": "After that the plate is washed 4X" },
+      "action": { "value": "Wash with PBS-Tween", "source_page": 3, "source_quote": "After that the plate is washed 4X with PBS-Tween" },
       "duration": null,
       "temperature": null,
       "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "the plate is washed 4X with PBS-Tween" }
@@ -86,14 +86,14 @@
     },
     {
       "order": { "value": 7, "source_page": 3, "source_quote": "The reaction is stopped" },
-      "action": { "value": "Stop the reaction with H2SO4 solution", "source_page": 3, "source_quote": "The reaction is stopped" },
+      "action": { "value": "Stop the reaction with H2SO4 solution", "source_page": 3, "source_quote": "The reaction is stopped with 50 µl of 3M H2SO4 solution" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
     },
     {
       "order": { "value": 8, "source_page": 3, "source_quote": "The plate is visually assessed" },
-      "action": { "value": "Read in a microplate reader", "source_page": 3, "source_quote": "read in a microplate reader" },
+      "action": { "value": "Visually assess colour and read in a microplate reader", "source_page": 3, "source_quote": "The plate is visually assessed for the development of colour and read in a microplate reader at 450 nm" },
       "duration": null,
       "temperature": null,
       "wash_cycles": null
