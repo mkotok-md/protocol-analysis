@@ -1,0 +1,132 @@
+{
+  "assay": {
+    "name": { "value": "Indirect ELISA protocol (abcam)", "source_page": 1, "source_quote": "Indirect ELISA protocol (abcam)" },
+    "format": { "value": "indirect", "source_page": 1, "source_quote": "Indirect ELISA protocol" },
+    "target": { "value": "PARP1", "source_page": 5, "source_quote": "Poly (ADP-Ribose) Polymerase 1 (PARP1) protein" },
+    "sample_type": { "value": "proteins extracted from tissue", "source_page": 8, "source_quote": "Using proteins extracted from tissue" }
+  },
+  "plate": {
+    "well_count": null,
+    "volume_per_well": { "value": 50, "unit": "uL", "source_page": 9, "source_quote": "Add 50 uL of sample or standards" }
+  },
+  "reagents": [
+    {
+      "role": { "value": "blocking", "source_page": 9, "source_quote": "Block plates by adding 200 uL of Reagent Diluent" },
+      "name": { "value": "Reagent Diluent", "source_page": 9, "source_quote": "Block plates by adding 200 uL of Reagent Diluent" },
+      "concentration": { "value": 1, "unit": "X", "source_page": 9, "source_quote": "working concentration (1X Reagent Diluent) needed for plate blocking" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 5, "source_quote": "Primary antibody: Anti-Human PARP1 Antibody (F-2)" },
+      "name": { "value": "Anti-Human PARP1 Antibody (F-2)", "source_page": 5, "source_quote": "Primary antibody: Anti-Human PARP1 Antibody (F-2)" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 5, "source_quote": "Secondary antibody: Goat anti-mouse IgG-HRP" },
+      "name": { "value": "Goat anti-mouse IgG-HRP", "source_page": 5, "source_quote": "Secondary antibody: Goat anti-mouse IgG-HRP" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "substrate", "source_page": 9, "source_quote": "prepare Substrate by mixing Color Reagent A and Color Reagent B" },
+      "name": { "value": "hydrogen peroxide and TMB solution", "source_page": 9, "source_quote": "hydrogen peroxide and TMB solution" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 5, "source_quote": "Stop Solution:2N sulfuric acid" },
+      "name": { "value": "sulfuric acid", "source_page": 5, "source_quote": "Stop Solution:2N sulfuric acid" },
+      "concentration": { "value": 2, "unit": "N", "source_page": 5, "source_quote": "2N sulfuric acid" },
+      "dilution": null
+    }
+  ],
+  "steps": [
+    {
+      "order": { "value": 1, "source_page": 9, "source_quote": "Add 50 uL of sample or standards" },
+      "action": { "value": "Add sample or standards and incubate overnight", "source_page": 9, "source_quote": "Add 50 uL of sample or standards diluted in Plate Coating Buffer, or an appropriate diluent (PBS), per well. Cover with an adhesive strip and incubate overnight at 4oC" },
+      "duration": { "value": 12, "unit": "hours", "source_page": 5, "source_quote": "Plate preparation (coating with antigen) takes 12 – 24 hours" },
+      "temperature": { "value": 4, "unit": "°C", "source_page": 9, "source_quote": "incubate overnight at 4oC" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 9, "source_quote": "Remove the coating solution" },
+      "action": { "value": "Wash with ELISA Wash Buffer, or PBS", "source_page": 9, "source_quote": "wash the plate three times by filling the wells with 200 μl of ELISA Wash Buffer, or PBS" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 3, "source_page": 9, "source_quote": "wash the plate three times" }
+    },
+    {
+      "order": { "value": 3, "source_page": 9, "source_quote": "Block plates by adding 200 uL" },
+      "action": { "value": "Block with Reagent Diluent at room temperature", "source_page": 9, "source_quote": "Block plates by adding 200 uL of Reagent Diluent to each well. Incubate at room temperature" },
+      "duration": { "value": 2, "unit": "hours", "source_page": 9, "source_quote": "for a minimum of 2 hours" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 9, "source_quote": "Wash the plate twice" },
+      "action": { "value": "Wash with ELISA Wash Buffer, or PBS", "source_page": 9, "source_quote": "Wash the plate twice with ELISA Wash Buffer, or PBS" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 2, "source_page": 9, "source_quote": "Wash the plate twice" }
+    },
+    {
+      "order": { "value": 5, "source_page": 9, "source_quote": "Dilute the Primary Antibody" },
+      "action": { "value": "Add diluted Primary Antibody and incubate at room temperature", "source_page": 9, "source_quote": "coat the microplate with 100 uL per well of the diluted Primary Antibody" },
+      "duration": { "value": 2, "unit": "hours", "source_page": 9, "source_quote": "incubate a minimum of 2 hours at room temperature" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 10, "source_quote": "Wash the plate four times" },
+      "action": { "value": "Wash with ELISA Wash Buffer, or PBS", "source_page": 10, "source_quote": "Wash the plate four times with ELISA Wash Buffer, or PBS" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 10, "source_quote": "Wash the plate four times" }
+    },
+    {
+      "order": { "value": 7, "source_page": 10, "source_quote": "Dilute Secondary Antibody" },
+      "action": { "value": "Add Secondary Antibody and incubate at room temperature", "source_page": 10, "source_quote": "Dilute Secondary Antibody to the working concentration in Reagent Diluent, then coat each well of the microplate with 100 uL of the antibody solution" },
+      "duration": { "value": 1, "unit": "hours", "source_page": 10, "source_quote": "incubate 1 – 2 hours at room temperature" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 10, "source_quote": "Wash the plate four times" },
+      "action": { "value": "Wash with ELISA Wash Buffer, or PBS", "source_page": 10, "source_quote": "Wash the plate four times with ELISA Wash Buffer, or PBS" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 10, "source_quote": "Wash the plate four times" }
+    },
+    {
+      "order": { "value": 9, "source_page": 10, "source_quote": "Add 50 uL of Substrate Solution" },
+      "action": { "value": "Add Substrate Solution and incubate at room temperature", "source_page": 10, "source_quote": "Add 50 uL of Substrate Solution to each well. Incubate for 20 minutes at room temperature" },
+      "duration": { "value": 20, "unit": "minutes", "source_page": 10, "source_quote": "Incubate for 20 minutes at room temperature" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 10, "source_page": 10, "source_quote": "Add 50 uL of Stop Solution" },
+      "action": { "value": "Add Stop Solution", "source_page": 10, "source_quote": "Add 50 uL of Stop Solution" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 11, "source_page": 10, "source_quote": "Determine the optical density of each well immediately" },
+      "action": { "value": "Read plate immediately, within 30 minutes of adding Stop Solution", "source_page": 10, "source_quote": "Read plate within 30 minutes of adding Stop Solution" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
+  ],
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 10, "source_quote": "using a microplate reader set to 450 nm" },
+    "reference_wavelength": { "value": 540, "unit": "nm", "source_page": 10, "source_quote": "set to 540 nm or 570 nm" }
+  },
+  "standard_curve": {
+    "top_concentration": { "value": 1000, "unit": "ng/mL", "source_page": 6, "source_quote": "high standard (1000 ng/mL)" },
+    "dilution_factor": { "value": 2, "source_page": 6, "source_quote": "2-fold serial dilution" },
+    "number_of_points": { "value": 7, "source_page": 6, "source_quote": "seven point standard curve" }
+  }
+}

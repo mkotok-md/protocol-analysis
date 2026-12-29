@@ -11,6 +11,10 @@ os.environ["AWS_ACCESS_KEY_ID"] = "test"
 os.environ["AWS_SECRET_ACCESS_KEY"] = "test"
 os.environ["AWS_DEFAULT_REGION"] = "eu-central-1"
 os.environ["PROTOCOLS_S3_BUCKET"] = "protocols-test"
+# Recorded responses are replayed. Never let a test spend money on a real key.
+os.environ["OPENAI_API_KEY"] = "test"
+os.environ["EXTRACTION_MODEL"] = "gpt-6-luna"
+os.environ["EXTRACTION_REASONING_EFFORT"] = "medium"
 
 from .settings import *  # noqa: E402, F403
 

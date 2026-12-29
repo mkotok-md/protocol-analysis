@@ -1,0 +1,158 @@
+{
+  "assay": {
+    "name": { "value": "Avian Prolactin Competitive ELISA", "source_page": 1, "source_quote": "Avian Prolactin Competitive ELISA" },
+    "format": { "value": "competitive", "source_page": 2, "source_quote": "competitive ELISA for avian prolactin" },
+    "target": { "value": "avian prolactin", "source_page": 2, "source_quote": "competitive ELISA for avian prolactin" },
+    "sample_type": { "value": "plasma", "source_page": 2, "source_quote": "plasma from rock doves" }
+  },
+  "plate": {
+    "well_count": { "value": 96, "source_page": 3, "source_quote": "96-well ELISA plate" },
+    "volume_per_well": { "value": 50, "unit": "µL", "source_page": 3, "source_quote": "50 µL of either sample or standards" }
+  },
+  "reagents": [
+    {
+      "role": { "value": "coating", "source_page": 3, "source_quote": "Add 0.1ml goat anti-rabbit antibody" },
+      "name": { "value": "goat anti-rabbit antibody", "source_page": 3, "source_quote": "Add 0.1ml goat anti-rabbit antibody" },
+      "concentration": null,
+      "dilution": { "value": 2000, "source_page": 3, "source_quote": "1:2000 dilution" }
+    },
+    {
+      "role": { "value": "blocking", "source_page": 3, "source_quote": "Block the plate by adding 0.3 mL 0.4% Casein" },
+      "name": { "value": "Casein", "source_page": 3, "source_quote": "0.4% Casein and 0.4xPBS to each well" },
+      "concentration": { "value": 0.4, "unit": "%", "source_page": 3, "source_quote": "0.4% Casein" },
+      "dilution": null
+    },
+    {
+      "role": null,
+      "name": { "value": "biotinylated PRL tracer", "source_page": 4, "source_quote": "Dilute biotinylated PRL tracer" },
+      "concentration": { "value": 20, "unit": "ng/mL", "source_page": 4, "source_quote": "with assay buffer to 20 ng/mL" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 4, "source_quote": "rabbit anti-chicken PRL antibody" },
+      "name": { "value": "rabbit anti-chicken PRL antibody", "source_page": 4, "source_quote": "rabbit anti-chicken PRL antibody" },
+      "concentration": null,
+      "dilution": { "value": 20000, "source_page": 4, "source_quote": "diluted 1:20,000" }
+    },
+    {
+      "role": { "value": "detection", "source_page": 4, "source_quote": "streptavidin horseradish peroxidase" },
+      "name": { "value": "streptavidin horseradish peroxidase", "source_page": 4, "source_quote": "streptavidin horseradish peroxidase" },
+      "concentration": null,
+      "dilution": { "value": 5000, "source_page": 4, "source_quote": "diluted at 1:5,000" }
+    },
+    {
+      "role": { "value": "substrate", "source_page": 4, "source_quote": "TMB substrate" },
+      "name": { "value": "TMB substrate", "source_page": 4, "source_quote": "TMB substrate" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 4, "source_quote": "Stop the reaction by adding 50 µL H2SO4" },
+      "name": { "value": "H2SO4", "source_page": 4, "source_quote": "Stop the reaction by adding 50 µL H2SO4" },
+      "concentration": { "value": 0.18, "unit": "M", "source_page": 4, "source_quote": "H2SO4 at 0.18M" },
+      "dilution": null
+    }
+  ],
+  "steps": [
+    {
+      "order": { "value": 1, "source_page": 3, "source_quote": "Coat ELISA plate" },
+      "action": { "value": "Coat ELISA plate with goat anti-rabbit antibody overnight", "source_page": 3, "source_quote": "Coat ELISA plate: Add 0.1ml goat anti-rabbit antibody" },
+      "duration": { "value": 24, "unit": "h", "source_page": 3, "source_quote": "for at least 24:00:00" },
+      "temperature": { "value": 4, "unit": "°C", "source_page": 3, "source_quote": "4 °C (in fridge) overnight" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 3, "source_quote": "Wash the plate with 0.3 mL" },
+      "action": { "value": "Wash with 1xPBS with 0.05% Tween20", "source_page": 3, "source_quote": "Wash the plate with 0.3 mL 1xPBS with 0.05% Tween20 for 4x each" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "with 0.05% Tween20 for 4x each" }
+    },
+    {
+      "order": { "value": 3, "source_page": 3, "source_quote": "Block the plate" },
+      "action": { "value": "Block with 0.4% Casein and 0.4xPBS at room temperature", "source_page": 3, "source_quote": "Block the plate by adding 0.3 mL 0.4% Casein and 0.4xPBS" },
+      "duration": { "value": 2, "unit": "h", "source_page": 3, "source_quote": "Room temperature for 02:00:00" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 3, "source_quote": "Wash the plate with 0.3 mL" },
+      "action": { "value": "Wash with 1xPBS with 0.05% Tween20", "source_page": 3, "source_quote": "Wash the plate with 0.3 mL 1xPBS with 0.05% Tween20 for 4x each" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 3, "source_quote": "with 0.05% Tween20 for 4x each" }
+    },
+    {
+      "order": { "value": 5, "source_page": 3, "source_quote": "Add 50 µL of either sample or standards" },
+      "action": { "value": "Add sample or standards", "source_page": 3, "source_quote": "Add 50 µL of either sample or standards to the designated wells" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 4, "source_quote": "Dilute biotinylated PRL tracer" },
+      "action": { "value": "Add biotinylated PRL tracer", "source_page": 4, "source_quote": "Dilute biotinylated PRL tracer with assay buffer to 20 ng/mL, and add 25 µL into each well across the whole plate" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 4, "source_quote": "Add 25 µL rabbit anti-chicken PRL antibody" },
+      "action": { "value": "Add rabbit anti-chicken PRL antibody and incubate overnight", "source_page": 4, "source_quote": "Add 25 µL rabbit anti-chicken PRL antibody from Dr. Parlow, diluted 1:20,000 in assay buffer across the whole plate" },
+      "duration": { "value": 12, "unit": "hours", "source_page": 4, "source_quote": "overnight (or at least 12hours)" },
+      "temperature": { "value": 4, "unit": "°C", "source_page": 4, "source_quote": "4 °C (in fridge) overnight" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 4, "source_quote": "Wash the plate with 0.3 mL" },
+      "action": { "value": "Wash the plate", "source_page": 4, "source_quote": "Wash the plate with 0.3 mL" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 9, "source_page": 4, "source_quote": "Add 0.1 mL streptavidin horseradish peroxidase" },
+      "action": { "value": "Add streptavidin horseradish peroxidase and incubate at room temperature", "source_page": 4, "source_quote": "Add 0.1 mL streptavidin horseradish peroxidase" },
+      "duration": { "value": 2, "unit": "h", "source_page": 4, "source_quote": "Incubate at room temperature for 02:00:00" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 10, "source_page": 4, "source_quote": "Wash the plate with 0.3 mL" },
+      "action": { "value": "Wash with 1xPBS with 0.05% Tween20", "source_page": 4, "source_quote": "Wash the plate with 0.3 mL 1xPBS with 0.05% Tween20 for 4x each" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 4, "source_quote": "with 0.05% Tween20 for 4x each" }
+    },
+    {
+      "order": { "value": 11, "source_page": 4, "source_quote": "Add 0.1 mL TMB substrate" },
+      "action": { "value": "Add TMB substrate and incubate in the dark at room temperature", "source_page": 4, "source_quote": "Add 0.1 mL TMB substrate to each well" },
+      "duration": { "value": 15, "unit": "min", "source_page": 4, "source_quote": "Incubate in the dark at Room temperature for 00:15:00" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 12, "source_page": 4, "source_quote": "Stop the reaction" },
+      "action": { "value": "Stop the reaction by adding H2SO4", "source_page": 4, "source_quote": "Stop the reaction by adding 50 µL H2SO4" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 13, "source_page": 4, "source_quote": "Immediately read the plate" },
+      "action": { "value": "Immediately read the plate", "source_page": 4, "source_quote": "Immediately read the plate" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
+  ],
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 4, "source_quote": "plate reader at 450 nm" },
+    "reference_wavelength": { "value": 570, "unit": "nm", "source_page": 4, "source_quote": "570nm readings as backgrounds" }
+  },
+  "standard_curve": {
+    "top_concentration": { "value": 0.5, "unit": "µg/ml", "source_page": 3, "source_quote": "starting concentration of 0.5µg/ml" },
+    "dilution_factor": { "value": 5, "source_page": 3, "source_quote": "starting concentration of 0.5µg/ml at 1:5" },
+    "number_of_points": { "value": 6, "source_page": 3, "source_quote": "1 1 0 0.5 ug/mL stock (undiluted) 500,000 2 2 400 100 of standard 1 100,000 3 3 400 100 of standard 2 20,000 4 4 400 100 of standard 3 4,000 5 5 400 100 of standard 4 800 6 6 400 100 of standard 5 160" }
+  }
+}

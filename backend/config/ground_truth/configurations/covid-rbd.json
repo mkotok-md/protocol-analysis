@@ -1,0 +1,139 @@
+{
+  "assay": {
+    "name": { "value": "SARS-CoV-2 RBD ELISA", "source_page": 1, "source_quote": "SARS-CoV-2 RBD ELISA" },
+    "format": { "value": "indirect", "source_page": 5, "source_quote": "Add secondary at the following dilutions in 5% Milk-1X TBST (96 well plate: 100 ul/well; 384 well plate: 25 ul/well) a.IgG 1:10,000" },
+    "target": null,
+    "sample_type": null
+  },
+  "plate": {
+    "well_count": { "value": 384, "source_page": 5, "source_quote": "antigen to a 384 well plate" },
+    "volume_per_well": { "value": 25, "unit": "ul", "source_page": 5, "source_quote": "transfer samples and standards (96 well plate: 100 ul/well; 384 well plate: 25 ul/well) to the assay plate" }
+  },
+  "reagents": [
+    {
+      "role": { "value": "coating", "source_page": 5, "source_quote": "Dilute SARS-CoV-2 RBD antigen" },
+      "name": { "value": "SARS-CoV-2 RBD antigen", "source_page": 5, "source_quote": "Dilute SARS-CoV-2 RBD antigen" },
+      "concentration": { "value": 1, "unit": "µg/mL", "source_page": 5, "source_quote": "to 1 µg/mL in carbonate buffer" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "blocking", "source_page": 5, "source_quote": "Add 5% Milk-1X TBS" },
+      "name": { "value": "Milk", "source_page": 5, "source_quote": "Add 5% Milk-1X TBS" },
+      "concentration": { "value": 5, "unit": "%", "source_page": 5, "source_quote": "Add 5% Milk-1X TBS" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 3, "source_quote": "Goat anti-human IgG-HRP" },
+      "name": { "value": "Goat anti-human IgG-HRP", "source_page": 3, "source_quote": "Goat anti-human IgG-HRP" },
+      "concentration": null,
+      "dilution": { "value": 10000, "source_page": 5, "source_quote": "IgG 1:10,000" }
+    },
+    {
+      "role": { "value": "substrate", "source_page": 6, "source_quote": "Add appropriate volume of TMB" },
+      "name": { "value": "TMB", "source_page": 6, "source_quote": "Add appropriate volume of TMB" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 6, "source_quote": "Add 2N stop H2SO4" },
+      "name": { "value": "H2SO4", "source_page": 6, "source_quote": "Add 2N stop H2SO4" },
+      "concentration": { "value": 2, "unit": "N", "source_page": 6, "source_quote": "Add 2N stop H2SO4" },
+      "dilution": null
+    }
+  ],
+  "steps": [
+    {
+      "order": { "value": 1, "source_page": 5, "source_quote": "Add 50 µl/well of this antigen" },
+      "action": { "value": "Add antigen and incubate at room temperature", "source_page": 5, "source_quote": "Add 50 µl/well of this antigen" },
+      "duration": { "value": 1, "unit": "hour", "source_page": 5, "source_quote": "Incubate at room temperature for 1 hour" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 5, "source_quote": "Wash 3x" },
+      "action": { "value": "Wash in high salt TBST", "source_page": 5, "source_quote": "Wash 3x (300 µl/well for 96 well plate, 100µl/well for 384 well plate) in high salt TBST" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 3, "source_page": 5, "source_quote": "Wash 3x" }
+    },
+    {
+      "order": { "value": 3, "source_page": 5, "source_quote": "Add 5% Milk-1X TBS" },
+      "action": { "value": "Block with 5% Milk-1X TBS at room temperature", "source_page": 5, "source_quote": "Add 5% Milk-1X TBS" },
+      "duration": { "value": 30, "unit": "minutes", "source_page": 5, "source_quote": "Incubate at room temperature for 30 minutes" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 5, "source_quote": "wash the plate 3x in high salt TBST" },
+      "action": { "value": "Wash in high salt TBST", "source_page": 5, "source_quote": "wash the plate 3x in high salt TBST" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 3, "source_page": 5, "source_quote": "wash the plate 3x" }
+    },
+    {
+      "order": { "value": 5, "source_page": 5, "source_quote": "transfer samples and standards" },
+      "action": { "value": "Transfer samples and standards to the assay plate and incubate on a plate shaker", "source_page": 5, "source_quote": "transfer samples and standards (96 well plate: 100 ul/well; 384 well plate: 25 ul/well) to the assay plate" },
+      "duration": { "value": 1, "unit": "hour", "source_page": 5, "source_quote": "Incubate for 1 hour at 37°C on a plate shaker set to 100 rpm" },
+      "temperature": { "value": 37, "unit": "°C", "source_page": 5, "source_quote": "Incubate for 1 hour at 37°C" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 5, "source_quote": "wash 5x in high salt TBST" },
+      "action": { "value": "Wash in high salt TBST", "source_page": 5, "source_quote": "wash 5x in high salt TBST" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 5, "source_page": 5, "source_quote": "wash 5x" }
+    },
+    {
+      "order": { "value": 7, "source_page": 5, "source_quote": "Add secondary" },
+      "action": { "value": "Add secondary and incubate at room temp on a plate shaker", "source_page": 5, "source_quote": "Add secondary" },
+      "duration": { "value": 30, "unit": "minutes", "source_page": 6, "source_quote": "Incubate for 30 minutes at room temp on a plate shaker set to 100 rpm" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 6, "source_quote": "Wash 5x in high salt TBST" },
+      "action": { "value": "Wash in high salt TBST", "source_page": 6, "source_quote": "Wash 5x in high salt TBST" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 5, "source_page": 6, "source_quote": "Wash 5x" }
+    },
+    {
+      "order": { "value": 9, "source_page": 6, "source_quote": "once with 1X TBS" },
+      "action": { "value": "Wash with 1X TBS", "source_page": 6, "source_quote": "once with 1X TBS" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 1, "source_page": 6, "source_quote": "once with 1X TBS" }
+    },
+    {
+      "order": { "value": 10, "source_page": 6, "source_quote": "Add appropriate volume of TMB" },
+      "action": { "value": "Add TMB and incubate in dark", "source_page": 6, "source_quote": "Add appropriate volume of TMB" },
+      "duration": { "value": 5, "unit": "minutes", "source_page": 6, "source_quote": "Incubate in dark for 5 minutes" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 11, "source_page": 6, "source_quote": "Add 2N stop H2SO4" },
+      "action": { "value": "Add 2N H2SO4 stop solution", "source_page": 6, "source_quote": "Add 2N stop H2SO4" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 12, "source_page": 6, "source_quote": "Read plates" },
+      "action": { "value": "Read plates", "source_page": 6, "source_quote": "Read plates" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
+  ],
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nM", "source_page": 6, "source_quote": "Read plates at 450 nM" },
+    "reference_wavelength": { "value": 570, "unit": "nm", "source_page": 6, "source_quote": "450 nM – 570 nm" }
+  },
+  "standard_curve": {
+    "top_concentration": { "value": 0.025, "unit": "µg/ml", "source_page": 5, "source_quote": "starting at 0.025 µg/ml for IgG" },
+    "dilution_factor": { "value": 2, "source_page": 5, "source_quote": "perform a 2-fold, 8 series dilution" },
+    "number_of_points": { "value": 8, "source_page": 5, "source_quote": "perform a 2-fold, 8 series dilution" }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "protocols": [
+    {
+      "id": "albuwell-m",
+      "title": "Protocol for Albuwell M kit: Murine Microalbuminuria ELISA",
+      "authors": "Kathi Burke, Peter Reifsnyder",
+      "source_url": "https://www.protocols.io/view/protocol-for-albuwell-m-kit-murine-microalbuminuri-34mgqu6",
+      "license": "CC BY 4.0",
+      "sha256": "f57ef78aa12c99ec8ee4db49d26398eb70840e628334b813bf6c8792c5a4969a",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
+    },
+    {
+      "id": "alpha-synuclein",
+      "title": "ELISA for α-Syn quantification",
+      "authors": "Jean-Louis Parmasad",
+      "source_url": "https://www.protocols.io/view/elisa-enzyme-linked-immunosorbent-assay-for-syn-qu-c9vez63e",
+      "license": "CC BY 4.0",
+      "sha256": "84e47eda2828251402744440ecba7f731bf42f16421cfde7eec693034220fa35",
+      "done": false,
+      "exceptions": []
+    },
+    {
+      "id": "avian-prolactin",
+      "title": "Avian Prolactin Competitive ELISA",
+      "authors": "Zhiyong Wang, Victoria Farrar, Rebecca Calisi",
+      "source_url": "https://www.protocols.io/view/avian-prolactin-competitive-elisa-cc62szge",
+      "license": "CC BY 4.0",
+      "sha256": "411ac28f63d8fc0630aa31104bc942325e4b4dc159fd2f4cfa1031da827d15a6",
+      "done": false,
+      "exceptions": []
+    },
+    {
+      "id": "biolegend-sandwich",
+      "title": "Sandwich ELISA Protocol (BioLegend)",
+      "authors": "BioLegend, Inc.",
+      "source_url": "https://www.protocols.io/view/Sandwich-ELISA-Protocol-ex9bfr6",
+      "license": "CC BY 4.0",
+      "sha256": "fb587d66ae103f4370e03d927135435527735ebcc5131113e0afb8a5ac0470be",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
+    },
+    {
+      "id": "covid-antigen",
+      "title": "SARS-CoV-2 Antigen Detection ELISA",
+      "authors": "Rob Parks, Barton Haynes",
+      "source_url": "https://www.protocols.io/view/sars-cov-2-antigen-detection-elisa-bk2ckyaw",
+      "license": "CC BY 4.0",
+      "sha256": "814d9b9ef51552726698e6d51e3ee0d91dc8ffe788f3e2c61b00612802cf7163",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "unit.not_allowed",
+          "field": "steps[0].temperature",
+          "reason": "The protocol writes 4° without C"
+        }
+      ]
+    },
+    {
+      "id": "covid-dogs-cats",
+      "title": "Immunoassay of SARS-CoV-2 in dogs and cats",
+      "authors": "Dumar A. Jaramillo-Hernández, María Chacón, María Velásquez, Adolfo Vásquez-Trujillo, Ana P. Sánchez, Luis F. Salazar Garces, Gina L. García, Yohana Velasco-Santamaría, Luz N. Pedraza, Lida C. Lesmes-Rodríguez",
+      "source_url": "https://www.protocols.io/view/immunoassay-of-sars-cov-2-in-dogs-and-cats-v-1-cgmytu7w",
+      "license": "CC BY 4.0",
+      "sha256": "f56073d95e658ad2bfa0ee8a6b0df60b9a3fa9e7066bcd5bd276b75012596182",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
+    },
+    {
+      "id": "covid-rbd",
+      "title": "SARS-CoV-2 RBD ELISA",
+      "authors": "Anita Iyer",
+      "source_url": "https://www.protocols.io/view/sars-cov-2-rbd-elisa-bikbkcsn",
+      "license": "CC BY 4.0",
+      "sha256": "84e5394b547a1cca78315bc51d6ee1fa04f8dee284b8abac38cf58532f1ae84a",
+      "done": false,
+      "exceptions": []
+    },
+    {
+      "id": "egfr",
+      "title": "Recombinant Human EGFR (CSB-MP007479HU) ELISA Protocol",
+      "authors": "Rosie Liu",
+      "source_url": "https://www.protocols.io/view/recombinant-human-egfr-his-and-myc-tagged-low-endo-81wgbj8q1vpk",
+      "license": "CC BY 4.0",
+      "sha256": "114a59cf4e0a7283d5725b94279042460a353aa5891dc8bc0c217ea359139d2a",
+      "done": false,
+      "exceptions": []
+    },
+    {
+      "id": "gm-csf",
+      "title": "ELISA for quantification of GM-CSF in human serum or plasma",
+      "authors": "Angel Justiz-Vaillant, Belkis Ferrer-Cosme",
+      "source_url": "https://www.protocols.io/view/elisa-for-quantification-of-granulocyte-macrophag-bksukwew",
+      "license": "CC BY 4.0",
+      "sha256": "2d9997e0678051ee21e88e43263fded858c5ca2bae2f2299b4f59dcfca52d966",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
+    },
+    {
+      "id": "hapten-coated",
+      "title": "Direct hapten coated ELISA for immunosensing of low molecular weight analytes",
+      "authors": "Jasdeep Kaur, C. Raman Suri",
+      "source_url": "https://www.protocols.io/view/direct-hapten-coated-elisa-for-immunosensing-of-lo-n92ldrem8g5b",
+      "license": "CC BY 4.0",
+      "sha256": "62a91ea2af6b00cbef69264ecad2d7bcb4abd054617c01f8f28809bfc7ba722a",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "unit.not_allowed",
+          "field": "reagents[0].concentration",
+          "reason": "The protocol writes nmol/ml"
+        }
+      ]
+    },
+    {
+      "id": "hiv-egg-yolk",
+      "title": "ELISA for anti-HIV peptide antibodies in egg yolks of layer hens",
+      "authors": "Angel Justiz-Vaillant",
+      "source_url": "https://www.protocols.io/view/elisa-for-anti-hiv-peptide-antibodies-in-the-egg-y-5qpvo5mzdl4o",
+      "license": "CC BY 4.0",
+      "sha256": "aa19806f6846cd36421af97771216a236470b428e00e08deb2136be0c1ce20d6",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "unit.not_allowed",
+          "field": "reagents[0].concentration",
+          "reason": "The protocol gives an amount in ng, not a concentration"
+        }
+      ]
+    },
+    {
+      "id": "hiv-human-serum",
+      "title": "Indirect ELISA for Detection of Anti-HIV Antibodies in Human Serum",
+      "authors": "Norma McFarlane-Anderson",
+      "source_url": "https://www.protocols.io/view/indirect-enzyme-linked-immunosorbent-assay-elisa-f-bp2l6njdrgqe",
+      "license": "CC BY 4.0",
+      "sha256": "6163aa082593a830e3947e2d685513fbbb3242af226818406d93905be06df1c0",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "unit.not_allowed",
+          "field": "reagents[0].concentration",
+          "reason": "The protocol gives an amount in ng, not a concentration"
+        }
+      ]
+    },
+    {
+      "id": "indirect-abcam",
+      "title": "Indirect ELISA protocol (abcam)",
+      "authors": "Heather Robeson, Jing Jin, Mohammed S. Orloff",
+      "source_url": "https://www.protocols.io/view/indirect-elisa-protocol-abcam-kqdg36p8pg25",
+      "license": "CC BY 4.0",
+      "sha256": "0cbb0988e86d8a1d3d4b672229fcdfac352c85aab3280310117877fe019dc94a",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
+    },
+    {
+      "id": "pk-biotherapeutic",
+      "title": "Pharmacokinetic (PK) ELISA Protocol for Biotherapeutic Drug Level Quantification in Serum",
+      "authors": "Qi Cheng",
+      "source_url": "https://www.protocols.io/view/pharmacokinetic-pk-elisa-protocol-for-biotherapeut-6qpvr1mr3gmk",
+      "license": "CC BY 4.0",
+      "sha256": "44ae29b45150584a5a8c947db3bb3e5f4478a572bd5446f266f120ce1864f12d",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        },
+        {
+          "rule": "combination.sandwich_antibodies",
+          "field": "reagents",
+          "reason": "Pre-coated kit; the protocol doesn't name the coating reagent"
+        }
+      ]
+    },
+    {
+      "id": "precoated-sandwich",
+      "title": "Sandwich ELISA Protocol Using Pre-Coated ELISA Kits",
+      "authors": "abinScience cheng",
+      "source_url": "https://www.protocols.io/view/sandwich-elisa-protocol-using-pre-coated-elisa-kit-j8nlk78b6g5r",
+      "license": "CC BY 4.0",
+      "sha256": "0b04fde7014006738e0ce08866d7570ce1a4a9f38445834c990cba9ee20c21ae",
+      "done": false,
+      "exceptions": []
+    },
+    {
+      "id": "protein-lg",
+      "title": "Direct ELISA for investigating the binding of Protein-LG to immunoglobulins",
+      "authors": "Angel Justiz-Vaillant",
+      "source_url": "https://www.protocols.io/view/direct-elisa-for-investigating-the-binding-of-rec-bjxvkpn6",
+      "license": "CC BY 4.0",
+      "sha256": "c148562964b9154ec3346981be06e180bf70222a588db48229c498bfa08426a1",
+      "done": false,
+      "exceptions": []
+    },
+    {
+      "id": "rbm3",
+      "title": "Human RBM3 ELISA",
+      "authors": "Lisa-Maria Rosenthal, Giang Tong, Katharina Schmitt",
+      "source_url": "https://www.protocols.io/view/human-rbm3-elisa-8epv5655jg1b",
+      "license": "CC BY 4.0",
+      "sha256": "b56b1f52b294b6bf84397d55e4f4569d3fecae01d0045f631ed98efb01ea3671",
+      "done": false,
+      "exceptions": []
+    },
+    {
+      "id": "s1c-peptide",
+      "title": "Synthetic peptide-based indirect ELISA using S1c as the antigen",
+      "authors": "Brian Andrich Pollo, Ruby Anne King, Fresthel Monica M. Climacosa, Salvador Eugenio C. Caoili",
+      "source_url": "https://www.protocols.io/view/synthetic-peptide-based-indirect-elisa-using-s1c-o-hbx2b2pqf",
+      "license": "CC BY 4.0",
+      "sha256": "3ccf5ce1a4eb5cf82b81793a89d49af89832acf3e9cf5e5c2c56c700a701b6e8",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "required.well_count",
+          "field": "plate.well_count",
+          "reason": "The protocol doesn't state it"
+        }
+      ]
+    },
+    {
+      "id": "spa-inhibition",
+      "title": "Competitive ELISA to study the inhibition of SpA-binding to Ab-3 by Ab-2",
+      "authors": "Angel Justiz-Vaillant",
+      "source_url": "https://www.protocols.io/view/competitive-elisa-to-study-the-inhibition-of-the-s-bjkbkksn",
+      "license": "CC BY 4.0",
+      "sha256": "4685e63031af1f13f39cef8ff806d76453b9fa3f41ebf6adb4a419573ada47bd",
+      "done": false,
+      "exceptions": []
+    },
+    {
+      "id": "tnf",
+      "title": "TNF ELISA Protocol",
+      "authors": "caitlynhenry",
+      "source_url": "https://www.protocols.io/view/tnf-elisa-protocol-c92hz8b6",
+      "license": "CC BY 4.0",
+      "sha256": "511c0dbbed50fff58bf2ddc5a5d16926d2ae33abfe3bed966d1d84522fa14098",
+      "done": false,
+      "exceptions": [
+        {
+          "rule": "combination.sandwich_antibodies",
+          "field": "reagents",
+          "reason": "The protocol doesn't name a coating reagent"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "assay": {
+    "name": { "value": "SARS-CoV-2 Antigen Detection ELISA", "source_page": 1, "source_quote": "SARS-CoV-2 Antigen Detection ELISA" },
+    "format": { "value": "sandwich", "source_page": 3, "source_quote": "Purified recombinant capture and detection antibodies" },
+    "target": { "value": "SARS-CoV-2 Spike (S)", "source_page": 3, "source_quote": "SARS-CoV-2 Spike (S)" },
+    "sample_type": null
+  },
+  "plate": {
+    "well_count": { "value": 384, "source_page": 6, "source_quote": "high-binding 384 well ELISA plate" },
+    "volume_per_well": { "value": 10, "unit": "ul", "source_page": 6, "source_quote": "add 10ul/well undiluted sample" }
+  },
+  "reagents": [
+    {
+      "role": { "value": "coating", "source_page": 5, "source_quote": "Dilute each capture antibody, DH1041 (S) and DH1219 (NP)" },
+      "name": { "value": "DH1041", "source_page": 5, "source_quote": "Dilute each capture antibody, DH1041 (S) and DH1219 (NP)" },
+      "concentration": { "value": 4, "unit": "ug/ml", "source_page": 5, "source_quote": "to a final concentration of 4ug/ml in coating buffer" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "blocking", "source_page": 6, "source_quote": "Block wells with 80µL casein/well" },
+      "name": { "value": "casein", "source_page": 6, "source_quote": "Block wells with 80µL casein/well" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 6, "source_quote": "DH1046 (anti-S) is used at 0.25ug/ml" },
+      "name": { "value": "HRP-DH1046", "source_page": 3, "source_quote": "HRP- DH1046" },
+      "concentration": { "value": 0.25, "unit": "ug/ml", "source_page": 6, "source_quote": "DH1046 (anti-S) is used at 0.25ug/ml" },
+      "dilution": null
+    },
+    {
+      "role": null,
+      "name": { "value": "BT solution", "source_page": 7, "source_quote": "10µL/well of BT solution" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 7, "source_quote": "Add 10µL of HRP solution" },
+      "name": { "value": "HRP solution", "source_page": 7, "source_quote": "Add 10µL of HRP solution" },
+      "concentration": null,
+      "dilution": { "value": 500, "source_page": 7, "source_quote": "Dilute HRP 1 to 500" }
+    },
+    {
+      "role": { "value": "substrate", "source_page": 7, "source_quote": "20ul/well of TMB substrate" },
+      "name": { "value": "TMB substrate", "source_page": 7, "source_quote": "20ul/well of TMB substrate" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 5, "source_quote": "Acid Stopping Solution (1X HCl Solution)" },
+      "name": { "value": "HCl", "source_page": 5, "source_quote": "Acid Stopping Solution (1X HCl Solution)" },
+      "concentration": { "value": 0.33, "unit": "N", "source_page": 5, "source_quote": "1X HCl (.33 N) solution" },
+      "dilution": null
+    }
+  ],
+  "steps": [
+    {
+      "order": { "value": 1, "source_page": 6, "source_quote": "Coat assay wells" },
+      "action": { "value": "Coat with coating solution overnight", "source_page": 6, "source_quote": "Coat assay wells of high-binding 384 well ELISA plate with 15 µL/well of coating solution. Tap plate(s) lightly to ensure all liquid settles at the bottom of the wells. Cover tightly or wrap the plate(s) with plastic wrap then incubate overnight at 4°" },
+      "duration": null,
+      "temperature": { "value": 4, "unit": "°", "source_page": 6, "source_quote": "incubate overnight at 4°" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 6, "source_quote": "Wash plate(s) twice" },
+      "action": { "value": "Wash with assay wash", "source_page": 6, "source_quote": "Wash plate(s) twice with 100µL of assay wash per well" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 2, "source_page": 6, "source_quote": "Wash plate(s) twice" }
+    },
+    {
+      "order": { "value": 3, "source_page": 6, "source_quote": "Block wells with 80µL casein" },
+      "action": { "value": "Block with casein at room temperature", "source_page": 6, "source_quote": "Block wells with 80µL casein/well. Tap plates lightly to ensure all liquid settles at the bottom of the wells. Incubate for at least 2 hours at room temperature" },
+      "duration": { "value": 2, "unit": "hours", "source_page": 6, "source_quote": "Incubate for at least 2 hours at room temperature" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 6, "source_quote": "wash one time with assay wash" },
+      "action": { "value": "Wash with assay wash", "source_page": 6, "source_quote": "wash one time with assay wash" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 1, "source_page": 6, "source_quote": "wash one time" }
+    },
+    {
+      "order": { "value": 5, "source_page": 6, "source_quote": "add 10ul/well undiluted sample" },
+      "action": { "value": "Add sample in triplicate", "source_page": 6, "source_quote": "Following the plate layout add 10ul/well undiluted sample in triplicate to the assay plate" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 6, "source_quote": "Add standard curve to the assay plate at a volume of 10ul/well in dulpicate" },
+      "action": { "value": "Add standard curve to the assay plate", "source_page": 6, "source_quote": "Add standard curve to the assay plate at a volume of 10ul/well in dulpicate" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 6, "source_quote": "To blank rows add 1%BSA/T for subtraction later" },
+      "action": { "value": "Add 1%BSA/T to blank rows", "source_page": 6, "source_quote": "To blank rows add 1%BSA/T for subtraction later" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 6, "source_quote": "Tap plate to make sure all samples are at the well bottom" },
+      "action": { "value": "Tap plate, cover and incubate at room temperature", "source_page": 6, "source_quote": "Tap plate to make sure all samples are at the well bottom. Cover and incubate for 60 minutes" },
+      "duration": { "value": 60, "unit": "minutes", "source_page": 6, "source_quote": "Cover and incubate for 60 minutes" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 9, "source_page": 7, "source_quote": "Following incubation with HRP detection antibodies" },
+      "action": { "value": "Incubate with HRP detection antibodies", "source_page": 7, "source_quote": "Following incubation with HRP detection antibodies" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 10, "source_page": 7, "source_quote": "wash plate(s) twice" },
+      "action": { "value": "Wash plate(s)", "source_page": 7, "source_quote": "wash plate(s) twice" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 2, "source_page": 7, "source_quote": "wash plate(s) twice" }
+    },
+    {
+      "order": { "value": 11, "source_page": 7, "source_quote": "To all wells add 10µL/well of BT solution" },
+      "action": { "value": "Add BT solution and incubate at room temperature", "source_page": 7, "source_quote": "To all wells add 10µL/well of BT solution. Incubate plate for 20 minutes" },
+      "duration": { "value": 20, "unit": "minutes", "source_page": 7, "source_quote": "BT solution. Incubate plate for 20 minutes" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 12, "source_page": 7, "source_quote": "Wash plate(s) four times" },
+      "action": { "value": "Wash plate(s)", "source_page": 7, "source_quote": "Wash plate(s) four times" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 7, "source_quote": "Wash plate(s) four times" }
+    },
+    {
+      "order": { "value": 13, "source_page": 7, "source_quote": "Add 10µL of HRP solution" },
+      "action": { "value": "Add HRP solution and incubate at room temperature", "source_page": 7, "source_quote": "Add 10µL of HRP solution. Incubate plate for 20 minutes" },
+      "duration": { "value": 20, "unit": "minutes", "source_page": 7, "source_quote": "HRP solution. Incubate plate for 20 minutes" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 14, "source_page": 7, "source_quote": "Wash plate six times" },
+      "action": { "value": "Wash plate", "source_page": 7, "source_quote": "Wash plate six times" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 6, "source_page": 7, "source_quote": "Wash plate six times" }
+    },
+    {
+      "order": { "value": 15, "source_page": 7, "source_quote": "Add 20ul/well of TMB substrate" },
+      "action": { "value": "Add TMB substrate and incubate at room temperature", "source_page": 7, "source_quote": "Add 20ul/well of TMB substrate. Incubate 12 minutes" },
+      "duration": { "value": 12, "unit": "minutes", "source_page": 7, "source_quote": "Incubate 12 minutes" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 16, "source_page": 8, "source_quote": "Stop reaction" },
+      "action": { "value": "Stop reaction with acid stop solution", "source_page": 8, "source_quote": "Stop reaction with addition of 20ul acid stop solution" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 17, "source_page": 8, "source_quote": "Read plates at 450 nm" },
+      "action": { "value": "Read plates between 5 to 30 minutes after stopping the reaction", "source_page": 8, "source_quote": "Read plates at 450 nm between 5 to 30 minutes after stopping the reaction" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
+  ],
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 8, "source_quote": "Read plates at 450 nm" },
+    "reference_wavelength": null
+  },
+  "standard_curve": {
+    "top_concentration": { "value": 0.01, "unit": "ug/ml", "source_page": 6, "source_quote": "first well start at 0.01ug/ml" },
+    "dilution_factor": { "value": 3, "source_page": 6, "source_quote": "three-fold dilution ratio" },
+    "number_of_points": { "value": 12, "source_page": 6, "source_quote": "serially through all 12 wells" }
+  }
+}

@@ -9,6 +9,9 @@ Monorepo with a Vue frontend and a Django API backend.
 - Celery with a Redis broker; the app is `backend/config/config/celery.py`, tasks live in each app's `tasks.py`.
 - `docker-compose.yml`: postgres (18), redis (8), localstack (S3; needs `LOCALSTACK_AUTH_TOKEN`), backend, worker (Celery), frontend.
 - Django apps live in `backend/config/` next to `manage.py`. `core` holds system endpoints (`GET /api/health`) and the sample `ping` task. `protocols` holds PDF upload (`/api/protocols`, public for now), S3 storage and text extraction by page (PyMuPDF, in Celery).
+- `backend/config/configurations/` is plain Python, not a Django app: the configuration models (`schema.py`) and the rules that check them (`rules.py`). Keep Django, database and model calls out of it. Every rule needs a passing and a failing case in `tests/test_rules.py`.
+- `extraction` drafts configurations with OpenAI (`gpt-6-luna`; GPT-5 mini, named in PTCL-6, was shut down): `llm.py` makes the call, `prompts.py` holds versioned prompts (never edit a used version, never use text from the ground truth protocols), `parsing.py` reads simple fields without the model.
+- `ground_truth` holds the expected configurations of 20 public protocols and the commands that check them and evaluate extraction (`evaluate_extraction`). The current values are unchecked AI drafts, written at the owner's request. **Never write, suggest or correct values in `ground_truth/configurations/`**, since they measure the model; report problems and leave the fix to a person. `GUIDE.md` has the labelling rules.
 
 ## Commands
 
@@ -19,11 +22,13 @@ Full stack (from repo root):
 - Frontend: http://localhost:5173 (proxies `/api` to the backend), backend: http://localhost:8000 (OpenAPI docs at `/api/docs`), Postgres on host port 5433, Redis on 6379, LocalStack on 4566.
 
 Frontend (in `frontend/`):
-- `npm run dev`, `npm run build` (type-checks with vue-tsc)
+- `npm run dev`, `npm test`, `npm run build` (type-checks with vue-tsc)
 
 Backend (in `backend/`):
 - `uv sync`, `uv add <pkg>` (never pip install)
 - `uv run config/manage.py runserver | migrate | makemigrations | check`
+- `uv run config/manage.py check_ground_truth [id]` checks the ground truth files
+- `uv run config/manage.py evaluate_extraction [id]` scores drafts against the ground truth. It calls OpenAI and costs money unless the answers are saved
 - Celery worker: `cd config && uv run celery -A config worker --loglevel=info`
 - Checks: `uv run ruff check .`, `uv run ruff format .`, `uv run mypy .` (strict, django-stubs), `uv run pytest` (pytest-django). Hooks run them for you and send failures back to fix: after every edit of a backend `.py` file, Ruff and MyPy check that file (`.claude/hooks/py-file-checks.sh`); when you finish, Ruff, MyPy and Pytest run on all of backend/ if it has uncommitted changes or commits not on main (`.claude/hooks/backend-checks.sh`).
 

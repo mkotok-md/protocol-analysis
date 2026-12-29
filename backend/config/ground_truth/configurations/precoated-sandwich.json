@@ -1,0 +1,118 @@
+{
+  "assay": {
+    "name": { "value": "Sandwich ELISA Protocol Using Pre-Coated ELISA Kits", "source_page": 1, "source_quote": "Sandwich ELISA Protocol Using Pre-Coated ELISA Kits" },
+    "format": { "value": "sandwich", "source_page": 2, "source_quote": "performing sandwich ELISA using pre-coated microplate kits" },
+    "target": null,
+    "sample_type": { "value": "serum, plasma, cell culture supernatant, and other biological samples", "source_page": 2, "source_quote": "serum, plasma, cell culture supernatant, and other biological samples" }
+  },
+  "plate": {
+    "well_count": { "value": 96, "source_page": 2, "source_quote": "Pre-coated 96-well ELISA microplate" },
+    "volume_per_well": { "value": 100, "unit": "μL", "source_page": 5, "source_quote": "Add 100 μL of each standard (in duplicate) and each sample (in duplicate or triplicate) to assigned wells" }
+  },
+  "reagents": [
+    {
+      "role": { "value": "coating", "source_page": 2, "source_quote": "capture antibody pre-coated" },
+      "name": { "value": "capture antibody", "source_page": 2, "source_quote": "capture antibody pre-coated" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 6, "source_quote": "Add biotinylated detection antibody" },
+      "name": { "value": "biotinylated detection antibody", "source_page": 6, "source_quote": "Add biotinylated detection antibody" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 6, "source_quote": "Add Streptavidin-HRP" },
+      "name": { "value": "Streptavidin-HRP", "source_page": 6, "source_quote": "Add Streptavidin-HRP" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "substrate", "source_page": 6, "source_quote": "Add 100 μL TMB substrate" },
+      "name": { "value": "TMB substrate", "source_page": 6, "source_quote": "Add 100 μL TMB substrate" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 6, "source_quote": "stop solution (2N H₂SO₄)" },
+      "name": { "value": "H₂SO₄", "source_page": 6, "source_quote": "stop solution (2N H₂SO₄)" },
+      "concentration": { "value": 2, "unit": "N", "source_page": 6, "source_quote": "2N H₂SO₄" },
+      "dilution": null
+    }
+  ],
+  "steps": [
+    {
+      "order": { "value": 1, "source_page": 5, "source_quote": "Add standards and samples" },
+      "action": { "value": "Add standards and samples and incubate", "source_page": 5, "source_quote": "Add standards and samples" },
+      "duration": { "value": 90, "unit": "min", "source_page": 5, "source_quote": "Incubate at 37°C for 90 min" },
+      "temperature": { "value": 37, "unit": "°C", "source_page": 5, "source_quote": "Incubate at 37°C for 90 min" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 5, "source_quote": "Wash each well with 300 μL wash buffer" },
+      "action": { "value": "Wash with wash buffer", "source_page": 5, "source_quote": "Wash each well with 300 μL wash buffer" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 5, "source_quote": "Repeat for a total of 4 washes" }
+    },
+    {
+      "order": { "value": 3, "source_page": 6, "source_quote": "Add biotinylated detection antibody" },
+      "action": { "value": "Add biotinylated detection antibody and incubate", "source_page": 6, "source_quote": "Add biotinylated detection antibody" },
+      "duration": { "value": 60, "unit": "min", "source_page": 6, "source_quote": "Incubate at 37°C for 60 min" },
+      "temperature": { "value": 37, "unit": "°C", "source_page": 6, "source_quote": "Incubate at 37°C for 60 min" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 6, "source_quote": "Repeat Step 7" },
+      "action": { "value": "Repeat Step 7", "source_page": 6, "source_quote": "Repeat Step 7" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 5, "source_quote": "Repeat for a total of 4 washes" }
+    },
+    {
+      "order": { "value": 5, "source_page": 6, "source_quote": "Add Streptavidin-HRP" },
+      "action": { "value": "Add Streptavidin-HRP and incubate", "source_page": 6, "source_quote": "Add Streptavidin-HRP" },
+      "duration": { "value": 30, "unit": "min", "source_page": 6, "source_quote": "Incubate at 37°C for 30 min" },
+      "temperature": { "value": 37, "unit": "°C", "source_page": 6, "source_quote": "Incubate at 37°C for 30 min" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 6, "source_quote": "Repeat Step 7" },
+      "action": { "value": "Repeat Step 7", "source_page": 6, "source_quote": "Repeat Step 7" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 5, "source_quote": "Repeat for a total of 4 washes" }
+    },
+    {
+      "order": { "value": 7, "source_page": 6, "source_quote": "Add TMB substrate" },
+      "action": { "value": "Add TMB substrate and incubate at RT in the dark", "source_page": 6, "source_quote": "Add 100 μL TMB substrate to each well. Incubate at RT (18-25°C) in the dark for 10-20 min" },
+      "duration": { "value": 10, "unit": "min", "source_page": 6, "source_quote": "in the dark for 10-20 min" },
+      "temperature": { "value": 18, "unit": "°C", "source_page": 6, "source_quote": "Incubate at RT (18-25°C)" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 6, "source_quote": "Stop the reaction" },
+      "action": { "value": "Add stop solution", "source_page": 6, "source_quote": "Add 50 μL stop solution" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 9, "source_page": 6, "source_quote": "Read plate" },
+      "action": { "value": "Read plate within 5 min of stopping", "source_page": 6, "source_quote": "Read within 5 min of stopping" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
+  ],
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 6, "source_quote": "Measure OD at 450 nm" },
+    "reference_wavelength": { "value": 570, "unit": "nm", "source_page": 6, "source_quote": "570 nm or 630 nm reference wavelength" }
+  },
+  "standard_curve": {
+    "top_concentration": null,
+    "dilution_factor": { "value": 2, "source_page": 5, "source_quote": "2-fold serial dilutions" },
+    "number_of_points": { "value": 7, "source_page": 5, "source_quote": "Label 7 tubes (S1-S7)" }
+  }
+}

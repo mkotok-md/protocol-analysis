@@ -1,0 +1,119 @@
+{
+  "assay": {
+    "name": { "value": "TNF ELISA Protocol", "source_page": 1, "source_quote": "TNF ELISA Protocol" },
+    "format": { "value": "sandwich", "source_page": 7, "source_quote": "prepared detection antibody" },
+    "target": { "value": "TNF-alpha", "source_page": 7, "source_quote": "concentration of TNF-alpha present in each sample" },
+    "sample_type": { "value": "Cell media", "source_page": 2, "source_quote": "Cell media samples" }
+  },
+  "plate": {
+    "well_count": { "value": 96, "source_page": 5, "source_quote": "96-well plate" },
+    "volume_per_well": { "value": 100, "unit": "μL", "source_page": 5, "source_quote": "Add 100 μL of each standard and sample" }
+  },
+  "reagents": [
+    {
+      "role": { "value": "detection", "source_page": 6, "source_quote": "detection antibody concentrate" },
+      "name": { "value": "detection antibody", "source_page": 6, "source_quote": "detection antibody concentrate" },
+      "concentration": null,
+      "dilution": { "value": 80, "source_page": 6, "source_quote": "80-fold using 1X Diluent B" }
+    },
+    {
+      "role": { "value": "detection", "source_page": 7, "source_quote": "HRP-Streptavidin Concentrate" },
+      "name": { "value": "HRP-Streptavidin", "source_page": 7, "source_quote": "HRP-Streptavidin Concentrate" },
+      "concentration": null,
+      "dilution": { "value": 200, "source_page": 7, "source_quote": "200-fold using 1X Diluent B" }
+    },
+    {
+      "role": { "value": "substrate", "source_page": 7, "source_quote": "TMB One-Step Substrate Reagent" },
+      "name": { "value": "TMB One-Step Substrate Reagent", "source_page": 7, "source_quote": "TMB One-Step Substrate Reagent" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 7, "source_quote": "add 50 μL Stop Solution" },
+      "name": { "value": "Stop Solution", "source_page": 7, "source_quote": "add 50 μL Stop Solution" },
+      "concentration": null,
+      "dilution": null
+    }
+  ],
+  "steps": [
+    {
+      "order": { "value": 1, "source_page": 5, "source_quote": "Add 100 μL of each standard and sample" },
+      "action": { "value": "Add standard and sample, cover and incubate on a rocker at room temperature", "source_page": 5, "source_quote": "Add 100 μL of each standard and sample" },
+      "duration": { "value": 2.5, "unit": "hours", "source_page": 6, "source_quote": "incubate for 2.5 hours on a rocker at room temperature" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 7, "source_quote": "After 2.5 hours, discard the solution from each well" },
+      "action": { "value": "Discard the solution from each well", "source_page": 7, "source_quote": "After 2.5 hours, discard the solution from each well" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 3, "source_page": 7, "source_quote": "Wash each well 4x" },
+      "action": { "value": "Wash with 1X wash solution", "source_page": 7, "source_quote": "Wash each well 4x with 1X wash solution" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 7, "source_quote": "Wash each well 4x" }
+    },
+    {
+      "order": { "value": 4, "source_page": 7, "source_quote": "Add 100 μL of the prepared detection antibody" },
+      "action": { "value": "Add detection antibody, cover and incubate on a rocker at room temperature", "source_page": 7, "source_quote": "Add 100 μL of the prepared detection antibody to each well, cover the plate, and incubate for 1 hour on a rocker at room temperature" },
+      "duration": { "value": 1, "unit": "hour", "source_page": 7, "source_quote": "incubate for 1 hour on a rocker" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 5, "source_page": 7, "source_quote": "After 1 hour, discard the solution" },
+      "action": { "value": "Discard the solution and repeat washes following Step 10", "source_page": 7, "source_quote": "After 1 hour, discard the solution from each well and repeat washes following Step 10" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 7, "source_quote": "Add 100 μL of the prepared HRP-Streptavidin" },
+      "action": { "value": "Add HRP-Streptavidin solution, cover and incubate on a rocker at room temperature", "source_page": 7, "source_quote": "Add 100 μL of the prepared HRP-Streptavidin solution to each well, cover the plate, and incubate for 45 minutes on a rocker at room temperature" },
+      "duration": { "value": 45, "unit": "minutes", "source_page": 7, "source_quote": "incubate for 45 minutes on a rocker" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 7, "source_quote": "After 45 minutes, discard the solution" },
+      "action": { "value": "Discard the solution and repeat washes following Step 10", "source_page": 7, "source_quote": "After 45 minutes, discard the solution from each well and repeat washes following Step 10" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 7, "source_quote": "Add 100 μL TMB One-Step Substrate Reagent" },
+      "action": { "value": "Add TMB One-Step Substrate Reagent and incubate on a rocker at room temperature in the dark", "source_page": 7, "source_quote": "Add 100 μL TMB One-Step Substrate Reagent (Item H) to each well, cover the plate completely in aluminum foil, and incubate for 30 minutes on a rocker at room temperature in the dark" },
+      "duration": { "value": 30, "unit": "minutes", "source_page": 7, "source_quote": "incubate for 30 minutes on a rocker" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 9, "source_page": 7, "source_quote": "After 30 minutes, add 50 μL Stop Solution" },
+      "action": { "value": "Add Stop Solution", "source_page": 7, "source_quote": "After 30 minutes, add 50 μL Stop Solution" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 10, "source_page": 7, "source_quote": "Immediately read the plate" },
+      "action": { "value": "Immediately read the plate", "source_page": 7, "source_quote": "Immediately read the plate" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
+  ],
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 7, "source_quote": "plate reader at 450 nm" },
+    "reference_wavelength": null
+  },
+  "standard_curve": {
+    "top_concentration": null,
+    "dilution_factor": null,
+    "number_of_points": { "value": 7, "source_page": 6, "source_quote": "STD7 STD7 Sample 7 Sample 7 Sample 7 8 ZERO STD ZERO STD" }
+  }
+}

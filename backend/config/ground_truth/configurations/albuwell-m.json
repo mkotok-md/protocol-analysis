@@ -1,0 +1,111 @@
+{
+  "assay": {
+    "name": { "value": "Protocol for Albuwell M kit: Murine Microalbuminuria ELISA By Exocell Inc", "source_page": 1, "source_quote": "Protocol for Albuwell M kit: Murine Microalbuminuria ELISA By Exocell Inc" },
+    "format": { "value": "competitive", "source_page": 2, "source_quote": "indirect competitive ELISA" },
+    "target": { "value": "urinary albumin", "source_page": 2, "source_quote": "measurement of urinary albumin" },
+    "sample_type": { "value": "urine", "source_page": 5, "source_quote": "Preparation of Urine Samples" }
+  },
+  "plate": {
+    "well_count": null,
+    "volume_per_well": { "value": 50, "unit": "ul", "source_page": 5, "source_quote": "add 50 ul aliquots of diluted sample" }
+  },
+  "reagents": [
+    {
+      "role": { "value": "coating", "source_page": 2, "source_quote": "albumin coated wells" },
+      "name": { "value": "albumin", "source_page": 2, "source_quote": "albumin coated wells" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 6, "source_quote": "Reaction with Rabbit Anti-murine Albumin Antibody" },
+      "name": { "value": "Rabbit Anti-murine Albumin Antibody", "source_page": 6, "source_quote": "Reaction with Rabbit Anti-murine Albumin Antibody" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 6, "source_quote": "Add 100 ul of Anti-rabbit HRP Conjugate" },
+      "name": { "value": "Anti-rabbit HRP Conjugate", "source_page": 6, "source_quote": "Add 100 ul of Anti-rabbit HRP Conjugate" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "substrate", "source_page": 6, "source_quote": "Add 100 ul of Color Developer" },
+      "name": { "value": "Color Developer", "source_page": 6, "source_quote": "Add 100 ul of Color Developer" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 3, "source_quote": "Color Stopper contains dilute (2.0 N) sulfuric acid" },
+      "name": { "value": "sulfuric acid", "source_page": 3, "source_quote": "Color Stopper contains dilute (2.0 N) sulfuric acid" },
+      "concentration": { "value": 2.0, "unit": "N", "source_page": 3, "source_quote": "Color Stopper contains dilute (2.0 N) sulfuric acid" },
+      "dilution": null
+    }
+  ],
+  "steps": [
+    {
+      "order": { "value": 1, "source_page": 5, "source_quote": "Add 100 ul aliquots of EIA Diluent" },
+      "action": { "value": "Add controls, standard dilutions and samples to the plate", "source_page": 5, "source_quote": "Addition of Controls, Standard MSA Dilutions and Samples to the Plate" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 6, "source_quote": "Add 50 ul of Rabbit Anti-murine Albumin" },
+      "action": { "value": "Add Rabbit Anti-murine Albumin and incubate covered at room temperature", "source_page": 6, "source_quote": "Add 50 ul of Rabbit Anti-murine Albumin" },
+      "duration": { "value": 30, "unit": "minutes", "source_page": 6, "source_quote": "Incubate the plate covered for 30 minutes at room temperature" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 3, "source_page": 6, "source_quote": "Use a plate washer or wash plates" },
+      "action": { "value": "Wash plates with water or recommended wash buffer", "source_page": 6, "source_quote": "Fill wells to over-flowing with water or recommended wash buffer" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 10, "source_page": 6, "source_quote": "a total of 10 wash cycles" }
+    },
+    {
+      "order": { "value": 4, "source_page": 6, "source_quote": "Add 100 ul of Anti-rabbit HRP Conjugate" },
+      "action": { "value": "Add Anti-rabbit HRP Conjugate and incubate as before", "source_page": 6, "source_quote": "Add 100 ul of Anti-rabbit HRP Conjugate" },
+      "duration": { "value": 30, "unit": "minutes", "source_page": 6, "source_quote": "Incubate as before for 30 minutes" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 5, "source_page": 6, "source_quote": "Wash plate as above" },
+      "action": { "value": "Wash plate as above", "source_page": 6, "source_quote": "Wash plate as above" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 10, "source_page": 6, "source_quote": "a total of 10 wash cycles" }
+    },
+    {
+      "order": { "value": 6, "source_page": 6, "source_quote": "Add 100 ul of Color Developer" },
+      "action": { "value": "Add Color Developer and develop", "source_page": 6, "source_quote": "Add 100 ul of Color Developer" },
+      "duration": { "value": 5, "unit": "minutes", "source_page": 6, "source_quote": "Develop 5-10 minutes" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 6, "source_quote": "Add 100 ul of Color Stopper" },
+      "action": { "value": "Add Color Stopper", "source_page": 6, "source_quote": "Add 100 ul of Color Stopper to each well" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 6, "source_quote": "Determine the Absorbance" },
+      "action": { "value": "Determine the absorbance blanked against well A1", "source_page": 6, "source_quote": "Determine the Absorbance of experimental wells at 450 nm blanked against well A1" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
+  ],
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 6, "source_quote": "at 450 nm blanked against well A1" },
+    "reference_wavelength": null
+  },
+  "standard_curve": {
+    "top_concentration": { "value": 10.0, "unit": "ug/ml", "source_page": 5, "source_quote": "10.0, 5.0, 2.5, 0.625, and 0.313 ug/ml" },
+    "dilution_factor": null,
+    "number_of_points": { "value": 6, "source_page": 5, "source_quote": "Tubes 1-6 now contain dilutions of 10.0, 5.0, 2.5, 0.625, and 0.313 ug/ml respectively" }
+  }
+}

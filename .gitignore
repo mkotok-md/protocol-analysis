@@ -54,3 +54,7 @@ CLAUDE.local.md
 # ---------- OS ----------
 .DS_Store
 Thumbs.db
+
+# ---------- Ground truth ----------
+# Text of the PDFs, written by new_ground_truth for copying quotes
+backend/config/ground_truth/text/

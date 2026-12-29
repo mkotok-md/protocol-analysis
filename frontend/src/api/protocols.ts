@@ -43,7 +43,7 @@ async function errorMessage(response: Response): Promise<string> {
   }
 }
 
-async function request<T>(url: string, init?: RequestInit): Promise<T> {
+export async function request<T>(url: string, init?: RequestInit): Promise<T> {
   const response = await fetch(url, init)
   if (!response.ok) throw new Error(await errorMessage(response))
   return (await response.json()) as T

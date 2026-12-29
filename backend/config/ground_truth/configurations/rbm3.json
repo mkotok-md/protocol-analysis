@@ -1,0 +1,99 @@
+{
+  "assay": {
+    "name": { "value": "Human RBM3 ELISA", "source_page": 1, "source_quote": "Human RBM3 ELISA" },
+    "format": { "value": "competitive", "source_page": 3, "source_quote": "diluted RBM3-HRP conjugate" },
+    "target": { "value": "RBM3", "source_page": 1, "source_quote": "Human RBM3 ELISA" },
+    "sample_type": { "value": "serum", "source_page": 3, "source_quote": "Dilute the serum samples" }
+  },
+  "plate": {
+    "well_count": { "value": 96, "source_page": 3, "source_quote": "96-well microplate" },
+    "volume_per_well": { "value": 50, "unit": "μl", "source_page": 3, "source_quote": "50μl/well diluted samples" }
+  },
+  "reagents": [
+    {
+      "role": null,
+      "name": { "value": "RBM3-HRP conjugate", "source_page": 3, "source_quote": "detection conjugate – diluted RBM3-HRP conjugate" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "substrate", "source_page": 3, "source_quote": "50μl/well Tetramethylbenzidin solution" },
+      "name": { "value": "Tetramethylbenzidin solution", "source_page": 3, "source_quote": "50μl/well Tetramethylbenzidin solution" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 3, "source_quote": "50μl/well Stop Reagent" },
+      "name": { "value": "Stop Reagent", "source_page": 3, "source_quote": "50μl/well Stop Reagent" },
+      "concentration": null,
+      "dilution": null
+    }
+  ],
+  "steps": [
+    {
+      "order": { "value": 1, "source_page": 3, "source_quote": "Pipette 50μl/well RBM3-Standards" },
+      "action": { "value": "Pipette RBM3-Standards and diluted samples onto microplate", "source_page": 3, "source_quote": "Pipette 50μl/well RBM3-Standards (0-2000 pg/ml) and 50μl/well diluted samples in duplicates onto 96-well microplate" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 3, "source_quote": "Pipette 50μl/well detection conjugate" },
+      "action": { "value": "Pipette detection conjugate", "source_page": 3, "source_quote": "Pipette 50μl/well detection conjugate" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 3, "source_page": 3, "source_quote": "Shake for 5 min" },
+      "action": { "value": "Shake", "source_page": 3, "source_quote": "Shake for 5 min" },
+      "duration": { "value": 5, "unit": "min", "source_page": 3, "source_quote": "Shake for 5 min" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 3, "source_quote": "incubate for 120 min at 20-25 °C" },
+      "action": { "value": "Incubate", "source_page": 3, "source_quote": "incubate for 120 min at 20-25 °C" },
+      "duration": { "value": 120, "unit": "min", "source_page": 3, "source_quote": "incubate for 120 min at 20-25 °C" },
+      "temperature": { "value": 20, "unit": "°C", "source_page": 3, "source_quote": "incubate for 120 min at 20-25 °C" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 5, "source_page": 3, "source_quote": "Wash 3 times" },
+      "action": { "value": "Wash with diluted Wash solution", "source_page": 3, "source_quote": "Wash 3 times with 1:10 diluted Wash solution" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 3, "source_page": 3, "source_quote": "Wash 3 times" }
+    },
+    {
+      "order": { "value": 6, "source_page": 3, "source_quote": "Pipette 50μl/well Tetramethylbenzidin solution" },
+      "action": { "value": "Pipette Tetramethylbenzidin solution and incubate in the dark on a shaker", "source_page": 3, "source_quote": "Pipette 50μl/well Tetramethylbenzidin solution and incubate for 30 min at 20-25 °C in the dark on a shaker" },
+      "duration": { "value": 30, "unit": "min", "source_page": 3, "source_quote": "incubate for 30 min at 20-25 °C" },
+      "temperature": { "value": 20, "unit": "°C", "source_page": 3, "source_quote": "incubate for 30 min at 20-25 °C" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 3, "source_quote": "Pipette 50μl/well Stop Reagent" },
+      "action": { "value": "Pipette Stop Reagent", "source_page": 3, "source_quote": "Pipette 50μl/well Stop Reagent" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 8, "source_page": 3, "source_quote": "Measure absorbance" },
+      "action": { "value": "Measure absorbance", "source_page": 3, "source_quote": "Measure absorbance" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
+  ],
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 3, "source_quote": "Measure absorbance at 450 nm" },
+    "reference_wavelength": null
+  },
+  "standard_curve": {
+    "top_concentration": { "value": 2000, "unit": "pg/ml", "source_page": 3, "source_quote": "1000 and 2000 pg/ml" },
+    "dilution_factor": null,
+    "number_of_points": { "value": 7, "source_page": 3, "source_quote": "0, 31.25, 62.5, 125, 250, 500, 1000 and 2000 pg/ml" }
+  }
+}

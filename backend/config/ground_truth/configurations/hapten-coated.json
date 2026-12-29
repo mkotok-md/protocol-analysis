@@ -1,0 +1,173 @@
+{
+  "assay": {
+    "name": { "value": "Direct hapten coated ELISA for immunosensing of low molecular weight analytes", "source_page": 1, "source_quote": "Direct hapten coated ELISA for immunosensing of low molecular weight analytes" },
+    "format": { "value": "competitive", "source_page": 8, "source_quote": "Competitive inhibition using hapten coated microtiter plates" },
+    "target": { "value": "2,4-D", "source_page": 9, "source_quote": "quantification of 2,4-D pesticides" },
+    "sample_type": null
+  },
+  "plate": {
+    "well_count": { "value": 96, "source_page": 5, "source_quote": "96 wells ELISA plates" },
+    "volume_per_well": { "value": 100, "unit": "ml", "source_page": 8, "source_quote": "Add 100 ml of pre-incubated mixture in each well" }
+  },
+  "reagents": [
+    {
+      "role": { "value": "coating", "source_page": 7, "source_quote": "Add 100 µl of activated 2,4-D" },
+      "name": { "value": "activated 2,4-D", "source_page": 7, "source_quote": "Add 100 µl of activated 2,4-D" },
+      "concentration": { "value": 250, "unit": "nmol/ml", "source_page": 7, "source_quote": "final concentration at 250 nmol/ml" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "blocking", "source_page": 7, "source_quote": "Block the unbound sites of PS surface with 0.2 M formaldehyde" },
+      "name": { "value": "formaldehyde", "source_page": 7, "source_quote": "Block the unbound sites of PS surface with 0.2 M formaldehyde" },
+      "concentration": { "value": 0.2, "unit": "M", "source_page": 7, "source_quote": "0.2 M formaldehyde in PBS" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 8, "source_quote": "Pre-mix the anti-2,4-D antibody" },
+      "name": { "value": "anti-2,4-D antibody", "source_page": 8, "source_quote": "Pre-mix the anti-2,4-D antibody" },
+      "concentration": { "value": 0.1, "unit": "mg/ml", "source_page": 8, "source_quote": "anti-2,4-D antibody (0.1 mg/ml)" },
+      "dilution": null
+    },
+    {
+      "role": { "value": "detection", "source_page": 8, "source_quote": "goat anti-rabbit IgG-HRP" },
+      "name": { "value": "goat anti-rabbit IgG-HRP", "source_page": 8, "source_quote": "goat anti-rabbit IgG-HRP" },
+      "concentration": null,
+      "dilution": { "value": 5000, "source_page": 8, "source_quote": "IgG-HRP (1:5000 dilution)" }
+    },
+    {
+      "role": { "value": "substrate", "source_page": 8, "source_quote": "100 ml per well TMB substrate" },
+      "name": { "value": "TMB substrate", "source_page": 8, "source_quote": "100 ml per well TMB substrate" },
+      "concentration": null,
+      "dilution": null
+    },
+    {
+      "role": { "value": "stop", "source_page": 8, "source_quote": "Stop the reaction after 30 minutes by adding 50 ml per well 1N H2SO4" },
+      "name": { "value": "H2SO4", "source_page": 8, "source_quote": "Stop the reaction after 30 minutes by adding 50 ml per well 1N H2SO4" },
+      "concentration": { "value": 1, "unit": "N", "source_page": 8, "source_quote": "1N H2SO4" },
+      "dilution": null
+    }
+  ],
+  "steps": [
+    {
+      "order": { "value": 1, "source_page": 6, "source_quote": "Load 250 ml of acid" },
+      "action": { "value": "Load acid and incubate at room temperature under mild shaking", "source_page": 6, "source_quote": "Load 250 ml of acid in each well of microtiter plate and incubate for 30 min at room temperature under mild shaking" },
+      "duration": { "value": 30, "unit": "min", "source_page": 6, "source_quote": "incubate for 30 min at room temperature" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 2, "source_page": 6, "source_quote": "Wash plate two times with DDW" },
+      "action": { "value": "Wash with DDW", "source_page": 6, "source_quote": "Wash plate two times with DDW" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 2, "source_page": 6, "source_quote": "Wash plate two times" }
+    },
+    {
+      "order": { "value": 3, "source_page": 6, "source_quote": "Load 250 ml of APTES solution" },
+      "action": { "value": "Load APTES solution and incubate at room temperature", "source_page": 6, "source_quote": "Load 250 ml of APTES solution in each well of microtiter plate and incubate for 2 h at room temperature" },
+      "duration": { "value": 2, "unit": "h", "source_page": 6, "source_quote": "incubate for 2 h at room temperature" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 4, "source_page": 6, "source_quote": "Wash plate two times with DDW" },
+      "action": { "value": "Wash with DDW", "source_page": 6, "source_quote": "Wash plate two times with DDW" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 2, "source_page": 6, "source_quote": "Wash plate two times" }
+    },
+    {
+      "order": { "value": 5, "source_page": 6, "source_quote": "Cure the microtiter plates" },
+      "action": { "value": "Cure the microtiter plates", "source_page": 6, "source_quote": "Cure the microtiter plates" },
+      "duration": { "value": 2, "unit": "h", "source_page": 6, "source_quote": "at 62 oC for 2 h" },
+      "temperature": { "value": 62, "unit": "°C", "source_page": 6, "source_quote": "at 62 oC for 2 h" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 6, "source_page": 7, "source_quote": "Add 100 µl of activated 2,4-D" },
+      "action": { "value": "Add activated 2,4-D and incubate overnight", "source_page": 7, "source_quote": "Add 100 µl of activated 2,4-D" },
+      "duration": null,
+      "temperature": { "value": 4, "unit": "°C", "source_page": 7, "source_quote": "Incubate the plate overnight at 4 oC" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 7, "source_page": 7, "source_quote": "Wash the plate three times with PBS" },
+      "action": { "value": "Wash with PBS", "source_page": 7, "source_quote": "Wash the plate three times with PBS" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 3, "source_page": 7, "source_quote": "Wash the plate three times" }
+    },
+    {
+      "order": { "value": 8, "source_page": 7, "source_quote": "Block the unbound sites" },
+      "action": { "value": "Block with 0.2 M formaldehyde in PBS", "source_page": 7, "source_quote": "Block the unbound sites of PS surface with 0.2 M formaldehyde in PBS" },
+      "duration": { "value": 2, "unit": "h", "source_page": 7, "source_quote": "for 2 h at 37 oC" },
+      "temperature": { "value": 37, "unit": "°C", "source_page": 7, "source_quote": "for 2 h at 37 oC" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 9, "source_page": 7, "source_quote": "Wash the plate four times" },
+      "action": { "value": "Wash thoroughly with PBS", "source_page": 7, "source_quote": "Wash the plate four times thoroughly with PBS" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 4, "source_page": 7, "source_quote": "Wash the plate four times" }
+    },
+    {
+      "order": { "value": 10, "source_page": 8, "source_quote": "Add 100 ml of pre-incubated mixture" },
+      "action": { "value": "Add pre-incubated mixture and incubate", "source_page": 8, "source_quote": "Add 100 ml of pre-incubated mixture" },
+      "duration": { "value": 2, "unit": "h", "source_page": 8, "source_quote": "Incubate the plate for 2 h at 37 oC" },
+      "temperature": { "value": 37, "unit": "°C", "source_page": 8, "source_quote": "Incubate the plate for 2 h at 37 oC" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 11, "source_page": 8, "source_quote": "Wash the plate five times with PBS" },
+      "action": { "value": "Wash with PBS", "source_page": 8, "source_quote": "Wash the plate five times with PBS" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 5, "source_page": 8, "source_quote": "Wash the plate five times" }
+    },
+    {
+      "order": { "value": 12, "source_page": 8, "source_quote": "Load into each well 100 ml of goat anti-rabbit IgG-HRP" },
+      "action": { "value": "Load goat anti-rabbit IgG-HRP and incubate", "source_page": 8, "source_quote": "Load into each well 100 ml of goat anti-rabbit IgG-HRP" },
+      "duration": { "value": 1, "unit": "h", "source_page": 8, "source_quote": "Incubate the plate for 1 h at 37 oC" },
+      "temperature": { "value": 37, "unit": "°C", "source_page": 8, "source_quote": "Incubate the plate for 1 h at 37 oC" },
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 13, "source_page": 8, "source_quote": "Wash the plate six times with PBS" },
+      "action": { "value": "Wash with PBS", "source_page": 8, "source_quote": "Wash the plate six times with PBS" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": { "value": 6, "source_page": 8, "source_quote": "Wash the plate six times" }
+    },
+    {
+      "order": { "value": 14, "source_page": 8, "source_quote": "Add 100 ml per well TMB substrate" },
+      "action": { "value": "Add TMB substrate for color development", "source_page": 8, "source_quote": "Add 100 ml per well TMB substrate" },
+      "duration": { "value": 30, "unit": "minutes", "source_page": 8, "source_quote": "Stop the reaction after 30 minutes" },
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 15, "source_page": 8, "source_quote": "Stop the reaction" },
+      "action": { "value": "Stop the reaction by adding H2SO4", "source_page": 8, "source_quote": "Stop the reaction after 30 minutes by adding 50 ml per well 1N H2SO4" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    },
+    {
+      "order": { "value": 16, "source_page": 9, "source_quote": "Measure the absorbance" },
+      "action": { "value": "Measure the absorbance", "source_page": 9, "source_quote": "Measure the absorbance" },
+      "duration": null,
+      "temperature": null,
+      "wash_cycles": null
+    }
+  ],
+  "readout": {
+    "wavelength": { "value": 450, "unit": "nm", "source_page": 9, "source_quote": "Measure the absorbance at 450 nm" },
+    "reference_wavelength": null
+  },
+  "standard_curve": {
+    "top_concentration": { "value": 5, "unit": "µg/ml", "source_page": 8, "source_quote": "different concentrations of free hapten (0.5 pg/ml to 5 µg/ml)" },
+    "dilution_factor": null,
+    "number_of_points": null
+  }
+}
